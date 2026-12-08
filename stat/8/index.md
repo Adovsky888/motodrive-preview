@@ -172,7 +172,7 @@ updated: 2026-12-08
 
 ### [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 
-Путь от мечты до прав категории А состоит из пяти шагов: честно ответить себе на вопрос «зачем», посчитать бюджет (около 33 000 ₽ с курсом, медкомиссией и...
+Путь от мечты до прав категории А состоит из пяти шагов: честно ответить себе на вопрос «зачем», посчитать бюджет (около 32 900 ₽ с курсом, медкомиссией и...
 
 [![](/media/production-stat-20261114/088833ca3781e19e-zabolevaniyami-ne-primut-v-avtoshkolu.jpg)](/page/s-kakimi-zabolevaniyami-ne-primut-v-avtoshkolu/)
 

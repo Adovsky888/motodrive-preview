@@ -84,7 +84,7 @@ updated: 2026-12-08
 
 ### [Права на мотоцикл зимой в СПб: как учатся на крытых площадках](/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/)
 
-Получить права категории А зимой в Петербурге можно: в МотоДрайв 9 из 16 площадок у метро крытые, занятия и экзамены идут круглый год. Курс стоит 25 000 ₽,...
+Получить права категории А зимой в Петербурге можно: в МотоДрайв 9 из 16 площадок у метро крытые, занятия и экзамены идут круглый год. Курс стоит 24 900 ₽,...
 
 [![](/media/production-stat-20261114/71a393f41197cc0f-poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-spb.jpg)](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
 
