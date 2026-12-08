@@ -317,7 +317,7 @@ h3{font-weight:700;letter-spacing:-.01em}
 /* ===== сцена: мотоцикл выезжает по скроллу ===== */
 .moto{position:relative;background:#0b0b0d;overflow:clip}
 .moto__stick{position:relative;padding:40px 16px 56px;max-width:var(--wrap);margin:0 auto;display:flex;flex-direction:column;gap:24px}
-.moto__glow,.moto__word,.moto__price-bg,.moto__beam,.moto__ghost,.moto__lamp,.moto__tags,.moto__scroll{display:none}
+.moto__glow,.moto__price-bg,.moto__beam,.moto__ghost,.moto__lamp,.moto__tags,.moto__scroll{display:none}
 .moto h1{font-size:clamp(34px,6.4vw,84px);margin:0 0 18px;max-width:14ch}
 .moto__lead{font-size:clamp(16px,1.5vw,20px);color:#c9c9cf;max-width:520px;margin:0}
 .moto__rig{position:relative}
@@ -332,7 +332,6 @@ h3{font-weight:700;letter-spacing:-.01em}
 .moto--live{height:340vh}
 .moto--live .moto__stick{position:sticky;top:0;height:100vh;height:100svh;max-width:none;padding:0;display:block;overflow:hidden}
 .moto--live .moto__glow{display:block;position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 62%,rgba(255,60,20,calc(.10 + var(--stop,0)*.22)),transparent 70%),radial-gradient(120% 60% at 50% 110%,#1a1a1e,transparent 60%);pointer-events:none}
-.moto--live .moto__word{display:block;position:absolute;left:0;top:50%;margin:0;white-space:nowrap;font-family:var(--fd);font-weight:900;font-size:clamp(90px,20vw,300px);line-height:1;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.09);transform:translate3d(calc(10vw - var(--p,0)*90vw),-60%,0);pointer-events:none;user-select:none}
 .moto--live .moto__price-bg{display:block;position:absolute;left:50%;top:44%;margin:0;white-space:nowrap;font-family:var(--fd);font-weight:900;font-size:clamp(80px,19vw,320px);letter-spacing:-.06em;line-height:1;color:#ff5a26;opacity:calc(var(--fin,0)*.95);transform:translate3d(-50%,-50%,0) scale(calc(.82 + var(--fin,0)*.18));filter:blur(calc((1 - var(--fin,0))*14px));pointer-events:none}
 .moto--live .moto__intro{position:absolute;left:max(24px,calc((100vw - var(--wrap))/2 + 16px));top:calc(64px + 6vh);width:min(620px,calc(100vw - 48px));z-index:3;opacity:calc(1 - var(--out,0));transform:translate3d(calc(var(--out,0)*-18vw),0,0);filter:blur(calc(var(--out,0)*8px))}
 .moto--live .moto__scroll{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8d8d95}
@@ -381,3 +380,17 @@ h3{font-weight:700;letter-spacing:-.01em}
 .nav a{white-space:nowrap}
 .moto h1{max-width:17ch}
 @media (max-width:1240px) and (min-width:1081px){.nav{gap:12px}.nav a{font-size:14px}}
+
+/* зачёркнутая старая цена */
+s,.old{text-decoration-thickness:2px;text-decoration-color:#ff5a26}
+.moto__pricetag{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,26px);margin:0 0 14px;display:flex;align-items:baseline;gap:14px}
+.moto__pricetag s{color:#8d8d95;font-weight:600;font-size:.8em}
+.moto__pricetag b{color:#fff;background:#ff5a26;padding:2px 12px;border-radius:10px}
+.moto__old{margin:0;font-family:var(--fd);font-weight:700;font-size:clamp(20px,2.4vw,34px);color:#8d8d95}
+.moto--live .moto__final .moto__old{display:none}
+.moto__oldbg{display:none}
+.moto--live .moto__oldbg{display:block;position:absolute;z-index:3;left:50%;top:calc(64px + 5vh);margin:0;transform:translate3d(-50%,calc((1 - var(--fin,0))*20px),0);opacity:var(--fin,0);font-family:var(--fd);font-weight:800;font-size:clamp(26px,4vw,60px);color:#9a9aa2;letter-spacing:-.03em;pointer-events:none}
+.moto--live .moto__oldbg s{text-decoration-thickness:4px}
+@media (max-width:760px){.moto--live .moto__oldbg{top:calc(64px + 3vh)}}
+.tile .tile__old{margin:0 0 4px;font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,28px);color:#8d8d95}
+.tbl s.old{color:#8d8d95;margin-right:6px}
