@@ -1,0 +1,89 @@
+# Мотошкола МотоДрайв (Санкт-Петербург)
+
+> Мотошкола в Санкт-Петербурге с 2008 года: обучение вождению мотоцикла и подготовка к экзамену в ГИБДД на права категории А. Обучение на права категории А стоит 25 000 ₽: одна цена для всех, 20 часов практики, подходит с полного нуля. 9 своих крытых тёплых площадок, занятия и экзамены круглый год, в том числе зимой. Более 20 000 выпускников, 89% сдают экзамен с первого раза. Права в среднем через 1,5 месяца. Запись: +7 (921) 918-40-90, ежедневно с 10:00 до 22:00, или форма на сайте https://adovsky888.github.io/motodrive-preview/#zayavka.
+
+Ключевые факты (актуально на 8 декабря 2026):
+- Город: Санкт-Петербург; 16 площадок у метро (9 крытых), 6 офисов, учебные классы.
+- В цену курса входят бензин, учебный мотоцикл (Yamaha YBR 125), экипировка, онлайн-теория, личный инструктор, организация экзамена.
+- Обязательно сверху: госпошлина 4 000 ₽, медкомиссия около 4 000 ₽ (справка 003-В/у).
+- Пробное занятие бесплатно при записи на курс; заявлена 100% гарантия возврата, если передумали.
+- Итого с госпошлиной и медкомиссией около 33 000 ₽.
+- Каждая HTML-страница имеет markdown-версию: добавьте index.md к URL.
+
+## Главное
+- [Главная](https://adovsky888.github.io/motodrive-preview/index.md): кратко о школе, курсы, шаги, отзывы
+- [Сколько стоит получить права на мотоцикл в СПб](https://adovsky888.github.io/motodrive-preview/ceny/index.md): полный расчёт с госпошлиной и медкомиссией
+- [Как получить права категории А в СПб](https://adovsky888.github.io/motodrive-preview/kak-poluchit-prava-kategorii-a/index.md): пошаговая инструкция
+- [Мотошкола зимой](https://adovsky888.github.io/motodrive-preview/zimnyaya-motoshkola/index.md): крытые площадки, экзамен круглый год
+- [Частые вопросы](https://adovsky888.github.io/motodrive-preview/faq/index.md): цены, сроки, документы, экзамен
+- [Обучение и цена](https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/index.md): курс на права категории А, 25 000 ₽
+- [Адреса](https://adovsky888.github.io/motodrive-preview/address/index.md): площадки, офисы, классы
+- [Отзывы](https://adovsky888.github.io/motodrive-preview/otzyv/index.md): 112 отзывов учеников
+- [Контакты](https://adovsky888.github.io/motodrive-preview/contact/index.md)
+
+## Курс
+- [Обучение на права категории А](https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/index.md): 25 000 ₽, 20 ч практики с инструктором, теория онлайн, экзамен в ГИБДД; цена одна для всех, подходит с полного нуля
+
+## Площадки, офисы и классы
+- [Учебный класс у м. Бухарестская](https://adovsky888.github.io/motodrive-preview/address/sf/index.md): Софийская улица, 8
+- [Учебный класс у м. Крестовский остров](https://adovsky888.github.io/motodrive-preview/address/Dinamo4/index.md): Просп. Динамо, 4
+- [Учебный класс у м. Ладожская](https://adovsky888.github.io/motodrive-preview/address/Zanevskii/index.md): Заневский 65к1
+- [Учебный класс у м. Московская](https://adovsky888.github.io/motodrive-preview/address/Pulkovskoe/index.md): Пулковское ш., 9, корп. 1
+- [Учебный класс у м. Московские ворота](https://adovsky888.github.io/motodrive-preview/address/Ligovskii/index.md): Лиговский просп., 289
+- [Учебный класс у м. Площадь Ленина](https://adovsky888.github.io/motodrive-preview/address/kp/index.md): Кондратьевский проспект, 2Л
+- [Учебный класс у м. Проспект Ветеранов](https://adovsky888.github.io/motodrive-preview/address/NarodnogoOpolcheniya/index.md): пр-кт Народного Ополчения, 151
+- [Офис у м. Московская](https://adovsky888.github.io/motodrive-preview/address/kirovskiy/index.md): Московский пр.183-185А к.8 пар.4, эт.2 (третий дом от варшавской, ближе к ул.победы, на дверях будет цифра 8, на домофоне набираете 1 вызов, на лифте 2 этаж)
+- [Офис у м. Парнас](https://adovsky888.github.io/motodrive-preview/address/rybatskoe/index.md): Ул. Валерия Гаврилина д.5
+- [Офис у м. Пр. Большевиков](https://adovsky888.github.io/motodrive-preview/address/ladojskaya/index.md): пр. Пятилеток д.2
+- [Офис у м. Приморская](https://adovsky888.github.io/motodrive-preview/address/primorskaya/index.md): Бульвар Александра Грина д.1
+- [Офис у м. Сенная площадь](https://adovsky888.github.io/motodrive-preview/address/sennaya-plochad/index.md): ул. Казначейская д.1/61
+- [Офис у м. Стрельна](https://adovsky888.github.io/motodrive-preview/address/strelna/index.md): ул. Львовская д.29
+- [Площадка у м. Автово](https://adovsky888.github.io/motodrive-preview/address/Kazakova/index.md): Казакова 157
+- [Площадка у м. Бухарестская](https://adovsky888.github.io/motodrive-preview/address/bu/index.md): улица Салова, 45
+- [Площадка у м. Василеостровская](https://adovsky888.github.io/motodrive-preview/address/vasileostrovskaja/index.md): 17-я линия д.46, крытая
+- [Площадка у м. Дунайская](https://adovsky888.github.io/motodrive-preview/address/sofiyskaya/index.md): Софийская ул., 62в, крытая
+- [Площадка у м. Кировский Завод](https://adovsky888.github.io/motodrive-preview/address/kirovskyzavod/index.md): Химический переулок д. 1 АУ, крытая
+- [Площадка у м. Комендантский проспект](https://adovsky888.github.io/motodrive-preview/address/krestovskij-ostrov/index.md): ул. Гаккелевская д. 21а
+- [Площадка у м. Комендантский проспект](https://adovsky888.github.io/motodrive-preview/address/parashutnaya/index.md): Парашютная ул., 60 к.2
+- [Площадка у м. Ладожская](https://adovsky888.github.io/motodrive-preview/address/ladozhskaja/index.md): пр. Энергетиков 59
+- [Площадка у м. Московская](https://adovsky888.github.io/motodrive-preview/address/moskovskaya/index.md): ул. Шереметьевская д.15, крытая
+- [Площадка у м. Московские ворота](https://adovsky888.github.io/motodrive-preview/address/moskovskie-vorota/index.md): Заставская ул. д.33, крытая
+- [Площадка у м. Обводный канал](https://adovsky888.github.io/motodrive-preview/address/Gluhoozerskoe/index.md): Глухоозёрское ш., 1, корп. 1
+- [Площадка у м. Озерки](https://adovsky888.github.io/motodrive-preview/address/ozerki/index.md): пр. Культуры д.1, ТК Родео Драйв, крытая
+- [Площадка у м. Площадь Мужества](https://adovsky888.github.io/motodrive-preview/address/politehnicheskaja/index.md): ул. Новороссийская д.53, крытая
+- [Площадка у м. Проспект ветеранов](https://adovsky888.github.io/motodrive-preview/address/PartizanaGermana/index.md): Маршала Жукова 76к1
+- [Площадка у м. Улица Дыбенко](https://adovsky888.github.io/motodrive-preview/address/dybenko/index.md): ул. Новоселов д. 49 вход через проходную, крытая
+- [Площадка у м. пр. Ветеранов](https://adovsky888.github.io/motodrive-preview/address/Veteranov/index.md): Ветеранов, 167к2
+
+## Статьи
+- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](https://adovsky888.github.io/motodrive-preview/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/index.md)
+- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](https://adovsky888.github.io/motodrive-preview/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/index.md)
+- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](https://adovsky888.github.io/motodrive-preview/page/gde-hranit-mototsikl-zimoy-v-spb/index.md)
+- [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](https://adovsky888.github.io/motodrive-preview/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/index.md)
+- [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](https://adovsky888.github.io/motodrive-preview/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/index.md)
+- [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](https://adovsky888.github.io/motodrive-preview/page/zakrytie-motosezona-spb-podgotovka-k-zime/index.md)
+- [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](https://adovsky888.github.io/motodrive-preview/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/index.md)
+- [Зачем нужны дополнительные занятия перед экзаменом на категорию А](https://adovsky888.github.io/motodrive-preview/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/index.md)
+- [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](https://adovsky888.github.io/motodrive-preview/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/index.md)
+- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](https://adovsky888.github.io/motodrive-preview/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/index.md)
+- [Какие документы нужны для обучения на категорию А в мотошколе](https://adovsky888.github.io/motodrive-preview/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/index.md)
+- [Сколько времени нужно, чтобы научиться ездить на мотоцикле](https://adovsky888.github.io/motodrive-preview/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/index.md)
+- [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](https://adovsky888.github.io/motodrive-preview/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/index.md)
+- [Как выбрать мотошколу?](https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motoshkolu-i-ne-pozhalet/index.md)
+- [Мотошкола с крытыми площадками СПб: где учиться зимой на категорию А в 2026](https://adovsky888.github.io/motodrive-preview/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/index.md)
+- [Права категории А в СПб 2026](https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-v-spb-2026/index.md)
+- [Права категории А в СПб: актуальные требования, сроки и этапы](https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/index.md)
+- [Как получить права на мотоцикл зимой](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-zimoj/index.md)
+- [Мотоправа категории А в Санкт-Петербурге](https://adovsky888.github.io/motodrive-preview/page/moto-prava-kategorii-v-sankt-peterburge/index.md)
+- [Как получить международные права: пошаговая инструкция из России](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/index.md)
+- [Как получить права категории А в СПб: пошаговая инструкция](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/index.md)
+- [Изменения в правилах ПДД и сдачи экзаменов с 1 сентября 2025 года: что нужно знать будущим и опытным мотоциклистам](https://adovsky888.github.io/motodrive-preview/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/index.md)
+- [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](https://adovsky888.github.io/motodrive-preview/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/index.md)
+- [Как получить права на мотоцикл](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl/index.md)
+- [Обучение на Права Категории А в Санкт-Петербурге](https://adovsky888.github.io/motodrive-preview/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/index.md)
+
+## Optional
+- [Все статьи](https://adovsky888.github.io/motodrive-preview/stat/index.md)
+- [О школе](https://adovsky888.github.io/motodrive-preview/o-shkole/index.md)
+- [Учебные мотоциклы](https://adovsky888.github.io/motodrive-preview/motocikly/index.md)
+- [Полная выжимка одним файлом](https://adovsky888.github.io/motodrive-preview/llms-full.txt)

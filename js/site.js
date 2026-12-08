@@ -1,0 +1,224 @@
+/* Мотошкола: форма заявки + атрибуция трафика из ИИ-ассистентов. */
+(function () {
+  var AI = [
+    ['chatgpt.com', 'ChatGPT'], ['chat.openai.com', 'ChatGPT'], ['openai.com', 'ChatGPT'],
+    ['perplexity.ai', 'Perplexity'], ['claude.ai', 'Claude'], ['gemini.google.com', 'Gemini'],
+    ['bard.google.com', 'Gemini'], ['copilot.microsoft.com', 'Copilot'], ['bing.com/chat', 'Copilot'],
+    ['alice.yandex.ru', 'Алиса'], ['giga.chat', 'GigaChat'], ['gigachat', 'GigaChat'],
+    ['deepseek.com', 'DeepSeek'], ['chat.deepseek', 'DeepSeek'], ['you.com', 'You.com'],
+    ['phind.com', 'Phind'], ['grok.com', 'Grok'], ['x.ai', 'Grok'], ['mistral.ai', 'Mistral'],
+    ['meta.ai', 'Meta AI'], ['poe.com', 'Poe'], ['kimi', 'Kimi'], ['qwen', 'Qwen']
+  ];
+  function detectAI(ref, utm) {
+    var s = ((ref || '') + ' ' + (utm || '')).toLowerCase();
+    for (var i = 0; i < AI.length; i++) if (s.indexOf(AI[i][0]) !== -1) return AI[i][1];
+    return '';
+  }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  var qs = new URLSearchParams(location.search);
+  var utm = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
+    .filter(function (k) { return qs.get(k); }).map(function (k) { return k + '=' + qs.get(k); }).join('&');
+  var ref = document.referrer && document.referrer.indexOf(location.host) === -1 ? document.referrer : '';
+  var ai = detectAI(ref, utm);
+
+  // first touch: сохраняем один раз
+  if (!store('m_first')) {
+    store('m_first', JSON.stringify({ ref: ref, landing: location.pathname + location.search, utm: utm, ai: ai, t: Date.now() }));
+  }
+  if (ai) store('m_ai', ai);
+  if (ai && window.ym && window.METRIKA_ID) ym(window.METRIKA_ID, 'reachGoal', 'ai_visit', { ai: ai });
+
+  function first() { try { return JSON.parse(store('m_first') || '{}'); } catch (e) { return {}; } }
+
+  // маска телефона (мягкая)
+  document.querySelectorAll('input[name=phone]').forEach(function (inp) {
+    inp.addEventListener('focus', function () { if (!inp.value) inp.value = '+7 '; });
+    inp.addEventListener('input', function () {
+      var d = inp.value.replace(/\D/g, '');
+      if (d[0] === '8') d = '7' + d.slice(1);
+      if (d && d[0] !== '7') d = '7' + d;
+      d = d.slice(0, 11);
+      var out = '+7';
+      if (d.length > 1) out += ' (' + d.slice(1, 4);
+      if (d.length >= 4) out += ') ' + d.slice(4, 7);
+      if (d.length >= 7) out += '-' + d.slice(7, 9);
+      if (d.length >= 9) out += '-' + d.slice(9, 11);
+      inp.value = out;
+    });
+  });
+
+  document.querySelectorAll('form[data-lead]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = form.querySelector('.form__msg');
+      var btn = form.querySelector('button[type=submit]');
+      var data = Object.fromEntries(new FormData(form).entries());
+      var digits = (data.phone || '').replace(/\D/g, '');
+      if (digits.length < 11) { msg.textContent = 'Проверьте номер телефона.'; msg.className = 'form__msg err'; return; }
+      var f = first();
+      data.page = location.pathname;
+      data.referrer = ref;
+      data.utm = utm || f.utm || '';
+      data.first_referrer = f.ref || '';
+      data.first_landing = f.landing || '';
+      data.ai_source = ai || store('m_ai') || f.ai || '';
+      btn.disabled = true; btn.classList.add('is-loading'); msg.textContent = 'Отправляем...'; msg.className = 'form__msg';
+      fetch(window.LEAD_ENDPOINT || form.action, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data)
+      }).then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
+        .then(function (r) {
+          if (!r.ok) throw new Error('fail');
+          if (window.ym && window.METRIKA_ID) {
+            ym(window.METRIKA_ID, 'reachGoal', 'lead');
+            if (data.ai_source) ym(window.METRIKA_ID, 'reachGoal', 'lead_ai', { ai: data.ai_source });
+          }
+          btn.classList.remove('is-loading'); btn.classList.add('is-done'); btn.textContent = 'Заявка принята ✓';
+          setTimeout(function () { location.href = '/motodrive-preview/spasibo/'; }, 600);
+        })
+        .catch(function () {
+          btn.disabled = false; btn.classList.remove('is-loading');
+          msg.innerHTML = 'Не получилось отправить. Позвоните нам: <a href="tel:+79219184090">+7 (921) 918-40-90</a>';
+          msg.className = 'form__msg err';
+        });
+    });
+  });
+
+  // видео RuTube: открываем плеер на месте
+  document.querySelectorAll('a[data-rutube]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://rutube.ru/play/embed/' + a.dataset.rutube + '/?autoplay=1';
+      f.allow = 'autoplay; fullscreen; encrypted-media'; f.allowFullscreen = true; f.className = 'video__frame';
+      a.replaceWith(f);
+    });
+  });
+
+  // ===== живой интерфейс (приёмы beUI) =====
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && matchMedia('(pointer: fine)').matches;
+  function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+
+  // появление при прокрутке + счётчики
+  var counters = document.querySelectorAll('[data-count]');
+  function count(el) {
+    var to = +el.dataset.count, suf = el.dataset.suffix || '', t0 = null, dur = 1200;
+    if (still || !to) return;
+    function step(t) {
+      if (!t0) t0 = t;
+      var k = Math.min(1, (t - t0) / dur); k = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(Math.round(to * k)) + suf;
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        if (e.target.dataset.count) count(e.target);
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    counters.forEach(function (el) { if (!el.closest('[data-moto]')) io.observe(el); });
+  }
+
+  // магнитные кнопки
+  if (fine && !still) document.querySelectorAll('[data-magnet]').forEach(function (b) {
+    b.addEventListener('pointermove', function (e) {
+      var r = b.getBoundingClientRect();
+      var x = (e.clientX - r.left - r.width / 2) * 0.18, y = (e.clientY - r.top - r.height / 2) * 0.3;
+      b.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+    });
+    b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+  });
+
+  // наклон фото в первом экране
+  if (fine && !still) document.querySelectorAll('[data-tilt]').forEach(function (w) {
+    var img = w.querySelector('img');
+    w.addEventListener('pointermove', function (e) {
+      var r = w.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      img.style.transform = 'rotateY(' + (x * 8) + 'deg) rotateX(' + (-y * 8) + 'deg) scale(1.02)';
+    });
+    w.addEventListener('pointerleave', function () { img.style.transform = ''; });
+  });
+
+  // веер отзывов: клик листает
+  document.querySelectorAll('[data-fan]').forEach(function (fan) {
+    fan.removeAttribute('aria-hidden');
+    var hint = fan.nextElementSibling; if (hint) hint.hidden = false;
+    fan.addEventListener('click', function () { fan.appendChild(fan.firstElementChild); });
+  });
+
+  // сегменты с бегунком для площадок
+  document.querySelectorAll('.seg').forEach(function (seg) {
+    var chips = seg.parentNode.querySelectorAll('[data-chips] .chip');
+    var thumb = seg.querySelector('.seg__thumb');
+    seg.hidden = false;
+    function move(b) { thumb.style.width = b.offsetWidth + 'px'; thumb.style.transform = 'translateX(' + (b.offsetLeft - 4) + 'px)'; }
+    seg.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        move(b);
+        chips.forEach(function (c) { c.hidden = b.dataset.f === 'in' && !c.classList.contains('chip--in'); });
+      });
+    });
+    move(seg.querySelector('[aria-pressed=true]'));
+    thumb.style.left = '4px';
+  });
+
+  // ===== сцена: мотоцикл выезжает по скроллу =====
+  var moto = document.querySelector('[data-moto]');
+  if (moto && !still && window.requestAnimationFrame) {
+    moto.classList.add('moto--live');
+    var tags = moto.querySelectorAll('.moto__tags li');
+    var fin = moto.querySelector('.moto__final');
+    var cl = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
+    var eo = function (x) { return 1 - Math.pow(1 - x, 3); };
+    var sp = 0, prev = 0, vel = 0, last = '';
+    var set = function (k, v) { moto.style.setProperty(k, v); };
+    var target = function () {
+      var r = moto.getBoundingClientRect();
+      return cl(-r.top / (r.height - innerHeight));
+    };
+    sp = prev = target();
+    (function frame() {
+      var t = target();
+      sp += (t - sp) * 0.1;
+      if (Math.abs(t - sp) < 0.0004) sp = t;
+      vel += (Math.min(1, Math.abs(sp - prev) * 60) - vel) * 0.25;
+      prev = sp;
+      var mob = innerWidth < 761;
+      var d = eo(cl(sp / 0.42));
+      var f = eo(cl((sp - 0.72) / 0.14));
+      var f2 = eo(cl((sp - 0.8) / 0.12));
+      var bounce = sp > 0.42 && sp < 0.52 ? Math.sin((sp - 0.42) / 0.1 * Math.PI) * 6 : 0;
+      var l = cl((sp - 0.4) / 0.07);
+      var lamp = l >= 1 ? 1 : (l > 0.25 && l < 0.4) || (l > 0.55 && l < 0.65) ? 0.15 : l;
+      var key = [sp.toFixed(4), vel.toFixed(3)].join();
+      if (key !== last) {
+        last = key;
+        set('--p', sp.toFixed(4));
+        set('--bx', ((1 - d) * (mob ? 85 : 72)).toFixed(2));
+        set('--bs', (0.9 + 0.1 * d - f * (mob ? 0.14 : 0.3)).toFixed(4));
+        set('--by', (bounce - f * innerHeight * (mob ? 0.1 : 0.24)).toFixed(1));
+        set('--v', vel.toFixed(3));
+        set('--tilt', (-vel * 2.2 * (d < 1 ? 1 : 0.3)).toFixed(3));
+        set('--out', eo(cl((sp - 0.06) / 0.2)).toFixed(3));
+        set('--lamp', lamp.toFixed(3));
+        set('--stop', lamp.toFixed(3));
+        set('--fin', f.toFixed(3));
+        set('--fin2', f2.toFixed(3));
+        tags.forEach(function (li, i) { li.classList.toggle('on', sp > 0.48 + i * 0.06 && sp < 0.76); });
+        fin.classList.toggle('on', f2 > 0.5);
+        if (f2 > 0.5 && !moto.dataset.counted) { moto.dataset.counted = 1; fin.querySelectorAll('[data-count]').forEach(count); }
+      }
+      requestAnimationFrame(frame);
+    })();
+  }
+})();
