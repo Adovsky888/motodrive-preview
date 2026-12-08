@@ -6,9 +6,22 @@ updated: 2026-11-21
 
 # Как получить права категории А в СПб: чек-лист с документами на каждом шаге
 
-21 ноября 2026 · Мотошкола МотоДрайв
+21 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
 
 ![Как получить права категории А в СПб: чек-лист с документами на каждом шаге](/media/production-stat-20261114/1cb08644f3daf6ad-153-1000.webp)
+Содержание
+
+1. [Шаг 1. Проверить, что вам нужна именно категория А](#shag-1-proverit-chto-vam-nuzhna-imenno-kategoriya-a)
+2. [Шаг 2. Пройти медкомиссию по форме 003-В/у](#shag-2-proyti-medkomissiyu-po-forme-003-v-u)
+3. [Шаг 3. Выбрать мотошколу и заключить договор](#shag-3-vybrat-motoshkolu-i-zaklyuchit-dogovor)
+4. [Шаг 4. Учиться: теория и практика параллельно](#shag-4-uchitsya-teoriya-i-praktika-parallelno)
+5. [Шаг 5. Получить свидетельство и подать заявление](#shag-5-poluchit-svidetelstvo-i-podat-zayavlenie)
+6. [Шаг 6. Оплатить госпошлину и сдать экзамен](#shag-6-oplatit-gosposhlinu-i-sdat-ekzamen)
+7. [Шаг 7. Забрать удостоверение](#shag-7-zabrat-udostoverenie)
+8. [Где обычно теряют время](#gde-obychno-teryayut-vremya)
+9. [Что уточнить в заявке до заключения договора](#chto-utochnit-v-zayavke-do-zaklyucheniya-dogovora)
+10. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+11. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -29,6 +42,12 @@ updated: 2026-11-21
 Совет из практики: не тяните со справкой до последней недели. Если какой-то врач попросит дополнительное обследование, это может сдвинуть экзамен.
 
 Что держать на руках: паспорт, полученную справку.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Шаг 3. Выбрать мотошколу и заключить договор
 
@@ -110,17 +129,47 @@ updated: 2026-11-21
 
 Разобрать ошибку с инструктором и прийти на пересдачу через 7-60 дней. Подробнее в статье про [пересдачу экзамена на мотоцикл](/page/peresdacha-ekzamena-na-motocikl/).
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
-- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
-- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
-- [Медсправка на права категории А: форма 003-В/у, врачи и сроки](/page/medspravka-dlya-prav-na-motocikl/)
-- [Госпошлина за права категории А в 2026: 4 000 ₽ и как оплатить через Госуслуги](/page/gosposhlina-za-prava-kategorii-a-2026/)
+- [Международные права с категорией А: пошаговая инструкция в России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
+- [Права на мотоцикл в Санкт-Петербурге: пошаговый план от МотоДрайв](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+- [Получили права категории А: чек-лист на первый месяц](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
+- [Права категории А в СПб: требования к ученику, сроки и этапы получения](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
+- [Как сдать на права на мотоцикл: дорожная карта от записи до прав](/page/sdat-na-prava-na-motocikl-polnoe-rukovodstvo/)
+
+Содержание
+
+1. [Шаг 1. Проверить, что вам нужна именно категория А](#shag-1-proverit-chto-vam-nuzhna-imenno-kategoriya-a)
+2. [Шаг 2. Пройти медкомиссию по форме 003-В/у](#shag-2-proyti-medkomissiyu-po-forme-003-v-u)
+3. [Шаг 3. Выбрать мотошколу и заключить договор](#shag-3-vybrat-motoshkolu-i-zaklyuchit-dogovor)
+4. [Шаг 4. Учиться: теория и практика параллельно](#shag-4-uchitsya-teoriya-i-praktika-parallelno)
+5. [Шаг 5. Получить свидетельство и подать заявление](#shag-5-poluchit-svidetelstvo-i-podat-zayavlenie)
+6. [Шаг 6. Оплатить госпошлину и сдать экзамен](#shag-6-oplatit-gosposhlinu-i-sdat-ekzamen)
+7. [Шаг 7. Забрать удостоверение](#shag-7-zabrat-udostoverenie)
+8. [Где обычно теряют время](#gde-obychno-teryayut-vremya)
+9. [Что уточнить в заявке до заключения договора](#chto-utochnit-v-zayavke-do-zaklyucheniya-dogovora)
+10. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+11. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/#zayavka (ответ ежедневно с 10:00 до 22:00)

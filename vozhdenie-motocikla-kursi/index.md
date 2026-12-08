@@ -1,5 +1,5 @@
 ---
-title: Обучение на права категории А в СПб за 25 000 ₽: 20 часов практики, крытые площадки | МотоДрайв
+title: Обучение на права категории А в СПб за 25 000 ₽ | МотоДрайв
 url: https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/
 updated: 2026-12-08
 ---

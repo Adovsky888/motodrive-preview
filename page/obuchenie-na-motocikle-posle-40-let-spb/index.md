@@ -6,9 +6,19 @@ updated: 2026-11-21
 
 # Учиться ездить на мотоцикле после 40: с чего начать взрослому новичку
 
-21 ноября 2026 · Мотошкола МотоДрайв
+21 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
 
 ![Учиться ездить на мотоцикле после 40: с чего начать взрослому новичку](/media/production-stat-20261114/d348dbf2dc04f4fb-obuchenie-na-motocikle-posle-40-1000.jpg)
+Содержание
+
+1. [Можно ли получить права на мотоцикл после 40 лет](#mozhno-li-poluchit-prava-na-motocikl-posle-40-let)
+2. [Что у взрослого ученика получается лучше, чем у молодого](#chto-u-vzroslogo-uchenika-poluchaetsya-luchshe-chem-u-molodo)
+3. [Как подготовиться к учёбе физически](#kak-podgotovitsya-k-uchebe-fizicheski)
+4. [Как совместить мотошколу с работой и семьёй](#kak-sovmestit-motoshkolu-s-rabotoy-i-semey)
+5. [Какой мотоцикл выбрать после прав, если вам за 40](#kakoy-motocikl-vybrat-posle-prav-esli-vam-za-40)
+6. [Страх и первая неуверенность: как с ними справляться](#strah-i-pervaya-neuverennost-kak-s-nimi-spravlyatsya)
+7. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -32,6 +42,12 @@ updated: 2026-11-21
 - **Дисциплина.** Приходите вовремя, не пропускаете занятия, делаете то, что сказал инструктор.
 
 Что даётся сложнее: иногда скорость реакции и гибкость. Но экзаменационные упражнения выполняются на малых скоростях, там важнее техника и спокойствие.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Как подготовиться к учёбе физически
 
@@ -94,17 +110,44 @@ updated: 2026-11-21
 
 Можно начинать с полного нуля. Теорию ПДД придётся учить с начала, поэтому на неё стоит заложить больше времени, но практика на площадке строится так же, как у всех.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [На каком мотоцикле учиться ездить: объём, вес и посадка для новичка](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
-- [Учиться на мотоцикле друга или в мотошколе: риски самостоятельной практики](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
+- [Как научиться ездить на мотоцикле: порядок навыков от первой посадки до города](/page/kak-nauchitsya-ezdit-na-motocikle/)
+- [Можно ли научиться ездить на мотоцикле, если не умеешь на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
+- [Страх перед мотоциклом: как новичку решиться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
+- [Езда на мотоцикле зимой: можно ли по закону, чем рискуете и где ездить безопасно](/page/kak-ezdit-na-motocikle-zimoj/)
+- [Где кататься на мотоцикле по-спортивному в Петербурге: 5 типов мест](/page/top-5-mest-dlya-ekstremalnogo-kataniya-na-motocikle-v-sankt-peterburge/)
+
+Содержание
+
+1. [Можно ли получить права на мотоцикл после 40 лет](#mozhno-li-poluchit-prava-na-motocikl-posle-40-let)
+2. [Что у взрослого ученика получается лучше, чем у молодого](#chto-u-vzroslogo-uchenika-poluchaetsya-luchshe-chem-u-molodo)
+3. [Как подготовиться к учёбе физически](#kak-podgotovitsya-k-uchebe-fizicheski)
+4. [Как совместить мотошколу с работой и семьёй](#kak-sovmestit-motoshkolu-s-rabotoy-i-semey)
+5. [Какой мотоцикл выбрать после прав, если вам за 40](#kakoy-motocikl-vybrat-posle-prav-esli-vam-za-40)
+6. [Страх и первая неуверенность: как с ними справляться](#strah-i-pervaya-neuverennost-kak-s-nimi-spravlyatsya)
+7. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/obuchenie-na-motocikle-posle-40-let-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

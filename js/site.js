@@ -35,7 +35,9 @@
   document.querySelectorAll('input[name=phone]').forEach(function (inp) {
     inp.addEventListener('focus', function () { if (!inp.value) inp.value = '+7 '; });
     inp.addEventListener('input', function () {
-      var d = inp.value.replace(/\D/g, '');
+      var v = inp.value, i = v.lastIndexOf('+7'); if (i > 0) v = v.slice(i);
+      var d = v.replace(/\D/g, '');
+      if (d.length > 11 && (d[1] === '7' || d[1] === '8')) d = '7' + d.slice(2);
       if (d[0] === '8') d = '7' + d.slice(1);
       if (d && d[0] !== '7') d = '7' + d;
       d = d.slice(0, 11);
@@ -49,13 +51,29 @@
   });
 
   document.querySelectorAll('form[data-lead]').forEach(function (form) {
+    // сохраняем введённое: ушёл назад или перезагрузил - данные на месте
+    ['name', 'phone', 'place'].forEach(function (k) {
+      var el = form.elements[k]; if (!el) return;
+      try { var v = localStorage.getItem('m_f_' + k); if (v && !el.value) el.value = v; } catch (e) {}
+      el.addEventListener('input', function () { try { localStorage.setItem('m_f_' + k, el.value); } catch (e) {} });
+    });
+    var ph = form.elements.phone;
+    if (ph) ph.addEventListener('blur', function () {
+      var n = ph.value.replace(/\D/g, '').length, bad = n > 0 && n < 11;
+      ph.classList.toggle('is-bad', bad); ph.classList.toggle('is-ok', n >= 11);
+      var m = form.querySelector('.form__msg');
+      if (bad) { m.textContent = 'В номере не хватает цифр.'; m.className = 'form__msg err'; }
+      else if (m.className.indexOf('err') > -1) { m.textContent = ''; m.className = 'form__msg'; }
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var msg = form.querySelector('.form__msg');
       var btn = form.querySelector('button[type=submit]');
       var data = Object.fromEntries(new FormData(form).entries());
       var digits = (data.phone || '').replace(/\D/g, '');
-      if (digits.length < 11) { msg.textContent = 'Проверьте номер телефона.'; msg.className = 'form__msg err'; return; }
+      if (digits.length < 11) { msg.textContent = 'Проверьте номер телефона.'; msg.className = 'form__msg err'; ph && ph.focus(); return; }
+      var cs = form.elements.consent;
+      if (cs && !cs.checked) { msg.textContent = 'Отметьте согласие на обработку данных.'; msg.className = 'form__msg err'; cs.focus(); return; }
       var f = first();
       data.page = location.pathname;
       data.referrer = ref;
@@ -74,6 +92,7 @@
             if (data.ai_source) ym(window.METRIKA_ID, 'reachGoal', 'lead_ai', { ai: data.ai_source });
           }
           btn.classList.remove('is-loading'); btn.classList.add('is-done'); btn.textContent = 'Заявка принята ✓';
+          try { ['name', 'phone', 'place'].forEach(function (k) { localStorage.removeItem('m_f_' + k); }); } catch (e) {}
           setTimeout(function () { location.href = '/motodrive-preview/spasibo/'; }, 600);
         })
         .catch(function () {
@@ -172,6 +191,20 @@
     move(seg.querySelector('[aria-pressed=true]'));
     thumb.style.left = '4px';
   });
+
+  // ===== оглавление: подсветка текущего раздела =====
+  var tocLinks = [].slice.call(document.querySelectorAll('.toc a'));
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    var heads = tocLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+    var tio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          tocLinks.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
+        }
+      });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    heads.forEach(function (h) { tio.observe(h); });
+  }
 
   // ===== «Пять шагов»: карточки улетают по скроллу =====
   var story = document.querySelector('[data-story]');

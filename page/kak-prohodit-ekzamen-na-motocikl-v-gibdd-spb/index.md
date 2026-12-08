@@ -4,9 +4,24 @@ url: https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-ekzamen-na
 updated: 2026-12-05
 ---
 
+[Экзамен](/stat/#ekzamen)
+
 # Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам
 
-5 декабря 2026 · Мотошкола МотоДрайв
+5 декабря 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Что нужно до экзамена на права категории А в СПб](#chto-nuzhno-do-ekzamena-na-prava-kategorii-a-v-spb)
+2. [Как сдаётся экзамен на мотоцикл: общая схема](#kak-sdaetsya-ekzamen-na-motocikl-obschaya-shema)
+3. [День экзамена в МРЭО СПб: теория](#den-ekzamena-v-mreo-spb-teoriya)
+4. [День экзамена: практика на площадке](#den-ekzamena-praktika-na-ploschadke)
+5. [Получение прав после экзамена](#poluchenie-prav-posle-ekzamena)
+6. [Что взять с собой и как держаться на экзамене](#chto-vzyat-s-soboy-i-kak-derzhatsya-na-ekzamene)
+7. [Можно ли сдать экзамен на мотоцикл в СПб зимой](#mozhno-li-sdat-ekzamen-na-motocikl-v-spb-zimoy)
+8. [Если не получилось с первого раза](#esli-ne-poluchilos-s-pervogo-raza)
+9. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+10. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -36,6 +51,12 @@ updated: 2026-12-05
 | Выдача прав | МРЭО | Получение водительского удостоверения после сдачи обоих этапов |
 
 Для категорий «А», «А1» и «М» практика проходит только на площадке. Экзамена в городском потоке для мотоциклистов нет.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## День экзамена в МРЭО СПб: теория
 
@@ -119,17 +140,46 @@ updated: 2026-12-05
 
 Сначала теорию, потом практику на площадке. Права выдают после сдачи обоих этапов.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Пересдача экзамена на мотоцикл: сроки в 2026 году и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Порядок сдачи экзамена на категорию А в ГИБДД СПб: от свидетельства до прав](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
+- [Подготовка к экзамену в ГИБДД на категорию А: план на последние 2 недели](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
+- [Обязательный экзамен для мотоциклистов: зачем он нужен и что проверяет](/page/ekzamen-dlya-motociklistov-chto-proveryaet/)
+- [Как получить права на мотоцикл с нуля, если у вас нет никаких прав](/page/kak-poluchit-prava-na-motocikl/)
+- [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
+
+Содержание
+
+1. [Что нужно до экзамена на права категории А в СПб](#chto-nuzhno-do-ekzamena-na-prava-kategorii-a-v-spb)
+2. [Как сдаётся экзамен на мотоцикл: общая схема](#kak-sdaetsya-ekzamen-na-motocikl-obschaya-shema)
+3. [День экзамена в МРЭО СПб: теория](#den-ekzamena-v-mreo-spb-teoriya)
+4. [День экзамена: практика на площадке](#den-ekzamena-praktika-na-ploschadke)
+5. [Получение прав после экзамена](#poluchenie-prav-posle-ekzamena)
+6. [Что взять с собой и как держаться на экзамене](#chto-vzyat-s-soboy-i-kak-derzhatsya-na-ekzamene)
+7. [Можно ли сдать экзамен на мотоцикл в СПб зимой](#mozhno-li-sdat-ekzamen-na-motocikl-v-spb-zimoy)
+8. [Если не получилось с первого раза](#esli-ne-poluchilos-s-pervogo-raza)
+9. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+10. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

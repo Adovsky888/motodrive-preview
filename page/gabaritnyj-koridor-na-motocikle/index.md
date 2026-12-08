@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/gabaritnyj-koridor-na-m
 updated: 2026-11-24
 ---
 
+[Экзамен](/stat/#ekzamen)
+
 # Габаритный коридор на мотоцикле: как проехать 19,5 метра и остановиться у линии «СТОП»
 
-24 ноября 2026 · Мотошкола МотоДрайв
+24 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Габаритный коридор на экзамене: размеры и порядок](#gabaritnyy-koridor-na-ekzamene-razmery-i-poryadok)
+2. [Езда на малой скорости на мотоцикле: в чём сложность](#ezda-na-maloy-skorosti-na-motocikle-v-chem-slozhnost)
+3. [Упражнение габаритный коридор категория А: техника](#uprazhnenie-gabaritnyy-koridor-kategoriya-a-tehnika)
+4. [Габаритный коридор: частые ошибки](#gabaritnyy-koridor-chastye-oshibki)
+5. [Как тренировать габаритный коридор](#kak-trenirovat-gabaritnyy-koridor)
+6. [Как точно останавливаться у линии «СТОП»](#kak-tochno-ostanavlivatsya-u-linii-stop)
+7. [Габаритный коридор в МотоДрайв](#gabaritnyy-koridor-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -47,6 +60,12 @@ updated: 2026-11-24
 - **Задний тормоз.** Лёгкое подтормаживание задним стабилизирует мотоцикл. Передний на малой скорости клюёт и роняет.
 
 Этот же навык нужен для [колейной доски](/page/kolejnaya-doska-na-motocikle/) и [разворота на узкой дороге](/page/razvorot-na-motocikle-na-uzkoj-doroge/), так что коридор тренирует сразу несколько упражнений.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Упражнение габаритный коридор категория А: техника
 
@@ -114,17 +133,44 @@ updated: 2026-11-24
 
 На скорости пешехода мотоцикл не держит равновесие сам. Чуть добавьте хода сцеплением, смотрите вперёд и слегка подтормаживайте задним тормозом.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
-- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
-- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
+- [Прогресс после трёх занятий в мотошколе: как понять, что вы растёте](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
+- [Габаритная восьмёрка на мотоцикле: как пройти упражнение на экзамене](/page/gabaritnaya-vosmerka-na-motocikle/)
+- [Мотошкола вдвоём в СПб: как записаться вместе и учиться в своём темпе](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
+- [Почему мотоцикл глохнет у новичка: разбор по ситуациям на площадке](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
+- [Пять сценариев, из-за которых мечта о мотоцикле так и остаётся мечтой](/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/)
+
+Содержание
+
+1. [Габаритный коридор на экзамене: размеры и порядок](#gabaritnyy-koridor-na-ekzamene-razmery-i-poryadok)
+2. [Езда на малой скорости на мотоцикле: в чём сложность](#ezda-na-maloy-skorosti-na-motocikle-v-chem-slozhnost)
+3. [Упражнение габаритный коридор категория А: техника](#uprazhnenie-gabaritnyy-koridor-kategoriya-a-tehnika)
+4. [Габаритный коридор: частые ошибки](#gabaritnyy-koridor-chastye-oshibki)
+5. [Как тренировать габаритный коридор](#kak-trenirovat-gabaritnyy-koridor)
+6. [Как точно останавливаться у линии «СТОП»](#kak-tochno-ostanavlivatsya-u-linii-stop)
+7. [Габаритный коридор в МотоДрайв](#gabaritnyy-koridor-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gabaritnyj-koridor-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

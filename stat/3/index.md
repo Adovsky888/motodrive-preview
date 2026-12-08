@@ -34,6 +34,30 @@ updated: 2026-12-08
 
 Маршрут до крытой мотоплощадки лучше пройти один раз заранее, в то же время суток, что и занятие. Заложите 15-20 минут запаса на зимний пеший участок и...
 
+[![](/media/articles-week-20261207/01-cover.webp)](/page/pervaya-ostanovka-na-mototsikle/)
+
+12 ноября 2026
+
+### [Первая остановка на мотоцикле: как тормозить на первых занятиях](/page/pervaya-ostanovka-na-mototsikle/)
+
+Первая остановка на мотоцикле делается по схеме: сбросить газ, выжать сцепление, плавно нажать передний и задний тормоз одновременно, встать и поставить...
+
+[![](/media/articles-week-20261130/07-cover.webp)](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
+
+14 ноября 2026
+
+### [Прогресс после трёх занятий в мотошколе: как понять, что вы растёте](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
+
+После трёх занятий по 60 минут новичок обычно уверенно трогается без рывков, останавливается в заданной точке и проходит плавные повороты на первой...
+
+[![](/media/articles-week-20261130/10-cover.webp)](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
+
+14 ноября 2026
+
+### [Первое ТО мотоцикла: какие вопросы задать сервису до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
+
+Перед первым ТО мотоцикла выясните у сервиса регламент по пробегу для вашей модели, список работ и расходников, сроки, порядок согласования доп. работ и что...
+
 [![](/media/articles-week-20261130/09-cover.webp)](/page/kak-primerit-pervye-motoboty/)
 
 10 ноября 2026
@@ -41,6 +65,14 @@ updated: 2026-12-08
 ### [Примерка первых мотоботов: чек-лист из 12 пунктов перед покупкой](/page/kak-primerit-pervye-motoboty/)
 
 Мотоботы примеряют вечером, в тех носках и штанах, в которых будете ездить, и обязательно на подножке или имитации рычага передач. Пятка не должна...
+
+[![](/media/articles-week-20261130/03-cover.webp)](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
+
+3 декабря 2026
+
+### [Экипировка для зимних занятий в мотошколе: что уточнить до записи](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
+
+В МотоДрайв на занятие выдают шлем, перчатки, налокотники и наколенники, они входят в курс за 25 000 ₽. Свои нужны тёплая одежда слоями, закрытая обувь с...
 
 [![](/media/articles-week-20261130/08-cover.webp)](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
@@ -66,6 +98,30 @@ updated: 2026-12-08
 
 После пропуска занятий в мотошколе главное быстро восстановить регулярность. Узнайте в офисе, сколько часов практики у вас осталось и как перенести занятия,...
 
+[![](/media/articles-20261116/svoy-mototsikl-cover.webp)](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
+
+14 ноября 2026
+
+### [Учиться на своём или учебном мотоцикле: что выбрать новичку](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
+
+Новичку выгоднее учиться на учебном мотоцикле мотошколы: он лёгкий, привычен инструктору и падения на нём не бьют по вашему кошельку. Свой мотоцикл лучше...
+
+[![](/media/articles-20261116/teoriya-i-praktika-cover-v2.webp)](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
+
+19 ноября 2026
+
+### [Теория и практика на категорию А: как учить их вместе и не завалить ни одну](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
+
+Теорию лучше учить параллельно с практикой: по 20-30 минут билетов в дни между занятиями на площадке. Экзамен в ГИБДД состоит из двух этапов, теории из 20...
+
+[![](/media/articles-20261116/dnevnik-zanyatiy-cover-v2.webp)](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
+
+19 ноября 2026
+
+### [Дневник занятий в мотошколе: как отслеживать прогресс на категорию А](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
+
+Дневник занятий в мотошколе - это короткая запись после каждого урока: что отрабатывали, что получилось, какие ошибки и что делать на следующем занятии. За...
+
 [![](/media/articles-20261116/motoshkola-vdvoem-cover.webp)](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
 
 11 ноября 2026
@@ -73,6 +129,14 @@ updated: 2026-12-08
 ### [Мотошкола вдвоём в СПб: как записаться вместе и учиться в своём темпе](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
 
 Вдвоём в МотоДрайв записываются через форму на сайте: можно оставить одну заявку и указать в комментарии второго человека. Курс у каждого свой, 25 000 ₽ на...
+
+[![](/media/production-stat-20261114/87d616697af80378-vybor-ploshchadki-motoshkoly-1000.jpg)](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
+
+5 декабря 2026
+
+### [Площадка мотошколы в СПб: возле дома, работы или по пути](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
+
+Площадку мотошколы удобнее выбирать по маршруту, по которому вы ездите чаще всего: от дома, если занимаетесь утром и в выходные, от работы, если вечером в...
 
 [![](/media/production-stat-20261114/d348dbf2dc04f4fb-obuchenie-na-motocikle-posle-40-1000.jpg)](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
@@ -98,6 +162,30 @@ updated: 2026-12-08
 
 Сравнивать мотошколы по одной цифре в прайсе бессмысленно: важно, что в неё входит. Проверьте число часов практики и длину часа, бензин, учебный мотоцикл,...
 
+[![](/media/production-stat-20261114/930a9bf29eb4f593-zakrytie-motosezona-1000.jpg)](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
+
+17 ноября 2026
+
+### [Закрытие мотосезона в СПб: как убрать мотоцикл на зиму и не растерять навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
+
+Закрыть мотосезон в Петербурге - это помыть и высушить мотоцикл, смазать цепь, решить вопрос с баком и аккумулятором, разгрузить шины и поставить мотоцикл в...
+
+[![](/media/production-stat-20261114/2f03b286df96a874-individualnoe-obuchenie-na-motocikle-1000.jpg)](/page/individualnoe-obuchenie-na-motocikle-spb/)
+
+22 ноября 2026
+
+### [Индивидуальное обучение на мотоцикле в СПб: как идут занятия один на один](/page/individualnoe-obuchenie-na-motocikle-spb/)
+
+Индивидуальное обучение на мотоцикле означает, что на площадке с вами работает один инструктор и весь час посвящён вашим ошибкам. В МотоДрайв так устроен...
+
+[![](/media/production-stat-20261114/bba0de0a581b77da-vozvrashchenie-k-mototsiklu-1000-v2.jpg)](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
+
+2 декабря 2026
+
+### [Как вернуться к езде на мотоцикле после долгого перерыва](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
+
+После перерыва в езде на мотоцикле начните с проверки техники и экипировки, затем 2-4 тренировок на пустой площадке: трогание, торможение, повороты, малая...
+
 [![](/media/production-stat-20261114/e071596d6c9e57a3-uchebnyy-mototsikl-po-rostu-1000.jpg)](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 
 12 ноября 2026
@@ -106,95 +194,7 @@ updated: 2026-12-08
 
 Перед первым занятием проверьте пять вещей: обе ноги или хотя бы носки уверенно стоят на земле, руки лежат на руле со слегка согнутыми локтями, пальцы...
 
-[![](/media/production-stat-20261114/4f8f978a91f693dd-podgotovka-k-kategorii-a-praktika-1000.jpg)](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-
-12 ноября 2026
-
-### [Экзамен на категорию А для тех, кто уже ездит: как подготовиться](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-
-Опытному мотоциклисту без категории А всё равно нужно пройти обучение в мотошколе: экзамен экстерном не сдают. На площадке ГИБДД стаж помогает меньше, чем...
-
-[![](/media/production-stat-20261114/2dbeb2fc6e3263d5-194-1000.webp)](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
-
-26 ноября 2026
-
-### [Дополнительные занятия перед экзаменом на категорию А: когда они нужны](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
-
-Дополнительные занятия нужны, если вы не проходите все пять упражнений подряд без ошибок или если между концом курса и экзаменом прошло много времени....
-
-[![](/media/production-stat-20261114/1586758e3745eddc-195-1000.webp)](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
-
-12 ноября 2026
-
-### [Первое занятие в мотошколе: что будет, что взять и как подготовиться](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
-
-Первое занятие в мотошколе длится 60 минут и почти целиком проходит на площадке с инструктором: устройство органов управления, посадка, работа сцеплением...
-
-[![](/media/production-stat-20261114/568bd8ff4f0d4162-189-1000.webp)](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-
-13 ноября 2026
-
-### [Категория А для водителя с правами B: чем учёба на мотоцикле отличается](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-
-Автомобилисту на курсе категории А помогают знание ПДД и опыт чтения дороги, но технику управления придётся строить заново: сцепление и передний тормоз под...
-
-[![](/media/production-stat-20261114/00bc3039a7a6276b-190-1184.webp)](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-
-14 ноября 2026
-
-### [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-
-Курс категории А в МотоДрайв включает 20 часов практики по 60 минут с личным инструктором, и этого хватает, чтобы с нуля подготовиться к 5 упражнениям...
-
-[![](/media/production-stat-20261114/4bb8c60b61ba9ebf-187-1000.webp)](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
-
-18 ноября 2026
-
-### [Ошибки новичков на мотоплощадке в первые недели и как их исправить](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
-
-В первые недели новички чаще всего смотрят под переднее колесо, зажимают руль, резко бросают сцепление, тормозят только передним тормозом и ставят ногу на...
-
-[![](/media/production-stat-20261114/2516a8807114c708-186-1200.webp)](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
-
-18 ноября 2026
-
-### [Учиться на мотоцикле друга или в мотошколе: риски самостоятельной практики](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
-
-Самостоятельная практика на чужом мотоцикле опасна по трём причинам: нет закрытой площадки и защиты, ошибки закрепляются без контроля инструктора, а езда...
-
-[![](/media/production-stat-20261114/be72a4c6f8e11c5b-181-1000.webp)](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-
-14 ноября 2026
-
-### [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-
-Тронуться и проехать по прямой новичок обычно учится за первые 1-2 часа практики. Пять экзаменационных упражнений на площадке осваивают примерно за 20 часов...
-
-[![](/media/production-stat-20261114/2f1ccff4f78a1fbe-180-1000.webp)](/page/chto-delat-esli-ne-poluchaetsya-zmejka-na-motocikle/)
-
-17 ноября 2026
-
-### [Не получается змейка на мотоцикле: разбор по симптомам](/page/chto-delat-esli-ne-poluchaetsya-zmejka-na-motocikle/)
-
-Если не получается змейка на мотоцикле, причина почти всегда в одном из трёх: взгляд под колесо, неровный газ или работа только рулём без корпуса. Лечится...
-
-[![](/media/production-stat-20261114/ac0fc9beb39dbd35-178-1184.webp)](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
-
-3 декабря 2026
-
-### [Почему мотоцикл глохнет у новичка: разбор по ситуациям на площадке](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
-
-У новичка мотоцикл чаще всего глохнет в трёх ситуациях: при торможении с включённой передачей и отпущенным сцеплением, на малой скорости без поддержки газом...
-
-[![](/media/production-stat-20261114/e0d189a396a11165-172-1000.webp)](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
-
-19 ноября 2026
-
-### [Без прав в 2026: самокаты, велосипеды, питбайки и моноколёса](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
-
-Без прав в 2026 году можно ездить на велосипеде, обычном электросамокате, моноколесе и электровелосипеде, если по мощности и скорости он остаётся...
-
-[1](/stat/)[2](/stat/2/)3[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)
+[1](/stat/)[2](/stat/2/)3[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)[10](/stat/10/)[11](/stat/11/)[12](/stat/12/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/3/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/kak-otkryt-kategoriyu-a
 updated: 2026-12-02
 ---
 
+[Цены, документы, сроки](/stat/#stoimost)
+
 # Как открыть категорию А, если есть B: порядок в 2026 году
 
-2 декабря 2026 · Мотошкола МотоДрайв
+2 декабря 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Права категории А, если есть В: что говорит закон](#prava-kategorii-a-esli-est-v-chto-govorit-zakon)
+2. [Как открыть категорию А, если есть В: порядок по шагам](#kak-otkryt-kategoriyu-a-esli-est-v-poryadok-po-shagam)
+3. [Что проще и что сложнее автомобилисту](#chto-prosche-i-chto-slozhnee-avtomobilistu)
+4. [Можно ли открыть категорию А при замене прав](#mozhno-li-otkryt-kategoriyu-a-pri-zamene-prav)
+5. [Как открыть категорию А в 2026 году: что изменилось](#kak-otkryt-kategoriyu-a-v-2026-godu-chto-izmenilos)
+6. [Сколько это стоит и сколько занимает](#skolko-eto-stoit-i-skolko-zanimaet)
+7. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -32,6 +45,12 @@ updated: 2026-12-02
 8. Получение нового удостоверения с категориями «В», «А» и «М».
 
 Полный список документов собран в статье [про документы для прав категории А](/page/dokumenty-dlya-prav-kategorii-a-2026/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Что проще и что сложнее автомобилисту
 
@@ -88,17 +107,44 @@ updated: 2026-12-02
 
 Да, в новом удостоверении будут все ваши категории: «В», «А» и автоматически «М».
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Как открыть категорию А в СПб: маршрут по неделям от заявки до прав](/page/kak-otkryt-kategoriyu-a-spb/)
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
-- [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
-- [Пропустил занятия в мотошколе: как вернуться к обучению на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
+- [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+- [Порядок сдачи экзамена на категорию А в ГИБДД СПб: от свидетельства до прав](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
+- [Как открыть категорию А в уже имеющихся правах: что будет с удостоверением](/page/kak-otkryt-kategoriyu-v-pravah/)
+- [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
+- [Как выжать максимум из курсов вождения мотоцикла: 12 приёмов ученика](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
+
+Содержание
+
+1. [Права категории А, если есть В: что говорит закон](#prava-kategorii-a-esli-est-v-chto-govorit-zakon)
+2. [Как открыть категорию А, если есть В: порядок по шагам](#kak-otkryt-kategoriyu-a-esli-est-v-poryadok-po-shagam)
+3. [Что проще и что сложнее автомобилисту](#chto-prosche-i-chto-slozhnee-avtomobilistu)
+4. [Можно ли открыть категорию А при замене прав](#mozhno-li-otkryt-kategoriyu-a-pri-zamene-prav)
+5. [Как открыть категорию А в 2026 году: что изменилось](#kak-otkryt-kategoriyu-a-v-2026-godu-chto-izmenilos)
+6. [Сколько это стоит и сколько занимает](#skolko-eto-stoit-i-skolko-zanimaet)
+7. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

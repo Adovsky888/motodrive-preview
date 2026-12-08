@@ -6,9 +6,19 @@ updated: 2026-11-12
 
 # Первое занятие в мотошколе: что будет, что взять и как подготовиться
 
-12 ноября 2026 · Мотошкола МотоДрайв
+12 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
 
 ![Первое занятие в мотошколе: что будет, что взять и как подготовиться](/media/production-stat-20261114/1586758e3745eddc-195-1000.webp)
+Содержание
+
+1. [Что нужно сделать до первого занятия](#chto-nuzhno-sdelat-do-pervogo-zanyatiya)
+2. [Что надеть и взять с собой](#chto-nadet-i-vzyat-s-soboy)
+3. [Как проходит первое занятие: по шагам](#kak-prohodit-pervoe-zanyatie-po-shagam)
+4. [Какие ошибки делают новички на первом уроке](#kakie-oshibki-delayut-novichki-na-pervom-uroke)
+5. [Как справиться с волнением перед первым уроком](#kak-spravitsya-s-volneniem-pered-pervym-urokom)
+6. [Что будет после первого занятия](#chto-budet-posle-pervogo-zanyatiya)
+7. [Первое занятие в МотоДрайв](#pervoe-zanyatie-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -40,6 +50,12 @@ updated: 2026-11-12
 | Вода | за час на площадке хочется пить даже зимой |
 
 Чего лучше избегать: кеды с тонкой подошвой, шлёпанцы, длинные шарфы, шнурки, которые болтаются.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Как проходит первое занятие: по шагам
 
@@ -102,17 +118,44 @@ updated: 2026-11-12
 
 Это обычная ситуация. Расскажите инструктору, что было сложнее всего, и продолжайте по программе: навык сцепления обычно приходит за несколько занятий.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
+- [Как проходит занятие по вождению мотоцикла на категорию А](/page/kak-prohodit-zanyatie-po-vozhdeniyu-motocikla/)
+- [Что надеть на первое занятие в мотошколе, если защиту выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
+- [Маршрут до крытой мотоплощадки зимой: как проверить заранее](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 - [Первое занятие в мотошколе: как понять, что инструктор вам подходит](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
-- [Пропустил занятия в мотошколе: как вернуться к обучению на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Экзамен на категорию А для тех, кто уже ездит: как подготовиться](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-- [Учиться на мотоцикле друга или в мотошколе: риски самостоятельной практики](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
-- [Открытие мотосезона в СПб для новичка: как подготовиться к первому выезду](/page/otkrytie-motosezona-v-spb-2025/)
+- [Мотоэкипировка на осень: как выбрать и подготовить к холоду и дождю](/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/)
+
+Содержание
+
+1. [Что нужно сделать до первого занятия](#chto-nuzhno-sdelat-do-pervogo-zanyatiya)
+2. [Что надеть и взять с собой](#chto-nadet-i-vzyat-s-soboy)
+3. [Как проходит первое занятие: по шагам](#kak-prohodit-pervoe-zanyatie-po-shagam)
+4. [Какие ошибки делают новички на первом уроке](#kakie-oshibki-delayut-novichki-na-pervom-uroke)
+5. [Как справиться с волнением перед первым уроком](#kak-spravitsya-s-volneniem-pered-pervym-urokom)
+6. [Что будет после первого занятия](#chto-budet-posle-pervogo-zanyatiya)
+7. [Первое занятие в МотоДрайв](#pervoe-zanyatie-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/chem-otlichaetsya-kateg
 updated: 2026-11-21
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Чем отличается категория А от А1 и что выбрать в 2026 году
 
-21 ноября 2026 · Мотошкола МотоДрайв
+21 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Категория А и А1: разница по закону](#kategoriya-a-i-a1-raznica-po-zakonu)
+2. [Чем отличается категория А от А1: сравнение в таблице](#chem-otlichaetsya-kategoriya-a-ot-a1-sravnenie-v-tablice)
+3. [Почему после 18 лет выгоднее сразу категория А](#pochemu-posle-18-let-vygodnee-srazu-kategoriya-a)
+4. [Когда категория А1 действительно имеет смысл](#kogda-kategoriya-a1-deystvitelno-imeet-smysl)
+5. [Как открыть категорию А, если есть А1](#kak-otkryt-kategoriyu-a-esli-est-a1)
+6. [Категория А1 и А: частые заблуждения](#kategoriya-a1-i-a-chastye-zabluzhdeniya)
+7. [Категория А в МотоДрайв](#kategoriya-a-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -34,6 +47,12 @@ updated: 2026-11-21
 | Госпошлина за удостоверение | 4 000 ₽ | 4 000 ₽ |
 
 Самое интересное в нижней половине таблицы. Экзамен для А, А1 и М сдаётся по одному регламенту: колейная доска, габаритный коридор, змейка, скоростное маневрирование, габаритная восьмёрка. Ограничения прав разные, а нагрузка на экзамене одна.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Почему после 18 лет выгоднее сразу категория А
 
@@ -91,17 +110,44 @@ updated: 2026-11-21
 
 Нет. Теория сдаётся по общим билетам, а на площадке пять одинаковых упражнений для А, А1 и М.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
+- [Мотоцикл 125 кубов для первого шага: учёба и права в 2026 году](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
 - [Категория А для водителя с правами B: чем учёба на мотоцикле отличается](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
-- [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
-- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
-- [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
+- [Как правильно падать с мотоцикла: что делать телу за секунду до асфальта](/page/uchimsya-pravilno-padat-s-motocikla/)
+- [Типы мотоциклов: классификация для новичка и какой класс выбрать первым](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
+- [Экипировка новичка в мотошколе: что купить сразу, а что подождёт](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
+
+Содержание
+
+1. [Категория А и А1: разница по закону](#kategoriya-a-i-a1-raznica-po-zakonu)
+2. [Чем отличается категория А от А1: сравнение в таблице](#chem-otlichaetsya-kategoriya-a-ot-a1-sravnenie-v-tablice)
+3. [Почему после 18 лет выгоднее сразу категория А](#pochemu-posle-18-let-vygodnee-srazu-kategoriya-a)
+4. [Когда категория А1 действительно имеет смысл](#kogda-kategoriya-a1-deystvitelno-imeet-smysl)
+5. [Как открыть категорию А, если есть А1](#kak-otkryt-kategoriyu-a-esli-est-a1)
+6. [Категория А1 и А: частые заблуждения](#kategoriya-a1-i-a-chastye-zabluzhdeniya)
+7. [Категория А в МотоДрайв](#kategoriya-a-v-motodrayv)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chem-otlichaetsya-kategoriya-a-ot-a1/#zayavka (ответ ежедневно с 10:00 до 22:00)

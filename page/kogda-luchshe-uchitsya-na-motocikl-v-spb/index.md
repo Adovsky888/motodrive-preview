@@ -4,9 +4,23 @@ url: https://adovsky888.github.io/motodrive-preview/page/kogda-luchshe-uchitsya-
 updated: 2026-12-06
 ---
 
+[Цены, документы, сроки](/stat/#stoimost)
+
 # Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам
 
-6 декабря 2026 · Мотошкола МотоДрайв
+6 декабря 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Когда начинать учиться на права категории А](#kogda-nachinat-uchitsya-na-prava-kategorii-a)
+2. [Календарь обучения на мотоцикл по месяцам](#kalendar-obucheniya-na-motocikl-po-mesyacam)
+3. [Мотошкола зимой: как это работает](#motoshkola-zimoy-kak-eto-rabotaet)
+4. [Обучение на мотоцикл зимой в СПб: на что обратить внимание](#obuchenie-na-motocikl-zimoy-v-spb-na-chto-obratit-vnimanie)
+5. [Мотосезон в СПб 2026: когда открывается и зачем это знать](#motosezon-v-spb-2026-kogda-otkryvaetsya-i-zachem-eto-znat)
+6. [Как совместить учёбу с работой в любой сезон](#kak-sovmestit-uchebu-s-rabotoy-v-lyuboy-sezon)
+7. [Когда лучше учиться на мотоцикл: летом или осенью](#kogda-luchshe-uchitsya-na-motocikl-letom-ili-osenyu)
+8. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -31,6 +45,12 @@ updated: 2026-12-06
 | Сентябрь - ноябрь | Спокойнее, чем весной, можно не спешить | Погода портится, без крытых площадок сложнее |
 
 Таблица описывает общую логику без привязки к датам: погода в Петербурге каждый год разная, и школа сама подскажет, как выглядит загрузка на нужный вам месяц.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Мотошкола зимой: как это работает
 
@@ -97,17 +117,45 @@ updated: 2026-12-06
 
 Нет, курс один и цена одна в любое время года, 25 000 ₽.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Почему взрослому лучше учиться сразу на категорию А](/page/pochemu-luchshe-uchitsya-srazu-na-kategoriyu/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
-- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Мотошкола в СПб зимой: как успеть получить права к мотосезону 2027](/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/)
+- [Категория А зимой в СПб: план обучения, чтобы выехать весной с правами](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
+- [Как успеть получить права категории А к мотосезону в Петербурге](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
+- [Права на мотоцикл зимой в СПб: как учатся на крытых площадках](/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/)
+- [Можно ли начать учиться на категорию А осенью и сдать экзамен до весны](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
+
+Содержание
+
+1. [Когда начинать учиться на права категории А](#kogda-nachinat-uchitsya-na-prava-kategorii-a)
+2. [Календарь обучения на мотоцикл по месяцам](#kalendar-obucheniya-na-motocikl-po-mesyacam)
+3. [Мотошкола зимой: как это работает](#motoshkola-zimoy-kak-eto-rabotaet)
+4. [Обучение на мотоцикл зимой в СПб: на что обратить внимание](#obuchenie-na-motocikl-zimoy-v-spb-na-chto-obratit-vnimanie)
+5. [Мотосезон в СПб 2026: когда открывается и зачем это знать](#motosezon-v-spb-2026-kogda-otkryvaetsya-i-zachem-eto-znat)
+6. [Как совместить учёбу с работой в любой сезон](#kak-sovmestit-uchebu-s-rabotoy-v-lyuboy-sezon)
+7. [Когда лучше учиться на мотоцикл: летом или осенью](#kogda-luchshe-uchitsya-na-motocikl-letom-ili-osenyu)
+8. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

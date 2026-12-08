@@ -4,9 +4,21 @@ url: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-ezdit-na-moto
 updated: 2026-11-27
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026
 
-27 ноября 2026 · Мотошкола МотоДрайв
+27 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Можно ли ездить на мотоцикле с категорией В: что говорит закон](#mozhno-li-ezdit-na-motocikle-s-kategoriey-v-chto-govorit-zak)
+2. [Штраф за вождение мотоцикла без категории А](#shtraf-za-vozhdenie-motocikla-bez-kategorii-a)
+3. [Нужны ли права на мотоцикл, если есть категория В: на чём можно ездить](#nuzhny-li-prava-na-motocikl-esli-est-kategoriya-v-na-chem-mo)
+4. [«Если есть права категории Б, можно ли ездить на мотоцикле на даче»](#esli-est-prava-kategorii-b-mozhno-li-ezdit-na-motocikle-na-d)
+5. [Как открыть категорию А, если есть В](#kak-otkryt-kategoriyu-a-esli-est-v)
+6. [Категория А для автомобилистов в МотоДрайв](#kategoriya-a-dlya-avtomobilistov-v-motodrayv)
+7. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -33,6 +45,12 @@ updated: 2026-11-27
 Кроме штрафа, мотоцикл задерживают: части 1 и 2 статьи 12.7 входят в список оснований для задержания транспортного средства по статье 27.13 КоАП. Дальше эвакуатор, штрафстоянка и хлопоты, чтобы забрать технику. Если мотоцикл чужой, штраф по части 3 получает ещё и владелец, который передал вам руль.
 
 Подробно обо всех вариантах наказаний в статье [штраф за езду на мотоцикле без прав](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Нужны ли права на мотоцикл, если есть категория В: на чём можно ездить
 
@@ -85,17 +103,43 @@ updated: 2026-11-27
 
 Порядок сдачи для открытия новой категории уточните в МРЭО. Билеты для А и В общие, так что автомобилисту теория обычно даётся легко.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Учиться ездить на мотоцикле после 40: с чего начать взрослому новичку](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Категория А для водителя с правами B: чем учёба на мотоцикле отличается](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
+- [Памятка водителю скутера и мопеда: правила езды по городу](/page/pamyatka-dlya-voditelej-skuterov-i-mopedov/)
+- [Без прав в 2026: самокаты, велосипеды, питбайки и моноколёса](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
+- [Интересные факты о мотоциклах и правах категории А: 15 пунктов](/page/15-interesnyh-faktov-moto/)
+- [Какие права нужны на электромотоцикл: проверка по документам модели](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
+- [Зимние тренировки на мотоцикле в крытом ангаре: как подготовиться к весне](/page/zimnie-trenirovki-motociklistov-v-krytom-angare-start-uverennosti-na-vesnu/)
+
+Содержание
+
+1. [Можно ли ездить на мотоцикле с категорией В: что говорит закон](#mozhno-li-ezdit-na-motocikle-s-kategoriey-v-chto-govorit-zak)
+2. [Штраф за вождение мотоцикла без категории А](#shtraf-za-vozhdenie-motocikla-bez-kategorii-a)
+3. [Нужны ли права на мотоцикл, если есть категория В: на чём можно ездить](#nuzhny-li-prava-na-motocikl-esli-est-kategoriya-v-na-chem-mo)
+4. [«Если есть права категории Б, можно ли ездить на мотоцикле на даче»](#esli-est-prava-kategorii-b-mozhno-li-ezdit-na-motocikle-na-d)
+5. [Как открыть категорию А, если есть В](#kak-otkryt-kategoriyu-a-esli-est-v)
+6. [Категория А для автомобилистов в МотоДрайв](#kategoriya-a-dlya-avtomobilistov-v-motodrayv)
+7. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/#zayavka (ответ ежедневно с 10:00 до 22:00)

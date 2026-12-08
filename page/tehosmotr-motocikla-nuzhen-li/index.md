@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/tehosmotr-motocikla-nuz
 updated: 2026-11-27
 ---
 
+[Экипировка и после прав](/stat/#ekipirovka)
+
 # Нужен ли техосмотр мотоциклу в 2026 году
 
-27 ноября 2026 · Мотошкола МотоДрайв
+27 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Техосмотр мотоцикла в 2026 году: короткий ответ](#tehosmotr-motocikla-v-2026-godu-korotkiy-otvet)
+2. [Когда нужна диагностическая карта мотоцикла](#kogda-nuzhna-diagnosticheskaya-karta-motocikla)
+3. [Где пройти техосмотр мотоцикла](#gde-proyti-tehosmotr-motocikla)
+4. [Что проверяют на техосмотре мотоцикла](#chto-proveryayut-na-tehosmotre-motocikla)
+5. [Как подготовить мотоцикл к техосмотру за вечер](#kak-podgotovit-motocikl-k-tehosmotru-za-vecher)
+6. [Нужен ли техосмотр, если мотоцикл старый и вы им пользуетесь давно](#nuzhen-li-tehosmotr-esli-motocikl-staryy-i-vy-im-polzuetes-d)
+7. [Сначала права, потом мотоцикл](#snachala-prava-potom-motocikl)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -41,6 +54,12 @@ updated: 2026-11-27
 3. **Добровольная проверка.** Например, перед покупкой, чтобы понять состояние тормозов и света.
 
 Для ОСАГО на мотоцикл в личном пользовании карта не нужна, страховая не вправе её требовать. Подробно о полисе в статье [ОСАГО на мотоцикл](/page/osago-na-motocikl-2026/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Где пройти техосмотр мотоцикла
 
@@ -111,17 +130,44 @@ updated: 2026-11-27
 
 Если мотоцикл в личном пользовании и зарегистрирован, штрафа за отсутствие техосмотра нет. Но за неисправности, например не работающий стоп-сигнал, могут оштрафовать по КоАП.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
-- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
+- [Обязательный экзамен для мотоциклистов: зачем он нужен и что проверяет](/page/ekzamen-dlya-motociklistov-chto-proveryaet/)
+- [Учиться на мотоцикле друга или в мотошколе: риски самостоятельной практики](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
+- [10 вопросов начинающего мотоциклиста, которые неловко задать вслух](/page/10-voprosov-nachinayuschego-motociklista/)
+- [Как выжать максимум из курсов вождения мотоцикла: 12 приёмов ученика](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
+- [Подготовка мотоцикла к сезону после зимы: 7 шагов и чек-лист](/page/7-shagov-po-podgotovke-motocikla-k-vesennemu-sezonu/)
+
+Содержание
+
+1. [Техосмотр мотоцикла в 2026 году: короткий ответ](#tehosmotr-motocikla-v-2026-godu-korotkiy-otvet)
+2. [Когда нужна диагностическая карта мотоцикла](#kogda-nuzhna-diagnosticheskaya-karta-motocikla)
+3. [Где пройти техосмотр мотоцикла](#gde-proyti-tehosmotr-motocikla)
+4. [Что проверяют на техосмотре мотоцикла](#chto-proveryayut-na-tehosmotre-motocikla)
+5. [Как подготовить мотоцикл к техосмотру за вечер](#kak-podgotovit-motocikl-k-tehosmotru-za-vecher)
+6. [Нужен ли техосмотр, если мотоцикл старый и вы им пользуетесь давно](#nuzhen-li-tehosmotr-esli-motocikl-staryy-i-vy-im-polzuetes-d)
+7. [Сначала права, потом мотоцикл](#snachala-prava-potom-motocikl)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tehosmotr-motocikla-nuzhen-li/#zayavka (ответ ежедневно с 10:00 до 22:00)

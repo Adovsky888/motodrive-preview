@@ -6,9 +6,19 @@ updated: 2026-11-23
 
 # За что штрафуют мотоциклистов: 10 частых нарушений и статьи КоАП
 
-23 ноября 2026 · Мотошкола МотоДрайв
+23 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
 
 ![За что штрафуют мотоциклистов: 10 частых нарушений и статьи КоАП](/media/production-stat-20261114/75b5fcaf314e57c8-Shtraf_moto.jpg)
+Содержание
+
+1. [Как часто мотоциклистов останавливает ДПС](#kak-chasto-motociklistov-ostanavlivaet-dps)
+2. [Самые частые нарушения мотоциклистов](#samye-chastye-narusheniya-motociklistov)
+3. [Езда без категории А: самый дорогой и самый частый случай](#ezda-bez-kategorii-a-samyy-dorogoy-i-samyy-chastyy-sluchay)
+4. [Шлем, номер и выхлоп: штрафы, которых легко избежать](#shlem-nomer-i-vyhlop-shtrafy-kotoryh-legko-izbezhat)
+5. [Что делать, если остановил инспектор](#chto-delat-esli-ostanovil-inspektor)
+6. [Как не получить штраф: чек-лист перед выездом](#kak-ne-poluchit-shtraf-chek-list-pered-vyezdom)
+7. [Права категории А без штрафов с первого дня](#prava-kategorii-a-bez-shtrafov-s-pervogo-dnya)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -38,6 +48,12 @@ updated: 2026-11-23
 | Мотоцикл не поставлен на учёт | ст. 12.1 | на учёт ставят в установленный срок после покупки |
 
 Срок постановки на учёт проверьте в статье про [постановку мотоцикла на учёт](/page/postanovka-motocikla-na-uchet-2026/), там разобраны документы и порядок.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Езда без категории А: самый дорогой и самый частый случай
 
@@ -95,17 +111,44 @@ updated: 2026-11-23
 
 Да, полис обязателен на всё время, пока мотоцикл используется на дорогах. Можно оформить полис на сезон, подробности в отдельной статье про ОСАГО.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Опасные мифы начинающих мотоциклистов: 10 заблуждений и как всё на самом деле](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
-- [Жесты мотоциклистов: что значат знаки рукой и ногой на дороге](/page/signaly-i-zhesty-motociklistov-kakie-est-i-chto-znachat/)
-- [7 ошибок неопытных мотоциклистов в технике езды и как их исправить](/page/7-populyarnyh-oshibok-neopytnyh-motociklistov/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
+- [Ответственность мотоциклиста: за что отвечает водитель мотоцикла](/page/otvetstvennost-za-upravlenie-motociklom/)
+- [ПДД для мотоциклиста на дороге: 8 правил, которые нарушают чаще всего](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
+- [Страх падения и скорости на мотоцикле: как с ним работают в мотошколе](/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/)
+- [Пять сценариев, из-за которых мечта о мотоцикле так и остаётся мечтой](/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/)
+- [Летний мотошлем: как выбрать шлем для жары с хорошей вентиляцией](/page/kak-vybrat-letnij-motoshlem-polnyj-gid-dlya-komfortnoj-i-bezopasnoj-ezdy/)
+
+Содержание
+
+1. [Как часто мотоциклистов останавливает ДПС](#kak-chasto-motociklistov-ostanavlivaet-dps)
+2. [Самые частые нарушения мотоциклистов](#samye-chastye-narusheniya-motociklistov)
+3. [Езда без категории А: самый дорогой и самый частый случай](#ezda-bez-kategorii-a-samyy-dorogoy-i-samyy-chastyy-sluchay)
+4. [Шлем, номер и выхлоп: штрафы, которых легко избежать](#shlem-nomer-i-vyhlop-shtrafy-kotoryh-legko-izbezhat)
+5. [Что делать, если остановил инспектор](#chto-delat-esli-ostanovil-inspektor)
+6. [Как не получить штраф: чек-лист перед выездом](#kak-ne-poluchit-shtraf-chek-list-pered-vyezdom)
+7. [Права категории А без штрафов с первого дня](#prava-kategorii-a-bez-shtrafov-s-pervogo-dnya)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-chasto-i-za-chto-shtrafuyut-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

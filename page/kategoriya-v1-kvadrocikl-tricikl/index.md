@@ -4,9 +4,23 @@ url: https://adovsky888.github.io/motodrive-preview/page/kategoriya-v1-kvadrocik
 updated: 2026-11-24
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Категория В1: права на квадроцикл и трицикл, кому они нужны
 
-24 ноября 2026 · Мотошкола МотоДрайв
+24 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Категория В1: что это по закону](#kategoriya-v1-chto-eto-po-zakonu)
+2. [Категория В1 с какого возраста](#kategoriya-v1-s-kakogo-vozrasta)
+3. [Права на квадроцикл и трицикл: что дают категории А и В](#prava-na-kvadrocikl-i-tricikl-chto-dayut-kategorii-a-i-v)
+4. [Права на квадроцикл: дорожный или внедорожный](#prava-na-kvadrocikl-dorozhnyy-ili-vnedorozhnyy)
+5. [Права на трицикл](#prava-na-tricikl)
+6. [Чем квадроцикл отличается от мотоцикла в управлении](#chem-kvadrocikl-otlichaetsya-ot-motocikla-v-upravlenii)
+7. [Кому реально нужна отдельная категория В1](#komu-realno-nuzhna-otdelnaya-kategoriya-v1)
+8. [Категория А в МотоДрайв для квадроциклистов](#kategoriya-a-v-motodrayv-dlya-kvadrociklistov)
+9. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -23,6 +37,12 @@ updated: 2026-11-24
 ## Категория В1 с какого возраста
 
 Подкатегорию В1 получают с 18 лет, так же как категории А и В (статья 26 закона № 196-ФЗ). Для сравнения, мотоциклы до 125 см³ (подкатегория А1) и мопеды (категория М) доступны с 16 лет. Лёгкие квадрициклы, которые по характеристикам приравнены к мопедам, относятся к категории М, для них возраст тоже 16 лет.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Права на квадроцикл и трицикл: что дают категории А и В
 
@@ -93,17 +113,45 @@ updated: 2026-11-24
 
 Да. Даже лёгкий квадрицикл, приравненный к мопеду, требует категории М, которую получают с 16 лет.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
-- [Нужны ли права на электромотоцикл и электроскутер в 2026 году](/page/prava-na-elektromotocikl-2026/)
-- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Какие права нужны на электромотоцикл: проверка по документам модели](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
-- [Права на питбайк, мопед, скутер и квадроцикл: сводная таблица категорий](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
+- [Типы мотоциклов: классификация для новичка и какой класс выбрать первым](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
+- [Категория А для водителя с правами B: какие навыки пригодятся, а какие мешают](/page/kak-poluchit-kategoriyu-2024/)
+- [Категория А зимой в СПб: план обучения, чтобы выехать весной с правами](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
+- [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+- [Как успеть получить права категории А к мотосезону в Петербурге](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
+
+Содержание
+
+1. [Категория В1: что это по закону](#kategoriya-v1-chto-eto-po-zakonu)
+2. [Категория В1 с какого возраста](#kategoriya-v1-s-kakogo-vozrasta)
+3. [Права на квадроцикл и трицикл: что дают категории А и В](#prava-na-kvadrocikl-i-tricikl-chto-dayut-kategorii-a-i-v)
+4. [Права на квадроцикл: дорожный или внедорожный](#prava-na-kvadrocikl-dorozhnyy-ili-vnedorozhnyy)
+5. [Права на трицикл](#prava-na-tricikl)
+6. [Чем квадроцикл отличается от мотоцикла в управлении](#chem-kvadrocikl-otlichaetsya-ot-motocikla-v-upravlenii)
+7. [Кому реально нужна отдельная категория В1](#komu-realno-nuzhna-otdelnaya-kategoriya-v1)
+8. [Категория А в МотоДрайв для квадроциклистов](#kategoriya-a-v-motodrayv-dlya-kvadrociklistov)
+9. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-v1-kvadrocikl-tricikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

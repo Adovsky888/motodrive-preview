@@ -6,199 +6,199 @@ updated: 2026-12-08
 
 # Полезные статьи, страница 4
 
-[![](/media/production-stat-20261114/91df0777c36bc740-164-1000.webp)](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
+[![](/media/production-stat-20261114/4f8f978a91f693dd-podgotovka-k-kategorii-a-praktika-1000.jpg)](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 
-23 ноября 2026
+12 ноября 2026
 
-### [Подготовка мотоцикла к весне 2026: чек-лист расконсервации после зимы](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
+### [Экзамен на категорию А для тех, кто уже ездит: как подготовиться](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 
-Расконсервация мотоцикла после зимы делается в шесть шагов: зарядить и проверить аккумулятор, оценить бензин в баке, заменить или проверить масло, почистить...
+Опытному мотоциклисту без категории А всё равно нужно пройти обучение в мотошколе: экзамен экстерном не сдают. На площадке ГИБДД стаж помогает меньше, чем...
 
-[![](/media/production-stat-20261114/d6f596e498f016e9-162-1000.webp)](/page/prava-kategorii-v-spb-2026/)
-
-14 ноября 2026
-
-### [Права категории А в СПб в 2026 году: что действует сейчас](/page/prava-kategorii-v-spb-2026/)
-
-В 2026 году права категории А в Петербурге получают с 18 лет только после обучения в мотошколе. Госпошлина за удостоверение 4 000 ₽ (с 1 сентября 2025),...
-
-[![](/media/production-stat-20261114/1954643840939445-161-1152.webp)](/page/s-novym-godom-budushchie-motociklisty/)
-
-4 декабря 2026
-
-### [План будущего мотоциклиста на январь-март: зима для прав категории А](/page/s-novym-godom-budushchie-motociklisty/)
-
-Если начать в январе, к открытию сезона права категории А обычно уже на руках: в среднем путь занимает около 1,5 месяца. Январь уходит на медсправку и...
-
-[![](/media/production-stat-20261114/1cb08644f3daf6ad-153-1000.webp)](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
-
-21 ноября 2026
-
-### [Как получить права категории А в СПб: чек-лист с документами на каждом шаге](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
-
-Чтобы получить права категории А в СПб, нужно пройти медкомиссию по форме 003-В/у, отучиться в мотошколе, сдать теорию и площадку в ГИБДД и оплатить...
-
-[![](/media/production-stat-20261114/3cd82a96631a9274-152-1000.webp)](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
-
-14 ноября 2026
-
-### [Мотоцикл в дождь и туман: техника безопасной езды для новичка](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
-
-В дождь у мотоцикла меньше сцепления с дорогой, поэтому все действия делают плавно: газ, тормоз, наклон. Дистанцию увеличивают, разметку, люки и рельсы...
-
-[![](/media/production-stat-20261114/77d75a0c53b27924-147-1152.webp)](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
-
-25 ноября 2026
-
-### [Езда на мотоцикле осенью в Петербурге: листья, дождь, рельсы и ранние сумерки](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
-
-Осенью мотоциклисту мешают четыре вещи: мокрые листья и разметка, трамвайные рельсы, холодные шины и короткий световой день. Ездить можно, если плавно...
-
-[![](/media/production-stat-20261114/01295dfc761b26b0-144-800.webp)](/page/pochemu-stoit-zapisatsya-na-obuchenie-v-motoshkolu-imenno-pod-konec-leta/)
+[![](/media/production-stat-20261114/cade6f1e908d9cfb-196-601.webp)](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 
 26 ноября 2026
 
-### [Записаться в мотошколу в конце лета: что вы выигрываете](/page/pochemu-stoit-zapisatsya-na-obuchenie-v-motoshkolu-imenno-pod-konec-leta/)
+### [Получили права категории А: чек-лист на первый месяц](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 
-Если записаться в мотошколу в августе, при среднем сроке обучения около 1,5 месяца права появятся в сентябре или начале октября. Это даёт несколько недель...
+После получения прав категории А сначала проверьте данные в удостоверении, затем подберите экипировку и мотоцикл, оформите ОСАГО и поставьте мотоцикл на...
 
-[![](/media/production-stat-20261114/730582f3c0f54b24-143-1000.webp)](/page/ekspress-obuchenie-na-motocikle-spb/)
+[![](/media/production-stat-20261114/2dbeb2fc6e3263d5-194-1000.webp)](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
-21 ноября 2026
+26 ноября 2026
 
-### [Интенсивное обучение на мотоцикл в СПб: как собрать плотный график](/page/ekspress-obuchenie-na-motocikle-spb/)
+### [Дополнительные занятия перед экзаменом на категорию А: когда они нужны](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
-Плотный график на категорию А в СПб выглядит так: медсправка в первую неделю, теория каждый день понемногу, 2-4 занятия практики в неделю по 60 минут. 20...
+Дополнительные занятия нужны, если вы не проходите все пять упражнений подряд без ошибок или если между концом курса и экзаменом прошло много времени....
 
-[![](/media/production-stat-20261114/b9a07fb6e31d26dc-142-1000.webp)](/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/)
-
-23 ноября 2026
-
-### [Почему мотошколу нельзя выбирать только по цене: что прячется за дешёвым курсом](/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/)
-
-Сравнивать мотошколы стоит по итоговой сумме до прав, а не по цифре в рекламе. В МотоДрайв курс категории А стоит 25 000 ₽ и включает 20 часов практики,...
-
-[![](/media/production-stat-20261114/7e59fb9e94981ffd-141-1152.webp)](/page/moto-meropriyatiya-letom-2025-goda-v-sankt-peterburge/)
+[![](/media/production-stat-20261114/1586758e3745eddc-195-1000.webp)](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 
 12 ноября 2026
 
-### [Мотомероприятия в Петербурге летом: гид для новичка с правами А](/page/moto-meropriyatiya-letom-2025-goda-v-sankt-peterburge/)
+### [Первое занятие в мотошколе: что будет, что взять и как подготовиться](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 
-Летом в Петербурге проходят открытия и закрытия мотосезона, мотопробеги, слёты клубов, фестивали и трек-дни. Новичку лучше начинать с городского события без...
+Первое занятие в мотошколе длится 60 минут и почти целиком проходит на площадке с инструктором: устройство органов управления, посадка, работа сцеплением...
 
-[![](/media/production-stat-20261114/4820e9bf29ce4317-140-1152.webp)](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
+[![](/media/production-stat-20261114/e3fb6bd1a4a8272d-193-1184.webp)](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 
-14 ноября 2026
+10 ноября 2026
 
-### [Какие права нужны на электромотоцикл: проверка по документам модели](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
+### [Можно ли начать учиться на категорию А осенью и сдать экзамен до весны](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 
-Категорию для электромотоцикла определяет то, что записано в ЭПТС или ПТС: категория транспортного средства, мощность электродвигателя и максимальная...
+Начать учиться на категорию А осенью можно и даже удобно: в СПб права в среднем получают примерно через 1,5 месяца, а на крытых площадках занятия и экзамен...
 
-[![](/media/production-stat-20261114/97fcae6eabc8b5f5-139-1152.webp)](/page/kakoj-shtraf-za-ezdu-bez-prav-na-motocikle-v-sankt-peterburge-v-2025-godu/)
-
-25 ноября 2026
-
-### [Остановили на мотоцикле без прав в Петербурге: разбор пяти ситуаций](/page/kakoj-shtraf-za-ezdu-bez-prav-na-motocikle-v-sankt-peterburge-v-2025-godu/)
-
-Если у вас никогда не было категории «А», езда на мотоцикле наказывается штрафом 5 000-15 000 ₽ по ч. 1 ст. 12.7 КоАП, права категории «В» тут не помогают....
-
-[![](/media/production-stat-20261114/acf2791da6a20bbe-136-800.webp)](/page/kakie-plyusy-obucheniya-na-kategoriyu-letom-v-sankt-peterburge/)
-
-12 ноября 2026
-
-### [Обучение на категорию А летом в Петербурге: плюсы, минусы и жара](/page/kakie-plyusy-obucheniya-na-kategoriyu-letom-v-sankt-peterburge/)
-
-Летом в Петербурге учиться на категорию А удобно: сухая площадка, длинный световой день и возможность ездить сразу после экзамена. Минусы - жара в...
-
-[![](/media/production-stat-20261114/80b522e78606c45b-135-800.webp)](/page/kak-otkryt-kategoriyu-a-spb/)
-
-27 ноября 2026
-
-### [Как открыть категорию А в СПб: маршрут по неделям от заявки до прав](/page/kak-otkryt-kategoriyu-a-spb/)
-
-Чтобы открыть категорию А в СПб, нужно пройти обучение в мотошколе, получить медсправку 003-В/у, сдать теорию и площадку в ГИБДД и оплатить госпошлину 4 000...
-
-[![](/media/production-stat-20261114/640f217cf8e0c58f-134-1000.webp)](/page/kak-poluchit-prava-na-motocikl/)
-
-21 ноября 2026
-
-### [Как получить права на мотоцикл с нуля, если у вас нет никаких прав](/page/kak-poluchit-prava-na-motocikl/)
-
-Чтобы получить права на мотоцикл с нуля, нужно пройти медкомиссию, отучиться в мотошколе, сдать в ГИБДД теорию (20 вопросов) и практику на площадке,...
-
-[![](/media/production-stat-20261114/77dfefc9083f393e-133-1000.webp)](/page/motofestival-moto-drajv-2025-rasshiryaet-programmu-8-iyunya-na-scene-vystupit-feduk/)
-
-15 ноября 2026
-
-### [Первый мотофестиваль своим ходом: как поехать из Петербурга](/page/motofestival-moto-drajv-2025-rasshiryaet-programmu-8-iyunya-na-scene-vystupit-feduk/)
-
-На первый мотофестиваль за городом новичку стоит ехать после нескольких сотен километров самостоятельной езды, с запасом времени и остановками каждые 1-1,5...
-
-[![](/media/production-stat-20261114/00bdebe89f397827-132-1000.webp)](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
-
-19 ноября 2026
-
-### [10 весенних опасностей для мотоциклиста в Петербурге](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
-
-Весной в Петербурге мотоциклиста подводят песок и остатки реагентов на асфальте, ямы после зимы, холодные шины и асфальт, водители, отвыкшие замечать...
-
-[![](/media/production-stat-20261114/191b20affba6e52c-131-1000.webp)](/page/kak-nauchitsya-ezdit-na-motocikle/)
-
-27 ноября 2026
-
-### [Как научиться ездить на мотоцикле: порядок навыков от первой посадки до города](/page/kak-nauchitsya-ezdit-na-motocikle/)
-
-Научиться ездить на мотоцикле проще всего по лестнице навыков: посадка и органы управления, трогание на сцеплении, торможение, повороты и медленный манёвр,...
-
-[![](/media/production-stat-20261114/96f0cc9448275813-130-1000.webp)](/page/sdat-na-prava-na-motocikl-polnoe-rukovodstvo/)
+[![](/media/production-stat-20261114/e837581bffd9f174-192-1024.webp)](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 
 11 ноября 2026
 
-### [Как сдать на права на мотоцикл: дорожная карта от записи до прав](/page/sdat-na-prava-na-motocikl-polnoe-rukovodstvo/)
+### [Что надеть на первое занятие в мотошколе, если защиту выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 
-Чтобы сдать на права на мотоцикл, нужно пройти медкомиссию, отучиться в мотошколе, сдать внутренний экзамен, затем теорию и площадку в ГИБДД и оплатить...
+Если шлем, перчатки, налокотники и наколенники выдаёт школа, на первое занятие нужны закрытая обувь с жёсткой подошвой выше щиколотки, плотные длинные штаны...
 
-[![](/media/production-stat-20261114/7a48605df62a2179-128-1152.webp)](/page/otkrytie-motosezona-v-spb-2025/)
+[![](/media/production-stat-20261114/aca2c81e2c2677ed-191-1000.webp)](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 
-4 декабря 2026
+23 ноября 2026
 
-### [Открытие мотосезона в СПб для новичка: как подготовиться к первому выезду](/page/otkrytie-motosezona-v-spb-2025/)
+### [Можно ли научиться ездить на мотоцикле, если не умеешь на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 
-Перед открытием мотосезона в Петербурге новичку стоит проверить мотоцикл после зимы (шины, тормоза, цепь, аккумулятор), экипировку и документы, включая...
+Да, научиться ездить на мотоцикле можно, даже если вы никогда не катались на велосипеде. Мотоцикл держит равновесие за счёт скорости и массы, и в мотошколе...
 
-[![](/media/production-stat-20261114/30b3b379b106913f-127-1152.webp)](/page/7-shagov-po-podgotovke-motocikla-k-vesennemu-sezonu/)
+[![](/media/production-stat-20261114/568bd8ff4f0d4162-189-1000.webp)](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
+
+13 ноября 2026
+
+### [Категория А для водителя с правами B: чем учёба на мотоцикле отличается](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
+
+Автомобилисту на курсе категории А помогают знание ПДД и опыт чтения дороги, но технику управления придётся строить заново: сцепление и передний тормоз под...
+
+[![](/media/production-stat-20261114/00bc3039a7a6276b-190-1184.webp)](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+
+14 ноября 2026
+
+### [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+
+Курс категории А в МотоДрайв включает 20 часов практики по 60 минут с личным инструктором, и этого хватает, чтобы с нуля подготовиться к 5 упражнениям...
+
+[![](/media/production-stat-20261114/87fd09dec4c0e5ac-188-1000.webp)](/page/kak-postroit-grafik-obucheniya-v-motoshkole-esli-vy-rabotaete-ili-uchites/)
+
+17 ноября 2026
+
+### [Мотошкола при плотном графике: как учиться, если работаете или учитесь](/page/kak-postroit-grafik-obucheniya-v-motoshkole-esli-vy-rabotaete-ili-uchites/)
+
+Работающим и студентам удобнее всего ставить два-три практических занятия по 60 минут в неделю в постоянные слоты и слушать онлайн-теорию в записи в дороге....
+
+[![](/media/production-stat-20261114/4bb8c60b61ba9ebf-187-1000.webp)](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
 
 18 ноября 2026
 
-### [Подготовка мотоцикла к сезону после зимы: 7 шагов и чек-лист](/page/7-shagov-po-podgotovke-motocikla-k-vesennemu-sezonu/)
+### [Ошибки новичков на мотоплощадке в первые недели и как их исправить](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
 
-После зимнего хранения мотоцикл готовят к сезону в 7 шагов: заряжают аккумулятор, проверяют шины, меняют масло и смотрят жидкости, чистят и смазывают цепь,...
+В первые недели новички чаще всего смотрят под переднее колесо, зажимают руль, резко бросают сцепление, тормозят только передним тормозом и ставят ногу на...
 
-[![](/media/production-stat-20261114/b82328b42d36865a-126-800.webp)](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
+[![](/media/production-stat-20261114/2516a8807114c708-186-1200.webp)](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
+
+18 ноября 2026
+
+### [Учиться на мотоцикле друга или в мотошколе: риски самостоятельной практики](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
+
+Самостоятельная практика на чужом мотоцикле опасна по трём причинам: нет закрытой площадки и защиты, ошибки закрепляются без контроля инструктора, а езда...
+
+[![](/media/production-stat-20261114/5d1535711309adee-185-1000.webp)](/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/)
+
+19 ноября 2026
+
+### [Страх падения и скорости на мотоцикле: как с ним работают в мотошколе](/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/)
+
+Страх падения и скорости на мотоцикле снимается порядком обучения: сначала малая скорость и остановка, потом умение удержать и поднять мотоцикл, затем...
+
+[![](/media/production-stat-20261114/a38c351fd8cbe38c-183-1184.webp)](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
+
+26 ноября 2026
+
+### [Экипировка новичка в мотошколе: что купить сразу, а что подождёт](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
+
+Во время курса в МотоДрайв покупать экипировку не нужно: шлем, перчатки, налокотники и наколенники выдаёт школа. Свою защиту разумно собирать к концу...
+
+[![](/media/production-stat-20261114/d8374dc8c72dd82d-182-1000.webp)](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
 
 27 ноября 2026
 
-### [Опасные мифы начинающих мотоциклистов: 10 заблуждений и как всё на самом деле](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
+### [Документы для записи в мотошколу на категорию А: что взять на договор](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
 
-Самые опасные мифы новичков касаются торможения, экипировки и уверенности, что «меня все видят». Передний тормоз даёт большую часть замедления, экипировка...
+Для записи в мотошколу на категорию А обычно нужен паспорт и медицинская справка формы 003-В/у, точный список уточняется в офисе при заключении договора....
 
-[![](/media/production-stat-20261114/fb9d6e7a61447fbd-125-1024.webp)](/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/)
+[![](/media/production-stat-20261114/be72a4c6f8e11c5b-181-1000.webp)](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 
-18 ноября 2026
+14 ноября 2026
 
-### [Обучение на права категории А в Санкт-Петербурге: что учесть из-за города](/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/)
+### [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 
-В Петербурге обучение на категорию А упирается в погоду и короткий сезон, поэтому выгоднее учиться на крытой площадке зимой или весной. В МотоДрайв курс...
+Тронуться и проехать по прямой новичок обычно учится за первые 1-2 часа практики. Пять экзаменационных упражнений на площадке осваивают примерно за 20 часов...
 
-[![](/media/production-stat-20261114/2db7f9d08ace99e8-124-800.webp)](/page/motokursy/)
+[![](/media/production-stat-20261114/2f1ccff4f78a1fbe-180-1000.webp)](/page/chto-delat-esli-ne-poluchaetsya-zmejka-na-motocikle/)
 
-22 ноября 2026
+17 ноября 2026
 
-### [Мотокурсы на категорию А в СПб: из чего состоит курс и что входит в цену](/page/motokursy/)
+### [Не получается змейка на мотоцикле: разбор по симптомам](/page/chto-delat-esli-ne-poluchaetsya-zmejka-na-motocikle/)
 
-Мотокурсы на категорию А состоят из теории ПДД, практики на закрытой площадке и подготовки к пяти упражнениям экзамена ГИБДД. В МотоДрайв курс стоит 25 000...
+Если не получается змейка на мотоцикле, причина почти всегда в одном из трёх: взгляд под колесо, неровный газ или работа только рулём без корпуса. Лечится...
 
-[1](/stat/)[2](/stat/2/)[3](/stat/3/)4[5](/stat/5/)[6](/stat/6/)
+[![](/media/production-stat-20261114/0f5e5d28d1e7100d-179-1000.webp)](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
+
+11 ноября 2026
+
+### [Равновесие на мотоцикле на малой скорости: техника и упражнения](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
+
+На малой скорости мотоцикл держится за счёт трёх вещей: взгляда вперёд по траектории, работы сцеплением в зоне частичного включения при ровном газе и...
+
+[![](/media/production-stat-20261114/ac0fc9beb39dbd35-178-1184.webp)](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
+
+3 декабря 2026
+
+### [Почему мотоцикл глохнет у новичка: разбор по ситуациям на площадке](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
+
+У новичка мотоцикл чаще всего глохнет в трёх ситуациях: при торможении с включённой передачей и отпущенным сцеплением, на малой скорости без поддержки газом...
+
+[![](/media/production-stat-20261114/d49be0ed25a152ea-177-1184.webp)](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
+
+4 декабря 2026
+
+### [Подготовка к экзамену в ГИБДД на категорию А: план на последние 2 недели](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
+
+За две недели до экзамена на категорию А нужно закрыть три задачи: довести теорию до стабильных ответов без ошибок, отработать все пять упражнений площадки...
+
+[![](/media/production-stat-20261114/7545f3a536210229-176-1184.webp)](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
+
+15 ноября 2026
+
+### [Страх перед мотоциклом: как новичку решиться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
+
+Страх перед мотоциклом есть почти у всех новичков, и он не мешает получить права. Помогает разобрать, чего именно вы боитесь, начать с личного инструктора и...
+
+[![](/media/production-stat-20261114/341d274c3c7b5515-175-1200.webp)](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
+
+2 декабря 2026
+
+### [Как успеть получить права категории А к мотосезону в Петербурге](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
+
+В среднем от начала обучения до прав в МотоДрайв проходит около 1,5 месяца. Чтобы встретить сезон в Петербурге с правами, разумно отсчитать от желаемой даты...
+
+[![](/media/production-stat-20261114/e6bf1ebd27a69a07-174-1200.webp)](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
+
+12 ноября 2026
+
+### [4 мифа о мотошколе: что на самом деле происходит на обучении](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
+
+Самые частые мифы о мотошколе: что можно научиться самому и сдать экстерном, что обучение занимает полгода, что зимой мотошколы закрыты и что экзамен в...
+
+[![](/media/production-stat-20261114/a878219085adcc8e-173-1000.webp)](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
+
+16 ноября 2026
+
+### [Мотоцикл 125 кубов для первого шага: учёба и права в 2026 году](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
+
+На мотоцикл до 125 см³ и до 11 кВт нужна категория А1 (с 16 лет) или А (с 18 лет). Учатся на 125-кубовых мотоциклах потому, что они лёгкие, предсказуемые и...
+
+[1](/stat/)[2](/stat/2/)[3](/stat/3/)4[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)[10](/stat/10/)[11](/stat/11/)[12](/stat/12/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/4/#zayavka (ответ ежедневно с 10:00 до 22:00)

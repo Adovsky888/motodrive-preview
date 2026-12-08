@@ -4,9 +4,21 @@ url: https://adovsky888.github.io/motodrive-preview/page/pochemu-zavalivayut-ekz
 updated: 2026-12-08
 ---
 
+[Экзамен](/stat/#ekzamen)
+
 # Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке
 
-8 декабря 2026 · Мотошкола МотоДрайв
+8 декабря 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Почему не сдают экзамен на мотоцикл: общая картина](#pochemu-ne-sdayut-ekzamen-na-motocikl-obschaya-kartina)
+2. [Ошибки на экзамене категории А: топ-10](#oshibki-na-ekzamene-kategorii-a-top-10)
+3. [Как не завалить экзамен на мотоцикл: разбор главных ошибок](#kak-ne-zavalit-ekzamen-na-motocikl-razbor-glavnyh-oshibok)
+4. [Ошибки до площадки: на чём ещё теряют экзамен](#oshibki-do-ploschadki-na-chem-esche-teryayut-ekzamen)
+5. [Как сдать экзамен на мотоцикл с первого раза](#kak-sdat-ekzamen-na-motocikl-s-pervogo-raza)
+6. [Как готовят к экзамену в МотоДрайв](#kak-gotovyat-k-ekzamenu-v-motodrayv)
+7. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -34,6 +46,12 @@ updated: 2026-12-08
 | 8 | Не уложился в 35 секунд | Скоростное маневрирование | Ровный темп, тренировка с секундомером |
 | 9 | Тормозил в наклоне | Скоростное маневрирование | Сначала выпрямиться, потом тормозить |
 | 10 | Зажался от волнения | Везде | Прогон экзамена целиком на тренировках |
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Как не завалить экзамен на мотоцикл: разбор главных ошибок
 
@@ -94,17 +112,43 @@ updated: 2026-12-08
 
 Да, если упражнения отработаны и теория выучена по темам. По данным МотоДрайв, 89% учеников школы сдают с первого раза.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
-- [Экзамен на категорию А для тех, кто уже ездит: как подготовиться](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-- [Почему мотоцикл глохнет у новичка: разбор по ситуациям на площадке](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
-- [Почему взрослому лучше учиться сразу на категорию А](/page/pochemu-luchshe-uchitsya-srazu-na-kategoriyu/)
-- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Можно ли начать учиться на категорию А осенью и сдать экзамен до весны](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
+- [Категория А для водителя с правами B: чем учёба на мотоцикле отличается](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
+- [Мотошкола в СПб зимой: как успеть получить права к мотосезону 2027](/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/)
+- [Крытая площадка для мотошколы зимой: что проверить перед записью в СПб](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
+- [Как сдать теорию на права на мотоцикл: план подготовки на три недели](/page/kak-sdat-ekzamen-na-prava-na-motocikl-teoriya-2025/)
+
+Содержание
+
+1. [Почему не сдают экзамен на мотоцикл: общая картина](#pochemu-ne-sdayut-ekzamen-na-motocikl-obschaya-kartina)
+2. [Ошибки на экзамене категории А: топ-10](#oshibki-na-ekzamene-kategorii-a-top-10)
+3. [Как не завалить экзамен на мотоцикл: разбор главных ошибок](#kak-ne-zavalit-ekzamen-na-motocikl-razbor-glavnyh-oshibok)
+4. [Ошибки до площадки: на чём ещё теряют экзамен](#oshibki-do-ploschadki-na-chem-esche-teryayut-ekzamen)
+5. [Как сдать экзамен на мотоцикл с первого раза](#kak-sdat-ekzamen-na-motocikl-s-pervogo-raza)
+6. [Как готовят к экзамену в МотоДрайв](#kak-gotovyat-k-ekzamenu-v-motodrayv)
+7. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/#zayavka (ответ ежедневно с 10:00 до 22:00)

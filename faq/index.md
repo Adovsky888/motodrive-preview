@@ -1,10 +1,29 @@
 ---
-title: Частые вопросы о мотошколе и правах категории А в СПб: цены, сроки, документы, зима
+title: Вопросы о правах категории А в СПб: цены, сроки, зима | МотоДрайв
 url: https://adovsky888.github.io/motodrive-preview/faq/
 updated: 2026-12-08
 ---
 
 # Частые вопросы о мотошколе и правах категории А
+
+Содержание
+
+1. [Сколько стоит получить права на мотоцикл (категория А) в Санкт-Петербурге в МотоДрайв?](#skolko-stoit-poluchit-prava-na-motocikl-kategoriya-a-v-sankt)
+2. [Какой курс выбрать?](#kakoy-kurs-vybrat)
+3. [Можно ли учиться на мотоцикл зимой в СПб?](#mozhno-li-uchitsya-na-motocikl-zimoy-v-spb)
+4. [Сколько времени занимает обучение на категорию А?](#skolko-vremeni-zanimaet-obuchenie-na-kategoriyu-a)
+5. [Какие документы нужны для записи в мотошколу?](#kakie-dokumenty-nuzhny-dlya-zapisi-v-motoshkolu)
+6. [Нужен ли свой мотоцикл и экипировка?](#nuzhen-li-svoy-motocikl-i-ekipirovka)
+7. [На каком мотоцикле сдают экзамен в ГИБДД?](#na-kakom-motocikle-sdayut-ekzamen-v-gibdd)
+8. [Какой процент учеников сдаёт с первого раза?](#kakoy-procent-uchenikov-sdaet-s-pervogo-raza)
+9. [Есть ли пробное занятие?](#est-li-probnoe-zanyatie)
+10. [Можно ли вернуть деньги, если передумаю?](#mozhno-li-vernut-dengi-esli-peredumayu)
+11. [Где находятся площадки МотоДрайв?](#gde-nahodyatsya-ploschadki-motodrayv)
+12. [Как проходит теория?](#kak-prohodit-teoriya)
+13. [С какого возраста можно получить права категории А?](#s-kakogo-vozrasta-mozhno-poluchit-prava-kategorii-a)
+14. [Можно ли сдавать экзамен самостоятельно, без группы школы?](#mozhno-li-sdavat-ekzamen-samostoyatelno-bez-gruppy-shkoly)
+15. [Какие дополнительные расходы бывают кроме стоимости курса?](#kakie-dopolnitelnye-rashody-byvayut-krome-stoimosti-kursa)
+16. [Как записаться?](#kak-zapisatsya)
 
 ## Сколько стоит получить права на мотоцикл (категория А) в Санкт-Петербурге в МотоДрайв?
 
@@ -69,6 +88,37 @@ updated: 2026-12-08
 ## Как записаться?
 
 Оставьте заявку на сайте, администратор свяжется с вами (ежедневно с 10:00 до 22:00). Затем приезжаете в удобный офис, заключаете договор и начинаете занятия, обычно уже на этой неделе.
+
+Содержание
+
+1. [Сколько стоит получить права на мотоцикл (категория А) в Санкт-Петербурге в МотоДрайв?](#skolko-stoit-poluchit-prava-na-motocikl-kategoriya-a-v-sankt)
+2. [Какой курс выбрать?](#kakoy-kurs-vybrat)
+3. [Можно ли учиться на мотоцикл зимой в СПб?](#mozhno-li-uchitsya-na-motocikl-zimoy-v-spb)
+4. [Сколько времени занимает обучение на категорию А?](#skolko-vremeni-zanimaet-obuchenie-na-kategoriyu-a)
+5. [Какие документы нужны для записи в мотошколу?](#kakie-dokumenty-nuzhny-dlya-zapisi-v-motoshkolu)
+6. [Нужен ли свой мотоцикл и экипировка?](#nuzhen-li-svoy-motocikl-i-ekipirovka)
+7. [На каком мотоцикле сдают экзамен в ГИБДД?](#na-kakom-motocikle-sdayut-ekzamen-v-gibdd)
+8. [Какой процент учеников сдаёт с первого раза?](#kakoy-procent-uchenikov-sdaet-s-pervogo-raza)
+9. [Есть ли пробное занятие?](#est-li-probnoe-zanyatie)
+10. [Можно ли вернуть деньги, если передумаю?](#mozhno-li-vernut-dengi-esli-peredumayu)
+11. [Где находятся площадки МотоДрайв?](#gde-nahodyatsya-ploschadki-motodrayv)
+12. [Как проходит теория?](#kak-prohodit-teoriya)
+13. [С какого возраста можно получить права категории А?](#s-kakogo-vozrasta-mozhno-poluchit-prava-kategorii-a)
+14. [Можно ли сдавать экзамен самостоятельно, без группы школы?](#mozhno-li-sdavat-ekzamen-samostoyatelno-bez-gruppy-shkoly)
+15. [Какие дополнительные расходы бывают кроме стоимости курса?](#kakie-dopolnitelnye-rashody-byvayut-krome-stoimosti-kursa)
+16. [Как записаться?](#kak-zapisatsya)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/faq/#zayavka (ответ ежедневно с 10:00 до 22:00)

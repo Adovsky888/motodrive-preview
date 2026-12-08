@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/prava-na-elektromotocik
 updated: 2026-12-02
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Нужны ли права на электромотоцикл и электроскутер в 2026 году
 
-2 декабря 2026 · Мотошкола МотоДрайв
+2 декабря 2026 · 5 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Нужны ли права на электромотоцикл: как закон делит электротехнику](#nuzhny-li-prava-na-elektromotocikl-kak-zakon-delit-elektrote)
+2. [Нужны ли права на электроскутер](#nuzhny-li-prava-na-elektroskuter)
+3. [Электромотоцикл: какая категория](#elektromotocikl-kakaya-kategoriya)
+4. [Электромопед: права и возраст](#elektromoped-prava-i-vozrast)
+5. [Что будет, если ездить на электромотоцикле без прав](#chto-budet-esli-ezdit-na-elektromotocikle-bez-prav)
+6. [Как проверить электротехнику перед покупкой](#kak-proverit-elektrotehniku-pered-pokupkoy)
+7. [Электромотоцикл и обучение на категорию А](#elektromotocikl-i-obuchenie-na-kategoriyu-a)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -35,6 +48,12 @@ updated: 2026-12-02
 - Скорость выше 50 км/ч: это мотоцикл. Нужна подкатегория А1 или категория А.
 
 Популярные городские электроскутеры с мощными моторами, которые едут быстрее 50 км/ч, уже мотоциклы. На них права В не действуют, нужна А1 или А. Подробнее о скутерах в статье [права на мопед и скутер](/page/prava-na-moped-i-skuter-kategoriya-m-2026/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Электромотоцикл: какая категория
 
@@ -92,17 +111,44 @@ updated: 2026-12-02
 
 Нет. Электросамокат относится к средствам индивидуальной мобильности, водительские права для него не нужны.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
 - [Какие права нужны на электромотоцикл: проверка по документам модели](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
-- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
-- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [От самоката до мотоцикла: какие навыки и права нужны на каждой ступени](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
+- [Права на питбайк, мопед, скутер и квадроцикл: сводная таблица категорий](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
+- [Мотоцикл в Индии: права, аренда и правила для туриста из России](/page/motocikl-v-indii-prava-i-arenda/)
+- [Мотоцикл 125 кубов для первого шага: учёба и права в 2026 году](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
+
+Содержание
+
+1. [Нужны ли права на электромотоцикл: как закон делит электротехнику](#nuzhny-li-prava-na-elektromotocikl-kak-zakon-delit-elektrote)
+2. [Нужны ли права на электроскутер](#nuzhny-li-prava-na-elektroskuter)
+3. [Электромотоцикл: какая категория](#elektromotocikl-kakaya-kategoriya)
+4. [Электромопед: права и возраст](#elektromoped-prava-i-vozrast)
+5. [Что будет, если ездить на электромотоцикле без прав](#chto-budet-esli-ezdit-na-elektromotocikle-bez-prav)
+6. [Как проверить электротехнику перед покупкой](#kak-proverit-elektrotehniku-pered-pokupkoy)
+7. [Электромотоцикл и обучение на категорию А](#elektromotocikl-i-obuchenie-na-kategoriyu-a)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-elektromotocikl-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/prava-na-moped-i-skuter
 updated: 2026-11-18
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Права на мопед и скутер в 2026: категория М и когда права не нужны
 
-18 ноября 2026 · Мотошкола МотоДрайв
+18 ноября 2026 · 6 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Права на мопед: что такое мопед по ПДД](#prava-na-moped-chto-takoe-moped-po-pdd)
+2. [Права на скутер: мопед это или мотоцикл](#prava-na-skuter-moped-eto-ili-motocikl)
+3. [Категория М со скольки лет](#kategoriya-m-so-skolki-let)
+4. [Нужны ли права на скутер, если есть категория В](#nuzhny-li-prava-na-skuter-esli-est-kategoriya-v)
+5. [Когда права на мопед и скутер не нужны](#kogda-prava-na-moped-i-skuter-ne-nuzhny)
+6. [Мопед и скутер в городе: на что обратить внимание](#moped-i-skuter-v-gorode-na-chto-obratit-vnimanie)
+7. [Что выбрать взрослому: М, А1 или сразу А](#chto-vybrat-vzroslomu-m-a1-ili-srazu-a)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -34,6 +47,12 @@ updated: 2026-11-18
 | больше 125 см³ | мотоцикл | только А |
 
 Смотрите в ПТС или электронный паспорт, там указаны объём, мощность и категория. Наклейка «50» на пластике ничего не доказывает, если мотор переделан. Подробнее о лёгких мотоциклах в статье [категория А1](/page/kategoriya-a1-chto-eto/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Категория М со скольки лет
 
@@ -100,17 +119,44 @@ updated: 2026-11-18
 
 Нет. Электросамокат относится к средствам индивидуальной мобильности, водительское удостоверение для него не требуется.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
 - [Права на питбайк, мопед, скутер и квадроцикл: сводная таблица категорий](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
-- [Нужны ли права на электромотоцикл и электроскутер в 2026 году](/page/prava-na-elektromotocikl-2026/)
-- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
+- [От самоката до мотоцикла: какие навыки и права нужны на каждой ступени](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
+- [Типы мотоциклов: классификация для новичка и какой класс выбрать первым](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
 - [Дополнительные занятия перед экзаменом на категорию А: когда они нужны](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
+- [Права на мотоцикл зимой в СПб: как учатся на крытых площадках](/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/)
+
+Содержание
+
+1. [Права на мопед: что такое мопед по ПДД](#prava-na-moped-chto-takoe-moped-po-pdd)
+2. [Права на скутер: мопед это или мотоцикл](#prava-na-skuter-moped-eto-ili-motocikl)
+3. [Категория М со скольки лет](#kategoriya-m-so-skolki-let)
+4. [Нужны ли права на скутер, если есть категория В](#nuzhny-li-prava-na-skuter-esli-est-kategoriya-v)
+5. [Когда права на мопед и скутер не нужны](#kogda-prava-na-moped-i-skuter-ne-nuzhny)
+6. [Мопед и скутер в городе: на что обратить внимание](#moped-i-skuter-v-gorode-na-chto-obratit-vnimanie)
+7. [Что выбрать взрослому: М, А1 или сразу А](#chto-vybrat-vzroslomu-m-a1-ili-srazu-a)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-moped-i-skuter-kategoriya-m-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

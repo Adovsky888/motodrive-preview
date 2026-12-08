@@ -1,5 +1,5 @@
 ---
-title: Мотошкола в СПб МотоДрайв: права категории А за 25 000 ₽, крытые площадки, обучение зимой
+title: Мотошкола в СПб МотоДрайв: права категории А за 25 000 ₽
 url: https://adovsky888.github.io/motodrive-preview/
 updated: 2026-12-08
 ---
@@ -91,7 +91,7 @@ updated: 2026-12-08
 - Организация экзамена в ГИБДД
 - 100% гарантия возврата, если передумаете
 
-Отдельно: госпошлина и медкомиссия. [Полный расчёт →](/ceny/)
+Отдельно платятся только госпошлина 4 000 ₽ и медкомиссия: итог около 33 000 ₽, без скрытых доплат. [Цена без сюрпризов →](/ceny/)
 
 ### Чему научитесь
 
@@ -166,7 +166,7 @@ updated: 2026-12-08
 
 ВсеКрытые
 
-[м. Василеостровская · крытая](/address/vasileostrovskaja/)[м. Дунайская · крытая](/address/sofiyskaya/)[м. Кировский Завод · крытая](/address/kirovskyzavod/)[м. Московская · крытая](/address/moskovskaya/)[м. Московские ворота · крытая](/address/moskovskie-vorota/)[м. Озерки · крытая](/address/ozerki/)[м. Площадь Мужества · крытая](/address/politehnicheskaja/)[м. Улица Дыбенко · крытая](/address/dybenko/)[м. Автово](/address/Kazakova/)[м. Бухарестская](/address/bu/)[м. Комендантский проспект](/address/krestovskij-ostrov/)[м. Комендантский проспект](/address/parashutnaya/)[м. Ладожская](/address/ladozhskaja/)[м. Обводный канал](/address/Gluhoozerskoe/)[м. Проспект ветеранов](/address/PartizanaGermana/)[м. пр. Ветеранов](/address/Veteranov/)
+[м. Василеостровская · крытая](/address/vasileostrovskaja/)[м. Дунайская · крытая](/address/sofiyskaya/)[м. Кировский Завод · крытая](/address/kirovskyzavod/)[м. Московская · крытая](/address/moskovskaya/)[м. Московские ворота · крытая](/address/moskovskie-vorota/)[м. Озерки · крытая](/address/ozerki/)[м. Площадь Мужества · крытая](/address/politehnicheskaja/)[м. Улица Дыбенко · крытая](/address/dybenko/)[м. Автово](/address/Kazakova/)[м. Бухарестская](/address/bu/)[м. Комендантский проспект, Гаккелевская 21а](/address/krestovskij-ostrov/)[м. Комендантский проспект, Парашютная 60к2](/address/parashutnaya/)[м. Ладожская](/address/ladozhskaja/)[м. Обводный канал](/address/Gluhoozerskoe/)[м. Проспект Ветеранов, Маршала Жукова 76к1](/address/PartizanaGermana/)[м. Проспект Ветеранов, Ветеранов 167к2](/address/Veteranov/)
 
 ## Отзывы учеников
 

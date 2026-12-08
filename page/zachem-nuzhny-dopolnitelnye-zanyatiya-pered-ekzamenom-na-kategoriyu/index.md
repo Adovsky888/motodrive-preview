@@ -6,9 +6,20 @@ updated: 2026-11-26
 
 # Дополнительные занятия перед экзаменом на категорию А: когда они нужны
 
-26 ноября 2026 · Мотошкола МотоДрайв
+26 ноября 2026 · 5 мин чтения · Мотошкола МотоДрайв
 
 ![Дополнительные занятия перед экзаменом на категорию А: когда они нужны](/media/production-stat-20261114/2dbeb2fc6e3263d5-194-1000.webp)
+Содержание
+
+1. [Зачем вообще нужны дополнительные занятия перед экзаменом](#zachem-voobsche-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamen)
+2. [Признаки, что вам стоит добрать практику](#priznaki-chto-vam-stoit-dobrat-praktiku)
+3. [Самопроверка по пяти упражнениям](#samoproverka-po-pyati-uprazhneniyam)
+4. [Как потратить дополнительные часы с толком](#kak-potratit-dopolnitelnye-chasy-s-tolkom)
+5. [Дополнительные часы против пересдачи](#dopolnitelnye-chasy-protiv-peresdachi)
+6. [Кому дополнительные часы нужны чаще других](#komu-dopolnitelnye-chasy-nuzhny-chasche-drugih)
+7. [Когда дополнительные занятия не нужны](#kogda-dopolnitelnye-zanyatiya-ne-nuzhny)
+8. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -35,6 +46,12 @@ updated: 2026-11-26
 - на экзаменационном прогоне от волнения ошибаетесь там, где обычно не ошибаетесь.
 
 О самых частых провалах на площадке есть отдельный разбор: [почему заваливают экзамен на категорию А](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Самопроверка по пяти упражнениям
 
@@ -109,17 +126,45 @@ updated: 2026-11-26
 
 Желательно хотя бы один прогон. За месяц без практики чувство сцепления и точность торможения заметно теряются.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
-- [Пропустил занятия в мотошколе: как вернуться к обучению на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
-- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
+- [Дневник занятий в мотошколе: как отслеживать прогресс на категорию А](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
+- [Путь ученика от записи до прав: какие эмоции ждут на каждом этапе](/page/kak-ya-sdaval-na-moto-prava/)
+- [Экзамен на категорию А для тех, кто уже ездит: как подготовиться](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
+- [Документы для записи в мотошколу на категорию А: что взять на договор](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
+- [Обучение на мотоцикл в СПб в 2026 году: что важно знать перед записью](/page/obuchenie-na-motocikl-v-spb-2026/)
+
+Содержание
+
+1. [Зачем вообще нужны дополнительные занятия перед экзаменом](#zachem-voobsche-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamen)
+2. [Признаки, что вам стоит добрать практику](#priznaki-chto-vam-stoit-dobrat-praktiku)
+3. [Самопроверка по пяти упражнениям](#samoproverka-po-pyati-uprazhneniyam)
+4. [Как потратить дополнительные часы с толком](#kak-potratit-dopolnitelnye-chasy-s-tolkom)
+5. [Дополнительные часы против пересдачи](#dopolnitelnye-chasy-protiv-peresdachi)
+6. [Кому дополнительные часы нужны чаще других](#komu-dopolnitelnye-chasy-nuzhny-chasche-drugih)
+7. [Когда дополнительные занятия не нужны](#kogda-dopolnitelnye-zanyatiya-ne-nuzhny)
+8. [Как это устроено в МотоДрайв](#kak-eto-ustroeno-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/#zayavka (ответ ежедневно с 10:00 до 22:00)

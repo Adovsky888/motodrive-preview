@@ -4,9 +4,22 @@ url: https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-pitb
 updated: 2026-11-30
 ---
 
+[Категории и права](/stat/#kategorii)
+
 # Нужны ли права на питбайк в 2026 году и где на нём можно ездить
 
-30 ноября 2026 · Мотошкола МотоДрайв
+30 ноября 2026 · 6 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Нужны ли права на питбайк: короткий ответ](#nuzhny-li-prava-na-pitbayk-korotkiy-otvet)
+2. [Питбайк: какая категория по закону](#pitbayk-kakaya-kategoriya-po-zakonu)
+3. [Почему на питбайке нельзя ездить по дорогам даже с правами](#pochemu-na-pitbayke-nelzya-ezdit-po-dorogam-dazhe-s-pravami)
+4. [Права на питбайк со скольки лет](#prava-na-pitbayk-so-skolki-let)
+5. [Где можно ездить на питбайке легально](#gde-mozhno-ezdit-na-pitbayke-legalno)
+6. [Что проверить перед покупкой питбайка](#chto-proverit-pered-pokupkoy-pitbayka)
+7. [Питбайк как первый шаг к мотоциклу](#pitbayk-kak-pervyy-shag-k-motociklu)
+8. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -36,6 +49,12 @@ updated: 2026-11-30
 - больше 125 см³ - только категория А.
 
 Детские электрические питбайки с маленьким мотором могут формально попасть в категорию мопедов, но на дороге им тоже нужны права категории М. Подробнее про лёгкие мотоциклы в статье [категория А1](/page/kategoriya-a1-chto-eto/).
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Почему на питбайке нельзя ездить по дорогам даже с правами
 
@@ -102,17 +121,44 @@ updated: 2026-11-30
 
 Только если у него есть паспорт транспортного средства и он соответствует требованиям для дорог. Большинство питбайков продают без документов для регистрации.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Нужны ли права на электромотоцикл и электроскутер в 2026 году](/page/prava-na-elektromotocikl-2026/)
-- [Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
-- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
+- [Какие мотоциклы нельзя выводить на дороги общего пользования](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
+- [Без прав в 2026: самокаты, велосипеды, питбайки и моноколёса](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
+- [Езда на заднем колесе на мотоцикле: когда за это можно браться](/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/)
+- [Со скольки лет можно получить права на мотоцикл: возраст по категориям](/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/)
+- [Можно ли научиться ездить на мотоцикле, если не умеешь на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
+
+Содержание
+
+1. [Нужны ли права на питбайк: короткий ответ](#nuzhny-li-prava-na-pitbayk-korotkiy-otvet)
+2. [Питбайк: какая категория по закону](#pitbayk-kakaya-kategoriya-po-zakonu)
+3. [Почему на питбайке нельзя ездить по дорогам даже с правами](#pochemu-na-pitbayke-nelzya-ezdit-po-dorogam-dazhe-s-pravami)
+4. [Права на питбайк со скольки лет](#prava-na-pitbayk-so-skolki-let)
+5. [Где можно ездить на питбайке легально](#gde-mozhno-ezdit-na-pitbayke-legalno)
+6. [Что проверить перед покупкой питбайка](#chto-proverit-pered-pokupkoy-pitbayka)
+7. [Питбайк как первый шаг к мотоциклу](#pitbayk-kak-pervyy-shag-k-motociklu)
+8. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-pitbajk-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

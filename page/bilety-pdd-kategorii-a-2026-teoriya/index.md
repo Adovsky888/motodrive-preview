@@ -4,9 +4,23 @@ url: https://adovsky888.github.io/motodrive-preview/page/bilety-pdd-kategorii-a-
 updated: 2026-11-30
 ---
 
+[Экзамен](/stat/#ekzamen)
+
 # Билеты ПДД категории А в 2026: как устроен теоретический экзамен
 
-30 ноября 2026 · Мотошкола МотоДрайв
+30 ноября 2026 · 6 мин чтения · Мотошкола МотоДрайв
+
+Содержание
+
+1. [Билеты ABM: какие билеты сдают на категорию А](#bilety-abm-kakie-bilety-sdayut-na-kategoriyu-a)
+2. [Экзамен по теории категория А: правила](#ekzamen-po-teorii-kategoriya-a-pravila)
+3. [Теория категория А: как готовиться](#teoriya-kategoriya-a-kak-gotovitsya)
+4. [Билеты на экзамен категории А: где чаще ошибаются](#bilety-na-ekzamen-kategorii-a-gde-chasche-oshibayutsya)
+5. [Какие правила мотоциклисту важно знать сверх билетов](#kakie-pravila-motociklistu-vazhno-znat-sverh-biletov)
+6. [Как не растеряться на теории в день экзамена](#kak-ne-rasteryatsya-na-teorii-v-den-ekzamena)
+7. [Что происходит после теории](#chto-proishodit-posle-teorii)
+8. [Теория в МотоДрайв](#teoriya-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
 
 Коротко
 
@@ -44,6 +58,12 @@ updated: 2026-11-30
 6. **Ошибка в дополнительных вопросах.** Не сдан.
 
 Главная ловушка в пункте 4. Тематические блоки собраны из близких тем, и если вы плаваете в какой-то теме, две ошибки часто попадают именно в один блок.
+
+Права категории А за 25 000 ₽
+
+20 часов практики с инструктором, крытые площадки у метро, экзамен вместе с группой школы.
+
+[Записаться](#zayavka)
 
 ## Теория категория А: как готовиться
 
@@ -121,17 +141,45 @@ updated: 2026-11-30
 
 Нет, подкатегория «А1» сдаётся по тем же билетам ABM.
 
-**Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
+МотоДрайв, Санкт-Петербург
 
-[Записаться](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
+Права категории А за 25 000 ₽
+
+20 часов практики с личным инструктором, можно с полного нуля. Бензин, мотоцикл и экипировка включены. 9 крытых площадок у метро, занятия круглый год.
+
+[Записаться →](#zayavka) [Что входит](/vozhdenie-motocikla-kursi/)
 
 ## Читайте также
 
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
-- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
-- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
+- [Как сдать теорию на права на мотоцикл: план подготовки на три недели](/page/kak-sdat-ekzamen-na-prava-na-motocikl-teoriya-2025/)
+- [Как устроено обучение на категорию А: от заявки до экзамена в ГИБДД](/page/kak-prohodit-obuchenie-na-kategoriyu/)
+- [Как проходит обучение в мотошколе МотоДрайв: от заявки до прав](/page/kak-prohodit-obuchenie-v-motoshkole-motodrajv/)
+- [ПДД категории А: как выучить правила к экзамену без зубрёжки](/page/kak-vyuchit-pdd-kategorii-a/)
+- [Подготовка к экзамену в ГИБДД на категорию А: план на последние 2 недели](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
+
+Содержание
+
+1. [Билеты ABM: какие билеты сдают на категорию А](#bilety-abm-kakie-bilety-sdayut-na-kategoriyu-a)
+2. [Экзамен по теории категория А: правила](#ekzamen-po-teorii-kategoriya-a-pravila)
+3. [Теория категория А: как готовиться](#teoriya-kategoriya-a-kak-gotovitsya)
+4. [Билеты на экзамен категории А: где чаще ошибаются](#bilety-na-ekzamen-kategorii-a-gde-chasche-oshibayutsya)
+5. [Какие правила мотоциклисту важно знать сверх билетов](#kakie-pravila-motociklistu-vazhno-znat-sverh-biletov)
+6. [Как не растеряться на теории в день экзамена](#kak-ne-rasteryatsya-na-teorii-v-den-ekzamena)
+7. [Что происходит после теории](#chto-proishodit-posle-teorii)
+8. [Теория в МотоДрайв](#teoriya-v-motodrayv)
+9. [Частые вопросы](#chastye-voprosy)
+
+Права категории А
+
+~~34 900 ₽~~ **25 000 ₽**
+
+- 20 часов практики с инструктором
+- Бензин, мотоцикл и экипировка включены
+- 9 крытых площадок у метро, круглый год
+
+[Записаться →](#zayavka)
+
+Ответим ежедневно с 10:00 до 22:00
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/bilety-pdd-kategorii-a-2026-teoriya/#zayavka (ответ ежедневно с 10:00 до 22:00)
