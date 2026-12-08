@@ -99,11 +99,11 @@ updated: 2026-11-24
 
 ## Читайте также
 
-- [Права на мопед и скутер в 2026: категория М, возраст и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
-- [Нужны ли права на питбайк, мопед, скутер, квадроцикл в 2024 году?](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
-- [Нужны ли права на электромотоцикл в 2025 году: подробный разбор законодательства и практики](/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/)
+- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
+- [Нужны ли права на электромотоцикл и электроскутер в 2026 году](/page/prava-na-elektromotocikl-2026/)
+- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
-- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-v1-kvadrocikl-tricikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

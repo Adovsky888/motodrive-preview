@@ -108,10 +108,10 @@ updated: 2026-12-02
 ## Читайте также
 
 - [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Первый мотоцикл после мотошколы: что купить в 2026 году](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 - [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
+- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-posle-50-let/#zayavka (ответ ежедневно с 10:00 до 22:00)

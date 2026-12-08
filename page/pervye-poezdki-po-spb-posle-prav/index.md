@@ -101,11 +101,11 @@ updated: 2026-12-04
 
 ## Читайте также
 
-- [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
+- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Документы для получения прав категории А: полный список на 2026 год](/page/dokumenty-dlya-prav-kategorii-a-2026/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervye-poezdki-po-spb-posle-prav/#zayavka (ответ ежедневно с 10:00 до 22:00)

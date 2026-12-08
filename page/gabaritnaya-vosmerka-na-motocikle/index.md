@@ -120,11 +120,11 @@ updated: 2026-11-18
 
 ## Читайте также
 
+- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 - [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
 - [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
 - [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
-- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gabaritnaya-vosmerka-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

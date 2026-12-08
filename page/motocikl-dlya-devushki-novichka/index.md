@@ -100,10 +100,10 @@ updated: 2026-11-12
 
 ## Читайте также
 
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 - [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [За сколько можно купить недорогой мотоцикл в 2024 году для новичка?](/page/za-skolko-mozhno-kupit-ne-dorogoj-motocikl-v-2024-godu-dlya-novichka/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
 - [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 
 ---

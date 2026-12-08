@@ -97,9 +97,9 @@ updated: 2026-11-30
 
 ## Читайте также
 
-- [Как научиться держать равновесие на мотоцикле на малой скорости](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
 - [Экстренное торможение на мотоцикле: техника и как тренировать](/page/ekstrennoe-tormozhenie-na-motocikle/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 - [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
 

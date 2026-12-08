@@ -118,10 +118,10 @@ updated: 2026-11-27
 ## Читайте также
 
 - [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
-- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tehosmotr-motocikla-nuzhen-li/#zayavka (ответ ежедневно с 10:00 до 22:00)

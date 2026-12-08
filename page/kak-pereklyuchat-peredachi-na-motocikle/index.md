@@ -110,10 +110,10 @@ updated: 2026-11-27
 ## Читайте также
 
 - [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
-- [Типичные ошибки новичков на площадке и как мы помогаем их исправить](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
-- [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
-- [Моя история - какие ошибки на мотоцикле могут стоить жизни](/page/moya-istoriya-kakie-oshibki-na-motocikle-mogut-stoit-zhizni/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-pereklyuchat-peredachi-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -97,11 +97,11 @@ updated: 2026-11-21
 
 ## Читайте также
 
-- [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
 - [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
 - [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
-- [Права на мопед и скутер в 2026: категория М, возраст и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
+- [Права на мопед и скутер в 2026: категория М и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
 - [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
+- [Мотошкола рядом с метро в Петербурге: как выбрать площадку по району](/page/motoshkola-ryadom-s-metro-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chem-otlichaetsya-kategoriya-a-ot-a1/#zayavka (ответ ежедневно с 10:00 до 22:00)

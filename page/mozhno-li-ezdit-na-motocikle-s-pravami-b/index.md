@@ -1,10 +1,10 @@
 ---
-title: Можно ли ездить на мотоцикле с правами B: ответ и штраф | МотоДрайв
+title: Можно ли ездить на мотоцикле с правами B: штраф | МотоДрайв
 url: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/
 updated: 2026-11-27
 ---
 
-# Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026
+# Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026
 
 27 ноября 2026 · Мотошкола МотоДрайв
 
@@ -92,10 +92,10 @@ updated: 2026-11-27
 ## Читайте также
 
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
-- [Можно ли, как и где лучше ездить на мотоцикле зимой](/page/kak-ezdit-na-motocikle-zimoj/)
-- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
-- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
+- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -106,7 +106,7 @@ updated: 2026-11-30
 
 - [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
-- [Как сдать экзамен на права на мотоцикл: теория 2025 год](/page/kak-sdat-ekzamen-na-prava-na-motocikl-teoriya-2025/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 - [Мотоцикл для девушки-новичка: посадка, вес и что выбрать первым](/page/motocikl-dlya-devushki-novichka/)
 

@@ -108,11 +108,11 @@ updated: 2026-11-24
 
 ## Читайте также
 
-- [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
+- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
 - [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
-- [Пересдача экзамена на мотоцикл: сроки 7 и 30 дней и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
-- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Пересдача экзамена на мотоцикл: сроки в 2026 году и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/osago-na-motocikl-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

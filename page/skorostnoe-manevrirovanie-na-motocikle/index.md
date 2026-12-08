@@ -130,7 +130,7 @@ updated: 2026-11-21
 - [Экстренное торможение на мотоцикле: техника и как тренировать](/page/ekstrennoe-tormozhenie-na-motocikle/)
 - [Колейная доска на экзамене категории А: размеры, ошибки и техника проезда](/page/kolejnaya-doska-na-motocikle/)
 - [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
-- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/skorostnoe-manevrirovanie-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

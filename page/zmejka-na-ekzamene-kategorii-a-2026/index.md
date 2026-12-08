@@ -111,7 +111,7 @@ updated: 2026-11-27
 - [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 - [Скоростное маневрирование на экзамене категории А: 35 секунд и экстренное торможение](/page/skorostnoe-manevrirovanie-na-motocikle/)
 - [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
-- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zmejka-na-ekzamene-kategorii-a-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

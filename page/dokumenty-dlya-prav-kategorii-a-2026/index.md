@@ -113,11 +113,11 @@ updated: 2026-11-18
 
 ## Читайте также
 
-- [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
 - [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 - [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
-- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 - [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/dokumenty-dlya-prav-kategorii-a-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

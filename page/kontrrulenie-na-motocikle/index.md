@@ -104,11 +104,11 @@ updated: 2026-11-24
 
 ## Читайте также
 
-- [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-- [Как научиться держать равновесие на мотоцикле на малой скорости](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
-- [Как научиться ездить на мотоцикле](/page/kak-nauchitsya-ezdit-na-motocikle/)
-- [Как научиться ездить на заднем колесе на мотоцикле](/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/)
+- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kontrrulenie-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)
