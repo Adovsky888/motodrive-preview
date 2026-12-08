@@ -205,8 +205,8 @@ updated: 2026-09-06
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 - [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/#zayavka (ответ ежедневно с 10:00 до 22:00)

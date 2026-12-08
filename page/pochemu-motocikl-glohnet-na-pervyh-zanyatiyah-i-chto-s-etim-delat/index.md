@@ -121,11 +121,11 @@ updated: 2026-07-07
 
 ## Читайте также
 
+- [Пересдача экзамена на мотоцикл: сроки 7 и 30 дней и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
 - [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 - [Мотоцикл - это не талант. Инструктор объяснил, почему у многих получается с 1-го занятия](/page/motocikl-eto-ne-talant-instruktor-obyasnil-pochemu-u-mnogih-poluchaetsya-s-1-go-zanyatiya/)
 - [Почему важно подготовить мотоцикл к зимовке и как это сделать](/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -45,11 +45,11 @@ updated: 2019-03-27
 
 ## Читайте также
 
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
 - [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 - [Как проходит первое занятие в мотошколе: чего ждать новичку](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 - [Что надеть на первое занятие в мотошколе, если экипировку выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
-- [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/90/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -123,9 +123,9 @@ updated: 2025-08-31
 
 - [Что нужно знать о правах и обучении в 2026 году? 125 куб. см - ваш первый шаг в мир мотоциклов](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
 - [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [ОСАГО на мотоцикл в 2026: нужно ли, от чего зависит цена, сезонная страховка](/page/osago-na-motocikl-2026/)
 - [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -47,8 +47,8 @@ updated: 2023-10-07
 - [Как снизить риск ДТП на мотоцикле: советы от профессионалов](/page/kak-snizit-risk-dtp-na-motocikle-sovety-ot-professionalov/)
 - [На двух колёсах в будущее: Правила дорожного движения для мотоциклистов в 2024 году](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
 - [Общие правила дорожного движения для мотоциклистов](/page/102/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/izmenenie-polosy-dvizheniya-moto/#zayavka (ответ ежедневно с 10:00 до 22:00)

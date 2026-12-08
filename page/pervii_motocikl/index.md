@@ -40,11 +40,11 @@ updated: 2023-07-30
 
 ## Читайте также
 
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Как трогаться на мотоцикле и не глохнуть: сцепление и газ для новичка](/page/kak-trogatsya-na-motocikle-i-ne-glohnut/)
+- [Мотоцикл для девушки-новичка: посадка, вес и что выбрать первым](/page/motocikl-dlya-devushki-novichka/)
 - [Что нужно знать о правах и обучении в 2026 году? 125 куб. см - ваш первый шаг в мир мотоциклов](/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/)
 - [Первый мотоцикл после мотошколы: что купить в 2026 году](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
-- [Топ-5 китайских мотоциклов для новичка в 2025 году](/page/top-5-kitajskih-motociklov-dlya-novichka-v-2025-godu/)
-- [За сколько можно купить недорогой мотоцикл в 2024 году для новичка?](/page/za-skolko-mozhno-kupit-ne-dorogoj-motocikl-v-2024-godu-dlya-novichka/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervii_motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

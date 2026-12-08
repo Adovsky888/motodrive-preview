@@ -42,10 +42,10 @@ updated: 2018-10-31
 ## Читайте также
 
 - [Осмотр мотоцикла перед выездом](/page/75/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
 - [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/81/#zayavka (ответ ежедневно с 10:00 до 22:00)

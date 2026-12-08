@@ -70,8 +70,8 @@ updated: 2024-07-13
 - [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
 - [Почему стоит записаться на обучение в мотошколу именно под конец лета](/page/pochemu-stoit-zapisatsya-na-obuchenie-v-motoshkolu-imenno-pod-konec-leta/)
 - [Как выбрать мотошколу или мотоинструктора: руководство для успешного обучения](/page/kak-vybrat-motoshkolu-ili-motoinstruktora-rukovodstvo-dlya-uspeshnogo-obucheniya/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как записаться в мотошколу вдвоём и подобрать курс каждому](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Чем отличается категория А от А1 и что выбрать в 2026 году](/page/chem-otlichaetsya-kategoriya-a-ot-a1/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/#zayavka (ответ ежедневно с 10:00 до 22:00)

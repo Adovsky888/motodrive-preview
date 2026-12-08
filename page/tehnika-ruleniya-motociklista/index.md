@@ -44,11 +44,11 @@ updated: 2023-09-15
 
 ## Читайте также
 
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Экстренное торможение на мотоцикле: техника и как тренировать](/page/ekstrennoe-tormozhenie-na-motocikle/)
+- [Колейная доска на экзамене категории А: размеры, ошибки и техника проезда](/page/kolejnaya-doska-na-motocikle/)
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-- [Техника безопасного вождения при дождливой и туманной погоде](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
-- [Топ-10 опасностей для мотоциклиста весной](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
-- [10 глупых вопросов начинающего мотоциклиста](/page/10-voprosov-nachinayuschego-motociklista/)
-- [Медицинские аспекты мотоциклиста: что делать при травме мотоциклиста и как предотвратить их](/page/medicinskie-aspekty-motociklista-chto-delat-pri-travme-motociklista-i-kak-predotvratit-ih/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tehnika-ruleniya-motociklista/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -104,11 +104,11 @@ updated: 2021-10-11
 
 ## Читайте также
 
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Мотошкола - обучение категории А весной в СПб](/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
-- [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
-- [Мотоправа категории А в Санкт-Петербурге](/page/moto-prava-kategorii-v-sankt-peterburge/)
+- [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pdd/#zayavka (ответ ежедневно с 10:00 до 22:00)

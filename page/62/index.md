@@ -35,10 +35,10 @@ updated: 2015-10-07
 ## Читайте также
 
 - [Подводные камни при выборе первого мотоцикла](/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
 - [Обучение вождению мотоцикла в СПб 2026: Сезон открыт!](/page/obuchenie-na-motocikl-v-spb-2026/)
 - [Эволюция двухколесного брата: от самоката до мотоцикла](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
-- [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/62/#zayavka (ответ ежедневно с 10:00 до 22:00)

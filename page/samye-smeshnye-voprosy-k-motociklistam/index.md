@@ -123,11 +123,11 @@ updated: 2025-02-08
 
 ## Читайте также
 
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 - [Мотошкола с крытыми площадками СПб: где учиться зимой на категорию А в 2026](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
-- [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/samye-smeshnye-voprosy-k-motociklistam/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -56,11 +56,11 @@ updated: 2024-07-27
 
 ## Читайте также
 
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
-- [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
-- [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
-- [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Пересдача экзамена на мотоцикл: сроки 7 и 30 дней и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/dorogo-li-soderzhat-motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -95,10 +95,10 @@ updated: 2025-03-08
 ## Читайте также
 
 - [Безопасность на дороге: основные правила для мотоциклистов](/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Первая остановка: как обсудить торможение с мотоинструктором](/page/pervaya-ostanovka-na-mototsikle/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/uhod-za-motoekipirovkoj-kak-podderzhivat-bezopasnost-i-komfort/#zayavka (ответ ежедневно с 10:00 до 22:00)

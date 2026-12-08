@@ -187,9 +187,9 @@ updated: 2026-09-12
 
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 - [Какие документы нужны для обучения на категорию А в мотошколе](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/#zayavka (ответ ежедневно с 10:00 до 22:00)

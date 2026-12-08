@@ -57,11 +57,11 @@ updated: 2023-12-10
 
 ## Читайте также
 
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 - [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
 - [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
 - [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
 - [Зимние тренировки для будущих мотоциклистов в крытом ангаре: старт уверенности на весну](/page/zimnie-trenirovki-motociklistov-v-krytom-angare-start-uverennosti-na-vesnu/)
-- [Ошибки начинающих мотоциклистов и как их избежать](/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/7-populyarnyh-oshibok-neopytnyh-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

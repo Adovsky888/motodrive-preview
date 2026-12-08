@@ -101,10 +101,10 @@ updated: 2026-10-07
 ## Читайте также
 
 - [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
-- [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
-- [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/#zayavka (ответ ежедневно с 10:00 до 22:00)

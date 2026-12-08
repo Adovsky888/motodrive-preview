@@ -45,11 +45,11 @@ updated: 2024-02-24
 
 ## Читайте также
 
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
 - [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
-- [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-obuchenie-na-kategoriyu/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -120,10 +120,10 @@ updated: 2024-11-09
 ## Читайте также
 
 - [Полная классификация мотоциклов: подробное руководство для начинающих байкеров](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
-- [Как вернуться к езде на мотоцикле после долгого перерыва](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
-- [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ne-popast-v-bedu-na-motocikle-rukovodstvo-dlya-nachinayushchih/#zayavka (ответ ежедневно с 10:00 до 22:00)

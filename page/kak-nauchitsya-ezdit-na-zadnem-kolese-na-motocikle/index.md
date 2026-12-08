@@ -70,7 +70,7 @@ updated: 2024-11-25
 - [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 - [Как научиться ездить на мотоцикле](/page/kak-nauchitsya-ezdit-na-motocikle/)
 - [Как быстро научиться ездить на мотоцикле](/page/kak-bystro-nauchitsya-ezdit-na-motocikle/)
-- [Как научиться держать равновесие на мотоцикле на малой скорости](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

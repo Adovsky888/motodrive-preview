@@ -32,11 +32,11 @@ updated: 2026-12-03
 
 ## Читайте также
 
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 - [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 - [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 - [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-primerit-pervye-motoboty/#zayavka (ответ ежедневно с 10:00 до 22:00)

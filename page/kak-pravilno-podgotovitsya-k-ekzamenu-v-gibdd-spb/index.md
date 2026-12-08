@@ -18,7 +18,7 @@ updated: 2024-10-02
   
 **Практическая часть**: Для успешной сдачи практического экзамена стоит заранее ознакомиться с экзаменационными маршрутами. Это поможет избежать неожиданностей и повысить уверенность во время вождения.
   
-Рекомендуется также пройти несколько занятий с частным инструктором, который может научить специфике маршрутов и подводным камням, на которые обращают внимание инспекторы[1](https://ruligid.ru/ekzamenatsionnye-marshruty-v-gibdd-sankt-peterburga/).
+Рекомендуется также пройти несколько занятий с частным инструктором, который может научить специфике маршрутов и подводным камням, на которые обращают внимание инспекторы1.
 
 ## Процесс сдачи экзамена
 
@@ -41,9 +41,9 @@ updated: 2024-10-02
 
 - [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-- [Порядок сдачи экзамена на категорию А в ГИБДД Санкт-Петербурга](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

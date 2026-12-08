@@ -227,9 +227,9 @@ updated: 2026-06-11
 
 - [Изменения в правилах ПДД и сдачи экзаменов с 1 сентября 2025 года: что нужно знать будущим и опытным мотоциклистам](/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/)
 - [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
-- [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [ОСАГО на мотоцикл в 2026: нужно ли, от чего зависит цена, сезонная страховка](/page/osago-na-motocikl-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/#zayavka (ответ ежедневно с 10:00 до 22:00)

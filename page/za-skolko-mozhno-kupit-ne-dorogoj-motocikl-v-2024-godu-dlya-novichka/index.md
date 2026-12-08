@@ -50,11 +50,11 @@ updated: 2024-03-04
 
 ## Читайте также
 
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Мотоцикл для девушки-новичка: посадка, вес и что выбрать первым](/page/motocikl-dlya-devushki-novichka/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Первый мотоцикл после мотошколы: что купить в 2026 году](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
 - [5 причин, чтобы купить мотоцикл](/page/5-prichin-chtoby-kupit-motocikl/)
-- [Со скольки лет можно получить права на мотоцикл](/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/)
-- [Со скольки лет можно обучаться и получить права на мотоцикл в РФ?](/page/so-skolki-let-mozhno-obuchatsya-i-poluchit-prava-na-motocikl-v-rf/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/za-skolko-mozhno-kupit-ne-dorogoj-motocikl-v-2024-godu-dlya-novichka/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -90,10 +90,10 @@ updated: 2025-06-13
 ## Читайте также
 
 - [Как ездить на мотоцикле осенью: полный гид по безопасной и комфортной езде](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
-- [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
-- [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
+- [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
+- [Чем отличается категория А от А1 и что выбрать в 2026 году](/page/chem-otlichaetsya-kategoriya-a-ot-a1/)
+- [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
+- [Документы для получения прав категории А: полный список на 2026 год](/page/dokumenty-dlya-prav-kategorii-a-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-letnij-motoshlem-polnyj-gid-dlya-komfortnoj-i-bezopasnoj-ezdy/#zayavka (ответ ежедневно с 10:00 до 22:00)

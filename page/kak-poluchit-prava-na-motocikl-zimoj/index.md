@@ -87,11 +87,11 @@ updated: 2025-11-24
 
 ## Читайте также
 
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Как получить права на мотоцикл](/page/kak-poluchit-prava-na-motocikl/)
 - [Со скольки лет можно получить права на мотоцикл](/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
-- [Со скольки лет можно обучаться и получить права на мотоцикл в РФ?](/page/so-skolki-let-mozhno-obuchatsya-i-poluchit-prava-na-motocikl-v-rf/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-zimoj/#zayavka (ответ ежедневно с 10:00 до 22:00)

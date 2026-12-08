@@ -140,7 +140,7 @@ o Важно отметить, что водители, опыт вождени�
 - [Правила хорошего тона для мотоциклистов](/page/pravila-horoshego-tona-dlya-motociklistov/)
 - [Изменение полосы движения на мотоцикле: советы и правила для водителей и обучающихся](/page/izmenenie-polosy-dvizheniya-moto/)
 - [Безопасность на дороге: основные правила для мотоциклистов](/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/)
-- [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -42,11 +42,11 @@ updated: 2020-02-05
 
 ## Читайте также
 
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
 - [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
 - [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
-- [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
-- [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/104/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -71,10 +71,10 @@ updated: 2025-09-06
 ## Читайте также
 
 - [Как выбрать летний мотошлем: полный гид для комфортной и безопасной езды](/page/kak-vybrat-letnij-motoshlem-polnyj-gid-dlya-komfortnoj-i-bezopasnoj-ezdy/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 - [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 - [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-- [Как научиться ездить на мотоцикле](/page/kak-nauchitsya-ezdit-na-motocikle/)
-- [Как научиться ездить на заднем колесе на мотоцикле](/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/#zayavka (ответ ежедневно с 10:00 до 22:00)

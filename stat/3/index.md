@@ -6,197 +6,199 @@ updated: 2026-12-08
 
 # Полезные статьи, страница 3
 
-[![](/media/production-stat-20261114/e54cb9d5f896b5ae-170-1000.webp)](/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/)
+[![](/media/articles-week-20261130/09-cover.webp)](/page/kak-primerit-pervye-motoboty/)
 
-30 апреля 2026
+3 декабря 2026
 
-### [5 сценариев, которые убьют вашу мечту о мотоцикле (и как мотошкола их предотвращает)](/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/)
+### [Как примерить первые мотоботы: что проверить до покупки](/page/kak-primerit-pervye-motoboty/)
 
-Расскажем вам о пяти сценариях, которые происходят с новичками каждый сезон. Если вы хотите стать мотоциклистом, а не просто «человеком с правами» - вы...
+Для первой пары мотобот важно понять, в какой обуви вы сможете ездить и ходить в своём обычном режиме.
 
-[![](/media/production-stat-20261114/3870a63eef35089b-169-1023.webp)](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
+[![](/media/articles-week-20261130/03-cover.webp)](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
 
-23 апреля 2026
+2 декабря 2026
 
-### [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
+### [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
 
-Задайте себе один вопрос Чего я хочу больше - низкой стоимости или качественного обучения? Если вам нужна только низкая цена - можете дальше не читать. Эта...
+До первого зимнего урока удобно выяснить, какую защиту предоставляют именно на выбранной площадке, есть ли ваш размер и в чём нужно приехать.
 
-[![](/media/production-stat-20261114/efdcdf758181e9b6-168-1024.webp)](/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/)
+[![](/media/articles-week-20261130/08-cover.webp)](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
-21 апреля 2026
+1 декабря 2026
 
-### [Мотошкола СПб. Это ваш последний шанс успеть к мотосезону 2026](/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/)
+### [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
-[![](/media/production-stat-20261114/da60d4a4226b80d5-167-1000.webp)](/page/obuchenie-na-motocikl-v-spb-2026/)
+Если мотоцикл уже стоит в гараже, прежде всего проверьте, сможете ли вы попасть туда зимой и забрать технику весной.
 
-28 марта 2026
+[![](/media/articles-20261121/instructor-red-cover.webp)](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 
-### [Обучение вождению мотоцикла в СПб 2026: Сезон открыт!](/page/obuchenie-na-motocikl-v-spb-2026/)
+21 ноября 2026
 
-Снег тает, асфальт сохнет, а сердце байкера уже стучит в ритме мотора. Весна 2026 в Санкт-Петербурге - время выезжать на дороги! Если вы мечтаете о правах...
+### [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 
-[![](/media/production-stat-20261114/bdac9cad7fbf8059-166-1000.webp)](/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/)
+Как оценить объяснения мотоинструктора на площадке и о чём спросить, чтобы понять следующий шаг.
 
-28 февраля 2026
+[![](/media/articles-20261118/pause-cover.webp)](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
-### [Мотошкола - обучение категории А весной в СПб](/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/)
+18 ноября 2026
 
-Весна 2026 в СПб: пора в мотошколу! Запишитесь сейчас, пока не начались очереди Мотосезон 2026 Скоро откроется! Солнце засветит ярче, асфальт подсохнет,...
+### [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
-[![](/media/production-stat-20261114/7603ca0faba6fdab-165-1000.webp)](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
+Что уточнить после пропуска занятий, как обсудить возвращение с инструктором и подобрать расписание, которое удобно выдержать.
 
-15 февраля 2026
+[![](/media/articles-20261116/svoy-mototsikl-cover.webp)](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
 
-### [Первый мотоцикл после мотошколы: что купить в 2026 году](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
+16 ноября 2026
 
-Наша мотошкола составила полный гайд для новичков: критерии выбора, топ-10 моделей до 400к ₽, где купить и как не ошибиться. Разбираем на основе...
+### [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
 
-[![](/media/production-stat-20261114/91df0777c36bc740-164-1000.webp)](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
+Что спросить у мотошколы до записи, как выбрать технику для первых уроков и когда обсудить практику на собственном мотоцикле.
 
-8 февраля 2026
+[![](/media/articles-20261116/teoriya-i-praktika-cover-v2.webp)](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
 
-### [Как подготовить мотоцикл к весне 2026: чек-лист от мотошколы МотоДрайв](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
+13 ноября 2026
 
-Полный чек-лист подготовки от мотошколы МотоДрайв - 18 лет опыта, тысячи учеников и инструкторов-профессионалов.
+### [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
 
-[![](/media/production-stat-20261114/58ea9397b3638855-163-1024.webp)](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
+Как разбирать дорожные задачи между уроками и приходить на практику с вопросами, которые помогут применить теорию.
 
-3 февраля 2026
+[![](/media/articles-20261116/dnevnik-zanyatiy-cover-v2.webp)](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
 
-### [Мотошкола с крытыми площадками СПб: где учиться зимой на категорию А в 2026](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
+9 ноября 2026
 
-Крытые мотошколы СПб позволяют учиться круглый год, сдавать экзамен в ГИБДД даже в январе и к мотосезону (май) уже кататься с правами. Разбираем лучшие...
+### [Как вести дневник занятий в мотошколе и замечать прогресс](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
 
-[![](/media/production-stat-20261114/d6f596e498f016e9-162-1000.webp)](/page/prava-kategorii-v-spb-2026/)
+Простой шаблон записи после урока. Что отмечать, как сравнивать занятия и что обсудить с инструктором перед следующим выездом на площадку.
 
-29 января 2026
+[![](/media/articles-20261116/motoshkola-vdvoem-cover.webp)](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
 
-### [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
+3 ноября 2026
 
-Получить права категории А в Санкт-Петербурге в 2026 году - значит открыть себе мир мотоциклов без ограничений. Категория А позволяет управлять любым...
+### [Как записаться в мотошколу вдвоём и подобрать курс каждому](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
 
-[![](/media/production-stat-20261114/1954643840939445-161-1152.webp)](/page/s-novym-godom-budushchie-motociklisty/)
+Разбираем, как записаться вместе с другом или партнёром, подобрать удобную площадку и выбрать программу под опыт каждого.
 
-27 декабря 2025
+[![](/media/production-stat-20261114/87d616697af80378-vybor-ploshchadki-motoshkoly-1000.jpg)](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
 
-### [С Новым годом, будущие мотоциклисты!](/page/s-novym-godom-budushchie-motociklisty/)
+30 октября 2026
 
-Мотошкола МотоДрайв поздравляет вас с наступающим 2026 годом! Пусть он принесет новые дороги, уверенные повороты, адреналин на трассе и побольше ярких...
+### [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
 
-[![](/media/production-stat-20261114/eb999c13d754c24e-159-1000.webp)](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
+Сравниваем адреса практики, дорогу и расписание: что уточнить перед записью в мотошколу, чтобы занятия было удобно встроить в свою неделю.
 
-9 декабря 2025
+[![](/media/production-stat-20261114/d348dbf2dc04f4fb-obuchenie-na-motocikle-posle-40-1000.jpg)](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
-### [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
+28 октября 2026
 
-Обучение вождению мотоцикла в Санкт?Петербурге стабильно набирает популярность. Город с его пробками, плотным трафиком и коротким летом подталкивает людей...
+### [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
-[![](/media/production-stat-20261114/ec2609a32093ebaf-158-1000.webp)](/page/kak-poluchit-prava-na-motocikl-zimoj/)
+Хотите освоить мотоцикл во взрослом возрасте? Разбираем выбор программы, вопросы инструктору и организацию занятий без спешки и сравнения с другими учениками.
 
-24 ноября 2025
+[![](/media/production-stat-20261114/8cae2f432c42f048-kategoriya-a-zimoy-plan-k-vesne-1000.jpg)](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 
-### [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
+20 октября 2026
 
-Благодаря уникальным условиям, которые предлагает мотошкола «МотоДрайв», в Санкт-Петербурге возможно пройти полный курс обучения и сдать экзамен на...
+### [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 
-[![](/media/production-stat-20261114/b916771a7737b68d-157-1152.webp)](/page/moto-prava-kategorii-v-sankt-peterburge/)
+Планируете ездить на мотоцикле весной? Разбираем, как выбрать зимний курс, согласовать график и подготовиться к следующему сезону без гонки за сроками.
 
-15 ноября 2025
+[![](/media/production-stat-20261114/e3f817b045ad82a1-stoimost-obucheniya-kategoriya-a-1000.jpg)](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
 
-### [Мотоправа категории А в Санкт-Петербурге](/page/moto-prava-kategorii-v-sankt-peterburge/)
+15 октября 2026
 
-Получение прав категории А в Санкт-Петербурге - важный и ответственный шаг для любого, кто хочет управлять мотоциклом полноценно и легально.
+### [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
 
-[![](/media/production-stat-20261114/2e2f5e0a33acdf9d-156-1152.webp)](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
+Разбираем состав курса, время практики и условия занятий: какие вопросы задать перед записью, чтобы выбрать подходящую программу и спланировать расходы.
 
-3 ноября 2025
+[![](/media/production-stat-20261114/930a9bf29eb4f593-zakrytie-motosezona-1000.jpg)](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
 
-### [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
+12 октября 2026
 
-Первым обязательным шагом для получения международных прав является оформление национального водительского удостоверения России. Национальные права выдаются...
+### [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
 
-[![](/media/production-stat-20261114/2cdb99b1b4a2db6f-155-1152.webp)](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
+Завершаем дорожный сезон без спешки: готовим мотоцикл к хранению, подводим итоги и выбираем занятия на крытой площадке.
 
-30 октября 2025
+[![](/media/production-stat-20261114/2f03b286df96a874-individualnoe-obuchenie-na-motocikle-1000.jpg)](/page/individualnoe-obuchenie-na-motocikle-spb/)
 
-### [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
+10 октября 2026
 
-Обучение в мотошколе - важный шаг для тех, кто мечтает о получении водительских прав категории А и уверенной езде на мотоцикле. Ниже приведены ответы на...
+### [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
 
-[![](/media/production-stat-20261114/77cd2756d98cc164-154-768.webp)](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
+Что даёт занятие с личным инструктором, как подобрать программу под свой опыт и какие вопросы задать перед оплатой курса в мотошколе.
 
-18 октября 2025
+[![](/media/production-stat-20261114/bba0de0a581b77da-vozvrashchenie-k-mototsiklu-1000-v2.jpg)](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
 
-### [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
+7 октября 2026
 
-Обучение на права категории А - первый шаг к свободе и уверенности на дороге для каждого, кто мечтает о собственном мотоцикле. В Санкт-Петербурге обучение...
+### [Как вернуться к езде на мотоцикле после долгого перерыва](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
 
-[![](/media/production-stat-20261114/1cb08644f3daf6ad-153-1000.webp)](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
+Категория А есть, но давно не было практики? Рассказываем, что обсудить с инструктором, как оценить нынешний уровень и организовать возвращение без спешки.
 
-10 октября 2025
+[![](/media/production-stat-20261114/e071596d6c9e57a3-uchebnyy-mototsikl-po-rostu-1000.jpg)](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 
-### [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
+3 октября 2026
 
-Если вы готовы освоить байк, первое, что необходимо - получить водительское удостоверение категории «А». Эта статья поможет пройти все этапы получения прав...
+### [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 
-[![](/media/production-stat-20261114/3cd82a96631a9274-152-1000.webp)](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
+Рост - только отправная точка. Разбираем, какие вопросы задать мотошколе, что проверить вместе с инструктором и как подготовиться к примерке учебного мотоцикла.
 
-28 сентября 2025
+[![](/media/production-stat-20261114/4f8f978a91f693dd-podgotovka-k-kategorii-a-praktika-1000.jpg)](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 
-### [Техника безопасного вождения при дождливой и туманной погоде](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
+27 сентября 2026
 
-Вождение мотоцикла - это всегда особенная ответственность и удовольствие для каждого мотолюбителя. Но даже опытным водителям приходится сталкиваться с...
+### [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 
-[![](/media/production-stat-20261114/ad6ecca7c69a8850-151-1152.webp)](/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/)
+Уже ездите на мотоцикле и планируете сдать на категорию А? Разбираем, какие навыки проверить, что отработать на площадке и как подготовиться к экзамену без...
 
-22 сентября 2025
+[![](/media/production-stat-20261114/cade6f1e908d9cfb-196-601.webp)](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 
-### [Как выбрать и подготовить экипировку для осенних поездок на мотоцикле](/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/)
+15 сентября 2026
 
-Осень - это время, когда погода становится переменчивой, а дороги часто покрываются влагой и опавшими листьями. Для мотолюбителей этот сезон требует особого...
+### [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 
-[![](/media/production-stat-20261114/d16a44e0c471b86e-150-1000.webp)](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
+Получение категории А - важный момент: вы прошли обучение, сдали экзамен и получили право управлять мотоциклом. Но сами права - это только начало.
 
-20 сентября 2025
+[![](/media/production-stat-20261114/2dbeb2fc6e3263d5-194-1000.webp)](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
-### [Эволюция двухколесного брата: от самоката до мотоцикла](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
+12 сентября 2026
 
-Двухколёсный друг, верный и неутомимый, сопровождает человека на протяжении всей жизни, становясь то игрушкой, то спутником приключений. История этой...
+### [Зачем нужны дополнительные занятия перед экзаменом на категорию А](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
-[![](/media/production-stat-20261114/a7b22112ff787500-149-1000.webp)](/page/chastye-oshibki-novichkov-motociklistov/)
+До экзамена в ГИБДД осталось несколько дней или недель, а уверенности пока нет. Вроде бы основные упражнения знакомы, мотоцикл уже не пугает, но на змейке...
 
-16 сентября 2025
+[![](/media/production-stat-20261114/1586758e3745eddc-195-1000.webp)](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 
-### [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
+9 сентября 2026
 
-Мотоцикл - это свобода, ветер в волосах и истинный драйв на пределе возможностей. Но, поверьте, дорога к уверенной езде не всегда гладкая, особенно для тех,...
+### [Как проходит первое занятие в мотошколе: чего ждать новичку](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 
-[![](/media/production-stat-20261114/4779c9f3913bf003-148-800.webp)](/page/preimushchestva-obucheniya-v-professionalnoj-krytoj-motoshkole/)
+Первое занятие в мотошколе часто вызывает больше волнения, чем сам экзамен. Человек ещё не знает, насколько тяжёлым окажется мотоцикл, получится ли...
 
-13 сентября 2025
+[![](/media/production-stat-20261114/e3fb6bd1a4a8272d-193-1184.webp)](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 
-### [Преимущества обучения в профессиональной крытой мотошколе](/page/preimushchestva-obucheniya-v-professionalnoj-krytoj-motoshkole/)
+6 сентября 2026
 
-Обучение в мотошколе - первый и очень важный шаг для всех, кто решил освоить управление мотоциклом.
+### [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 
-[![](/media/production-stat-20261114/77d75a0c53b27924-147-1152.webp)](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
+Начать учиться вождению мотоцикла осенью - не поздно. Наоборот, для многих это удобный момент: летняя занятость заканчивается, график становится стабильнее,...
 
-6 сентября 2025
+[![](/media/production-stat-20261114/e837581bffd9f174-192-1024.webp)](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 
-### [Как ездить на мотоцикле осенью: полный гид по безопасной и комфортной езде](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
+2 сентября 2026
 
-Осень - время смены красок, прохладных утр и особой атмосферы - прекрасное время для мотоциклистов, но и не менее сложное.
+### [Что надеть на первое занятие в мотошколе, если экипировку выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 
-[![](/media/production-stat-20261114/0205d0cf4e7195da-146-1024.webp)](/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/)
+Перед первым уроком на мотоцикле многие думают, что нужно заранее купить шлем, перчатки, защитную куртку, мотоботы и полный комплект экипировки.
 
-31 августа 2025
+[![](/media/production-stat-20261114/aca2c81e2c2677ed-191-1000.webp)](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 
-### [Изменения в правилах ПДД и сдачи экзаменов с 1 сентября 2025 года: что нужно знать будущим и опытным мотоциклистам](/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/)
+29 августа 2026
 
-С 1 сентября 2025 года вступают в силу новые изменения в правилах дорожного движения (ПДД) и порядке сдачи экзаменов для получения водительских прав, в том...
+### [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 
-[1](/stat/)[2](/stat/2/)3[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)
+Неумение ездить на велосипеде не означает, что вам закрыт путь к категории А и мотоциклу.
+
+[1](/stat/)[2](/stat/2/)3[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)[10](/stat/10/)[11](/stat/11/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/3/#zayavka (ответ ежедневно с 10:00 до 22:00)

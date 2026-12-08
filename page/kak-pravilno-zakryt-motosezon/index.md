@@ -67,7 +67,7 @@ updated: 2024-09-28
 - [Как правильно подготовиться к экзамену в ГИБДД СПб](/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/)
 - [Как правильно парковаться на мотоцикле](/page/kak-pravilno-parkovatsja-na-motocikle/)
 - [Категория "А" водительских прав. Готовимся к сезону правильно!](/page/kategoriya-voditelskih-prav-А/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-pravilno-zakryt-motosezon/#zayavka (ответ ежедневно с 10:00 до 22:00)

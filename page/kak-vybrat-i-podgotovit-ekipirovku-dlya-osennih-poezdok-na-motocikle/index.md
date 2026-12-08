@@ -45,10 +45,10 @@ updated: 2025-09-22
 ## Читайте также
 
 - [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
-- [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
-- [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
-- [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

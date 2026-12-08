@@ -63,10 +63,10 @@ updated: 2024-09-23
 ## Читайте также
 
 - [На каких электросамокатах, велосипедах, питбайках и моноколесах можно ездить без прав по дорогам общего пользования?](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 - [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 - [15 интересных фактов о мотоциклах](/page/15-interesnyh-faktov-moto/)
 - [Как начать разбираться в мотоциклах с нуля самостоятельно](/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/)
-- [Необычная свадьба на мотоциклах](/page/66/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/#zayavka (ответ ежедневно с 10:00 до 22:00)

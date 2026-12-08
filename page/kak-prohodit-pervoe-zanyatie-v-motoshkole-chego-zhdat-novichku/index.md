@@ -244,8 +244,8 @@ updated: 2026-09-09
 - [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 - [Что надеть на первое занятие в мотошколе, если экипировку выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 - [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/#zayavka (ответ ежедневно с 10:00 до 22:00)

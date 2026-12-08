@@ -32,11 +32,11 @@ updated: 2026-12-07
 
 ## Читайте также
 
+- [Экстренное торможение на мотоцикле: техника и как тренировать](/page/ekstrennoe-tormozhenie-na-motocikle/)
+- [Скоростное маневрирование на экзамене категории А: 35 секунд и экстренное торможение](/page/skorostnoe-manevrirovanie-na-motocikle/)
 - [Первая помощь при ДТП с мотоциклистом: Что должен знать каждый мотоциклист](/page/pervaya-pomoshch-pri-dtp-s-motociklistom-chto-dolzhen-znat-kazhdyj-motociklist/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervaya-ostanovka-na-mototsikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

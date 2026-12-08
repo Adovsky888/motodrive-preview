@@ -91,10 +91,10 @@ updated: 2025-09-16
 ## Читайте также
 
 - [Ошибки начинающих мотоциклистов и как их избежать](/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 - [Типичные ошибки новичков на площадке и как мы помогаем их исправить](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
-- [Сдать на права на мотоцикл: Полное руководство](/page/sdat-na-prava-na-motocikl-polnoe-rukovodstvo/)
-- [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
-- [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chastye-oshibki-novichkov-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

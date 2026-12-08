@@ -19,9 +19,6 @@ updated: 2026-12-08
 Запись в офисах
 :   в будни с 12:00 до 20:00
 
-ВКонтакте
-:   [vk.com/motoshkola5](https://vk.com/motoshkola5)
-
 ## Офисы
 
 - [**м. Московская**](/address/kirovskiy/)  

@@ -90,9 +90,9 @@ updated: 2026-02-28
 
 - [Обучение на Права Категории А в Санкт-Петербурге](/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/)
 - [Вырастут ли цены на обучение категории А в 2025 году и почему лучше записаться до нового года](/page/vyrostut-li-ceny-na-obuchenie-kategorii-v-2025-godu-i-pochemu-luchshe-zapisatsya-do-novogo-goda/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

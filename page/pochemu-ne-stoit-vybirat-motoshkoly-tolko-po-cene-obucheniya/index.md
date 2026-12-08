@@ -185,8 +185,8 @@ updated: 2025-07-18
 - [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
 - [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
 - [Почему стоит записаться на обучение в мотошколу именно под конец лета](/page/pochemu-stoit-zapisatsya-na-obuchenie-v-motoshkolu-imenno-pod-konec-leta/)
-- [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
-- [Как построить график обучения в мотошколе, если вы работаете или учитесь](/page/kak-postroit-grafik-obucheniya-v-motoshkole-esli-vy-rabotaete-ili-uchites/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/#zayavka (ответ ежедневно с 10:00 до 22:00)

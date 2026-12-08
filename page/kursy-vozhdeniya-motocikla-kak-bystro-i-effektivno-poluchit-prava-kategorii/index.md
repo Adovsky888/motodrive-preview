@@ -71,11 +71,11 @@ updated: 2025-06-08
 
 ## Читайте также
 
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 - [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
 - [Как быстро можно сдать на права категории А: путь к свободе на двух колесах](/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/)
 - [Уроки вождения на права категории А](/page/61/)
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/#zayavka (ответ ежедневно с 10:00 до 22:00)

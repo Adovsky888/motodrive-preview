@@ -92,11 +92,11 @@ updated: 2026-07-03
 
 ## Читайте также
 
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
+- [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/#zayavka (ответ ежедневно с 10:00 до 22:00)

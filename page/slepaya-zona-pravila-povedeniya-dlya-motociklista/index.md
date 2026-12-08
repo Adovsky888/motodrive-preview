@@ -50,11 +50,11 @@ updated: 2023-12-02
 
 ## Читайте также
 
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 - [Топ-10 опасностей для мотоциклиста весной](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
 - [10 глупых вопросов начинающего мотоциклиста](/page/10-voprosov-nachinayuschego-motociklista/)
 - [Правила хорошего тона для мотоциклистов](/page/pravila-horoshego-tona-dlya-motociklistov/)
-- [На двух колёсах в будущее: Правила дорожного движения для мотоциклистов в 2024 году](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -82,9 +82,9 @@ updated: 2024-06-30
 
 - [Опасности езды на скутере, мопеде и мотоцикле без прав: памятка для родителей](/page/opasnosti-ezdy-na-skutere/)
 - [Изменение полосы движения на мотоцикле: советы и правила для водителей и обучающихся](/page/izmenenie-polosy-dvizheniya-moto/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Первая остановка: как обсудить торможение с мотоинструктором](/page/pervaya-ostanovka-na-mototsikle/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pamyatka-dlya-voditelej-skuterov-i-mopedov/#zayavka (ответ ежедневно с 10:00 до 22:00)

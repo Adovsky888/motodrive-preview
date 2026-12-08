@@ -65,8 +65,8 @@ updated: 2024-10-12
 - [На двух колёсах в будущее: Правила дорожного движения для мотоциклистов в 2024 году](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
 - [Безопасность на дороге: основные правила для мотоциклистов](/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/)
 - [Общие правила дорожного движения для мотоциклистов](/page/102/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
 - [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
-- [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pravila-horoshego-tona-dlya-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

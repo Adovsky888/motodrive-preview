@@ -42,11 +42,11 @@ updated: 2024-03-31
 
 ## Читайте также
 
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [ОСАГО на мотоцикл в 2026: нужно ли, от чего зависит цена, сезонная страховка](/page/osago-na-motocikl-2026/)
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 - [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
 - [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-- [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/podgotovka-motoputeshestvie/#zayavka (ответ ежедневно с 10:00 до 22:00)

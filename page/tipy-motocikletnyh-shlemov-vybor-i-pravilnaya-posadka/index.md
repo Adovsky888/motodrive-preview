@@ -53,10 +53,10 @@ updated: 2023-09-02
 ## Читайте также
 
 - [Правильная посадка на мотоцикле](/page/80/)
+- [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
+- [Мотоцикл для девушки-новичка: посадка, вес и что выбрать первым](/page/motocikl-dlya-devushki-novichka/)
 - [Топ 10 Самых Дешевых Новых Мотоциклов 2024: Идеальный выбор для ценителей экономичности](/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/)
 - [От мечты к реальности: как выбрать мотошколу и почему выбор падает на «МотоДрайв»](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
-- [Выбор шлема для мотоцикла](/page/65/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tipy-motocikletnyh-shlemov-vybor-i-pravilnaya-posadka/#zayavka (ответ ежедневно с 10:00 до 22:00)

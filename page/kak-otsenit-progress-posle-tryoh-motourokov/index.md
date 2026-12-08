@@ -32,9 +32,9 @@ updated: 2026-12-06
 
 - [Как вести дневник занятий в мотошколе и замечать прогресс](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
 - [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
-- [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-otsenit-progress-posle-tryoh-motourokov/#zayavka (ответ ежедневно с 10:00 до 22:00)

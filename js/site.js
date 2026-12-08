@@ -178,6 +178,7 @@
   if (moto && !still && window.requestAnimationFrame) {
     moto.classList.add('moto--live');
     var tags = moto.querySelectorAll('.moto__tags li');
+    var stickyCta = document.querySelector('.sticky-cta');
     var fin = moto.querySelector('.moto__final');
     var cl = function (x) { return x < 0 ? 0 : x > 1 ? 1 : x; };
     var eo = function (x) { return 1 - Math.pow(1 - x, 3); };
@@ -208,8 +209,8 @@
         var wide = innerWidth >= 1100;
         var bx0 = mob ? 85 : wide ? 23 : 46, bs0 = mob ? 0.9 : wide ? 0.74 : 0.8;
         set('--bx', ((1 - d) * bx0).toFixed(2));
-        set('--bs', (bs0 + (1 - bs0) * d - f * (mob ? 0.14 : 0.3)).toFixed(4));
-        set('--by', (bounce - f * innerHeight * (mob ? 0.1 : 0.24)).toFixed(1));
+        set('--bs', (bs0 + (1 - bs0) * d - f * (mob ? 0.4 : 0.46)).toFixed(4));
+        set('--by', (bounce - f * innerHeight * (mob ? -0.07 : 0.17)).toFixed(1));
         set('--v', vel.toFixed(3));
         set('--tilt', (-vel * 2.2 * (d < 1 ? 1 : 0.3)).toFixed(3));
         set('--out', eo(cl((sp - 0.06) / 0.2)).toFixed(3));
@@ -217,10 +218,11 @@
         set('--stop', lamp.toFixed(3));
         set('--fin', f.toFixed(3));
         set('--fin2', f2.toFixed(3));
-        tags.forEach(function (li, i) { li.classList.toggle('on', sp > 0.48 + i * 0.06 && sp < 0.76); });
+        tags.forEach(function (li, i) { li.classList.toggle('on', sp > 0.46 + i * 0.05 && sp < 0.76); });
         fin.classList.toggle('on', f2 > 0.5);
         if (f2 > 0.5 && !moto.dataset.counted) { moto.dataset.counted = 1; fin.querySelectorAll('[data-count]').forEach(count); }
       }
+      if (stickyCta) stickyCta.classList.toggle('off', moto.getBoundingClientRect().bottom > innerHeight * 0.6);
       requestAnimationFrame(frame);
     })();
   }
@@ -235,8 +237,9 @@
       var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19, className: 'tiles-dark',
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        attribution: '&copy; OpenStreetMap'
       }).addTo(map);
+      map.attributionControl.setPrefix(false);
       var layers = [];
       pts.forEach(function (p) {
         var icon = L.divIcon({ className: 'pin pin--' + p.k + (p.s === focus ? ' pin--focus' : ''), html: '<span></span>', iconSize: [26, 26], iconAnchor: [13, 13] });

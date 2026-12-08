@@ -56,7 +56,7 @@ updated: 2024-01-30
 - [Как подготовить мотоцикл к весне 2026: чек-лист от мотошколы МотоДрайв](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
 - [Почему важно подготовить мотоцикл к зимовке и как это сделать](/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/)
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-podgotovit-motocikl-k-novomu-sezonu/#zayavka (ответ ежедневно с 10:00 до 22:00)

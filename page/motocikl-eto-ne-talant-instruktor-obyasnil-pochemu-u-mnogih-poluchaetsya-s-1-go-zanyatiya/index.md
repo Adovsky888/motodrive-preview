@@ -109,8 +109,8 @@ updated: 2026-05-10
 - [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
 - [Почему мотоцикл глохнет на первых занятиях и что с этим делать](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
 - [Почему важно подготовить мотоцикл к зимовке и как это сделать](/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motocikl-eto-ne-talant-instruktor-obyasnil-pochemu-u-mnogih-poluchaetsya-s-1-go-zanyatiya/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -129,8 +129,8 @@ updated: 2026-07-21
 - [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
 - [Как вести дневник занятий в мотошколе и замечать прогресс](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
 - [Как проходит первое занятие в мотошколе: чего ждать новичку](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
-- [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [ОСАГО на мотоцикл в 2026: нужно ли, от чего зависит цена, сезонная страховка](/page/osago-na-motocikl-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/#zayavka (ответ ежедневно с 10:00 до 22:00)

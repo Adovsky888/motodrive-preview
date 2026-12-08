@@ -32,11 +32,11 @@ updated: 2026-12-05
 
 ## Читайте также
 
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 - [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 - [Как проходит первое занятие в мотошколе: чего ждать новичку](/page/kak-prohodit-pervoe-zanyatie-v-motoshkole-chego-zhdat-novichku/)
 - [Что надеть на первое занятие в мотошколе, если экипировку выдают](/page/chto-nadet-na-pervoe-zanyatie-v-motoshkole-esli-ekipirovku-vydayut/)
 - [Обучение вождению мотоцикла в СПб 2026: Сезон открыт!](/page/obuchenie-na-motocikl-v-spb-2026/)
-- [Эволюция двухколесного брата: от самоката до мотоцикла](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/#zayavka (ответ ежедневно с 10:00 до 22:00)

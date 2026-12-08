@@ -63,9 +63,9 @@ updated: 2024-06-03
 
 - [Первая помощь при ДТП с мотоциклистом: Что должен знать каждый мотоциклист](/page/pervaya-pomoshch-pri-dtp-s-motociklistom-chto-dolzhen-znat-kazhdyj-motociklist/)
 - [Подготовка к мотопутешествию: что нужно учесть и взять с собой?](/page/podgotovka-motoputeshestvie/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Первая остановка: как обсудить торможение с мотоинструктором](/page/pervaya-ostanovka-na-mototsikle/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-s-soboj-dolzhen-imet-kazhdyj-motociklist/#zayavka (ответ ежедневно с 10:00 до 22:00)

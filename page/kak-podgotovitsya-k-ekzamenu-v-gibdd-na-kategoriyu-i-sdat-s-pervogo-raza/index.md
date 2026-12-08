@@ -159,9 +159,9 @@ updated: 2026-07-05
 
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 - [Как правильно подготовиться к экзамену в ГИБДД СПб](/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
+- [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
-- [Порядок сдачи экзамена на категорию А в ГИБДД Санкт-Петербурга](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/#zayavka (ответ ежедневно с 10:00 до 22:00)

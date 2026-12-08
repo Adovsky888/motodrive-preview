@@ -130,11 +130,11 @@ updated: 2026-10-30
 
 ## Читайте также
 
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
-- [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
-- [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
+- [Мотошкола рядом с метро в Петербурге: как выбрать площадку по району](/page/motoshkola-ryadom-s-metro-spb/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
+- [Чем отличается категория А от А1 и что выбрать в 2026 году](/page/chem-otlichaetsya-kategoriya-a-ot-a1/)
+- [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
+- [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-ploshchadku-motoshkoly-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

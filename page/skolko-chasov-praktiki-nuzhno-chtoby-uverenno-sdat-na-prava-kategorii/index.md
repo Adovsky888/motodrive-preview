@@ -268,11 +268,11 @@ updated: 2026-08-15
 
 ## Читайте также
 
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 - [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 - [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
 - [Как быстро можно сдать на права категории А: путь к свободе на двух колесах](/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
-- [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/#zayavka (ответ ежедневно с 10:00 до 22:00)

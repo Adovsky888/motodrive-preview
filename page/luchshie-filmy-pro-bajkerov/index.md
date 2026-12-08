@@ -80,9 +80,9 @@ updated: 2024-04-14
 
 - [Лучшие мотоциклы для езды зимой](/page/luchshie-motocikly-dlya-ezdy-zimoj/)
 - [Полная классификация мотоциклов: подробное руководство для начинающих байкеров](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
-- [Первая остановка: как обсудить торможение с мотоинструктором](/page/pervaya-ostanovka-na-mototsikle/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/luchshie-filmy-pro-bajkerov/#zayavka (ответ ежедневно с 10:00 до 22:00)

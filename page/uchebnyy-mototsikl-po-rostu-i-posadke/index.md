@@ -111,11 +111,11 @@ updated: 2026-10-03
 
 ## Читайте также
 
+- [Мотоцикл для девушки-новичка: посадка, вес и что выбрать первым](/page/motocikl-dlya-devushki-novichka/)
 - [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как примерить первые мотоботы: что проверить до покупки](/page/kak-primerit-pervye-motoboty/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/uchebnyy-mototsikl-po-rostu-i-posadke/#zayavka (ответ ежедневно с 10:00 до 22:00)

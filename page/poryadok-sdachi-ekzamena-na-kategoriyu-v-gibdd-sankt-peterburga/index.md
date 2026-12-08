@@ -83,11 +83,11 @@ updated: 2025-01-06
 
 ## Читайте также
 
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
 - [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
 - [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
-- [Какие плюсы обучения на категорию А летом в Санкт-Петербурге](/page/kakie-plyusy-obucheniya-na-kategoriyu-letom-v-sankt-peterburge/)
-- [Сколько стоит обучение в мотошколе Санкт-Петербурга](/page/motoshkola-sankt-peterburg-skolko-stoit-obuchenie/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/#zayavka (ответ ежедневно с 10:00 до 22:00)

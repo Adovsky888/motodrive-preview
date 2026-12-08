@@ -59,11 +59,11 @@ updated: 2024-01-06
 
 ## Читайте также
 
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 - [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 - [Страх перед мотоциклом: как новичку перестать бояться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
-- [На каких мотоциклах запрещено кататься по дорогам общего пользования](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/#zayavka (ответ ежедневно с 10:00 до 22:00)

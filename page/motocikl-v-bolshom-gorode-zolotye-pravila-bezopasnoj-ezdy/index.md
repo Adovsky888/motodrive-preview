@@ -49,10 +49,10 @@ updated: 2023-11-14
 ## Читайте также
 
 - [Права на мотоцикл 2024: какие новые правила, нововведения](/page/prava-na-motocikl-2024/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
-- [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
-- [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Пересдача экзамена на мотоцикл: сроки 7 и 30 дней и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motocikl-v-bolshom-gorode-zolotye-pravila-bezopasnoj-ezdy/#zayavka (ответ ежедневно с 10:00 до 22:00)

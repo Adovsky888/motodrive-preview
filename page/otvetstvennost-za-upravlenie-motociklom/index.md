@@ -54,8 +54,8 @@ updated: 2024-06-08
 - [Страх перед мотоциклом: как новичку перестать бояться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
 - [Езда без прав на мотоцикле: правовые последствия и ответственность в Санкт-Петербурге](/page/ezda-bez-prav-na-motocikle-pravovye-posledstviya/)
 - [Навыки управления мотоциклом: газ, тормоза и сцепление](/page/navyki-upravleniya-motociklom-gaz-tormoza-i-sceplenie/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/otvetstvennost-za-upravlenie-motociklom/#zayavka (ответ ежедневно с 10:00 до 22:00)

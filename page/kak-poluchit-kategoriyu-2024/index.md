@@ -51,10 +51,10 @@ updated: 2024-04-07
 ## Читайте также
 
 - [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
-- [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
-- [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-kategoriyu-2024/#zayavka (ответ ежедневно с 10:00 до 22:00)

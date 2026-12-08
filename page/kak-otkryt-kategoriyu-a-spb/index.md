@@ -83,11 +83,11 @@ updated: 2025-05-23
 
 ## Читайте также
 
+- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 - [Какие документы нужны для обучения на категорию А в мотошколе](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
 - [Как открыть категорию А в правах](/page/kak-otkryt-kategoriyu-v-pravah/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-otkryt-kategoriyu-a-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

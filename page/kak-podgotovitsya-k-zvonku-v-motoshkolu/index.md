@@ -30,11 +30,11 @@ updated: 2026-12-08
 
 ## Читайте также
 
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 - [Как записаться в мотошколу вдвоём и подобрать курс каждому](/page/motoshkola-vdvoem-kak-zapisatsya-spb/)
 - [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 - [Зачем нужны дополнительные занятия перед экзаменом на категорию А](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
-- [Страх перед мотоциклом: как новичку перестать бояться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/#zayavka (ответ ежедневно с 10:00 до 22:00)

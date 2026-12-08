@@ -30,11 +30,11 @@ Ducati всегда оправдывали ожидания своих клие�
 
 ## Читайте также
 
+- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
+- [Чем отличается категория А от А1 и что выбрать в 2026 году](/page/chem-otlichaetsya-kategoriya-a-ot-a1/)
+- [Права на мопед и скутер в 2026: категория М, возраст и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
-- [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-- [Категория "А" водительских прав. Готовимся к сезону правильно!](/page/kategoriya-voditelskih-prav-А/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/73/#zayavka (ответ ежедневно с 10:00 до 22:00)

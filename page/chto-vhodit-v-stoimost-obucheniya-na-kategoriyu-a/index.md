@@ -116,11 +116,11 @@ updated: 2026-10-15
 
 ## Читайте также
 
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 - [Какие документы нужны для обучения на категорию А в мотошколе](/page/kakie-dokumenty-nuzhny-dlya-obucheniya-na-kategoriyu-v-motoshkole/)
 - [Почему не стоит выбирать мотошколы только по цене обучения](/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/)
 - [Какие плюсы обучения на категорию А летом в Санкт-Петербурге](/page/kakie-plyusy-obucheniya-na-kategoriyu-letom-v-sankt-peterburge/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/#zayavka (ответ ежедневно с 10:00 до 22:00)

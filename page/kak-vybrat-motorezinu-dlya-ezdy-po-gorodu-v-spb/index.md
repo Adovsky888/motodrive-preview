@@ -80,11 +80,11 @@ updated: 2025-03-01
 
 ## Читайте также
 
-- [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
-- [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
-- [Как выбрать и подготовить экипировку для осенних поездок на мотоцикле](/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/)
+- [Чем отличается категория А от А1 и что выбрать в 2026 году](/page/chem-otlichaetsya-kategoriya-a-ot-a1/)
+- [Черепаха или мотокуртка: какую защиту выбрать новичку](/page/cherepaha-ili-motokurtka/)
+- [Как выбрать мотошлем по размеру: замер головы, примерка и типы шлемов](/page/kak-vybrat-motoshlem-po-razmeru/)
+- [Мотошкола рядом с метро в Петербурге: как выбрать площадку по району](/page/motoshkola-ryadom-s-metro-spb/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motorezinu-dlya-ezdy-po-gorodu-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

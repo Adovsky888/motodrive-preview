@@ -26,11 +26,11 @@ updated: 2016-02-18
 
 ## Читайте также
 
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 - [На каких мотоциклах запрещено кататься по дорогам общего пользования](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
 - [15 интересных фактов о мотоциклах](/page/15-interesnyh-faktov-moto/)
 - [Как начать разбираться в мотоциклах с нуля самостоятельно](/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/66/#zayavka (ответ ежедневно с 10:00 до 22:00)

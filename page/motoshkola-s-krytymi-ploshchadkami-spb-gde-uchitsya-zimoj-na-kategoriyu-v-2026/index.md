@@ -189,9 +189,9 @@ updated: 2026-02-03
 
 - [Зимняя мотошкола в СПб со своими крытыми площадками - сдавай на права зимой, не жди весны!](/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/)
 - [Почему лучше учиться сразу на категорию А](/page/pochemu-luchshe-uchitsya-srazu-na-kategoriyu/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
-- [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
+- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

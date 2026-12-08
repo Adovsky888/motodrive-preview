@@ -71,11 +71,11 @@ updated: 2025-09-28
 
 ## Читайте также
 
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Экстренное торможение на мотоцикле: техника и как тренировать](/page/ekstrennoe-tormozhenie-na-motocikle/)
+- [Колейная доска на экзамене категории А: размеры, ошибки и техника проезда](/page/kolejnaya-doska-na-motocikle/)
 - [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
-- [Техника руления мотоциклиста](/page/tehnika-ruleniya-motociklista/)
-- [Уроки вождения на права категории А](/page/61/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -182,11 +182,11 @@ updated: 2026-08-29
 
 ## Читайте также
 
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 - [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
 - [Как научиться ездить на мотоцикле](/page/kak-nauchitsya-ezdit-na-motocikle/)
 - [Как научиться ездить на заднем колесе на мотоцикле](/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/)
-- [Как быстро научиться ездить на мотоцикле](/page/kak-bystro-nauchitsya-ezdit-na-motocikle/)
-- [Можно ли, как и где лучше ездить на мотоцикле зимой](/page/kak-ezdit-na-motocikle-zimoj/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/#zayavka (ответ ежедневно с 10:00 до 22:00)

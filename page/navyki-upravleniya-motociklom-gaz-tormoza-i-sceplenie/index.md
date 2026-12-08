@@ -41,11 +41,11 @@ updated: 2023-09-25
 
 ## Читайте также
 
+- [Как трогаться на мотоцикле и не глохнуть: сцепление и газ для новичка](/page/kak-trogatsya-na-motocikle-i-ne-glohnut/)
 - [Закрытие мотосезона в СПб: как подготовить мотоцикл к зиме и сохранить навыки](/page/zakrytie-motosezona-spb-podgotovka-k-zime/)
 - [Страх перед мотоциклом: как новичку перестать бояться и начать ездить](/page/strah-pered-motociklom-kak-novichku-perestat-boyatsya-i-nachat-ezdit/)
 - [Ответственность за управление мотоциклом](/page/otvetstvennost-za-upravlenie-motociklom/)
-- [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/navyki-upravleniya-motociklom-gaz-tormoza-i-sceplenie/#zayavka (ответ ежедневно с 10:00 до 22:00)

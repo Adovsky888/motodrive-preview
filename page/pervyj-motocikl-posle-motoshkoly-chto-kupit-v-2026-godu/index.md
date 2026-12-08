@@ -185,11 +185,11 @@ updated: 2026-02-15
 
 ## Читайте также
 
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Что делать после получения прав на мотоцикл: первые шаги](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)
 - [Как подготовить мотоцикл к весне 2026: чек-лист от мотошколы МотоДрайв](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
 - [5 причин, чтобы купить мотоцикл](/page/5-prichin-chtoby-kupit-motocikl/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
-- [За сколько можно купить недорогой мотоцикл в 2024 году для новичка?](/page/za-skolko-mozhno-kupit-ne-dorogoj-motocikl-v-2024-godu-dlya-novichka/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

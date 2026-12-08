@@ -74,11 +74,11 @@ updated: 2024-10-31
 
 ## Читайте также
 
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 - [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 - [На каком мотоцикле лучше учиться ездить](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
-- [Сколько времени нужно, чтобы научиться ездить на мотоцикле](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
-- [На каких электросамокатах, велосипедах, питбайках и моноколесах можно ездить без прав по дорогам общего пользования?](/page/na-kakih-elektrosamokatah-velosipedah-pitbajkah-i-monokolesah-mozhno-ezdit-bez-prav-2026/)
-- [Как ездить на мотоцикле осенью: полный гид по безопасной и комфортной езде](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
+- [Категория А1: что это, с какого возраста и на каких мотоциклах можно ездить](/page/kategoriya-a1-chto-eto/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-zimoj/#zayavka (ответ ежедневно с 10:00 до 22:00)

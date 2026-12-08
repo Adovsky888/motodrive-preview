@@ -45,8 +45,8 @@ updated: 2023-07-17
 - [Правила хорошего тона для мотоциклистов](/page/pravila-horoshego-tona-dlya-motociklistov/)
 - [На двух колёсах в будущее: Правила дорожного движения для мотоциклистов в 2024 году](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
 - [Общие правила дорожного движения для мотоциклистов](/page/102/)
-- [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
-- [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

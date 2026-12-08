@@ -32,9 +32,9 @@ updated: 2026-12-07
 
 - [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
+- [Первые поездки по Петербургу после получения прав: маршрут и правила](/page/pervye-poezdki-po-spb-posle-prav/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
-- [Как примерить первые мотоботы: что проверить до покупки](/page/kak-primerit-pervye-motoboty/)
-- [Зачем нужны дополнительные занятия перед экзаменом на категорию А](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/#zayavka (ответ ежедневно с 10:00 до 22:00)

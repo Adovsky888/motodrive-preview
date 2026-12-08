@@ -32,11 +32,11 @@ updated: 2024-01-27
 
 ## Читайте также
 
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
-- [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
-- [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
-- [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Категория В1: права на квадроцикл и трицикл, кому они нужны](/page/kategoriya-v1-kvadrocikl-tricikl/)
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ya-sdaval-na-moto-prava/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -96,11 +96,11 @@ updated: 2024-12-11
 
 ## Читайте также
 
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 - [Почему обучение в мотошколе безопаснее, чем самостоятельная практика на чужом мотоцикле](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
-- [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
-- [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-sankt-peterburg-skolko-stoit-obuchenie/#zayavka (ответ ежедневно с 10:00 до 22:00)

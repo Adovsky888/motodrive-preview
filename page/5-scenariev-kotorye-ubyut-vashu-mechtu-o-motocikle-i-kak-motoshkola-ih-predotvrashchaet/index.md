@@ -138,11 +138,11 @@ updated: 2026-04-30
 
 ## Читайте также
 
-- [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
-- [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
-- [Как вернуться к езде на мотоцикле после долгого перерыва](/page/kak-vernutsya-k-ezde-na-mototsikle-posle-pereryva/)
-- [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
-- [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
+- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/#zayavka (ответ ежедневно с 10:00 до 22:00)

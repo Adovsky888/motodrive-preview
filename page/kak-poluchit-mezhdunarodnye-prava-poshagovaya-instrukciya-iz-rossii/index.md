@@ -89,9 +89,9 @@ updated: 2025-11-03
 
 - [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
-- [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
-- [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/#zayavka (ответ ежедневно с 10:00 до 22:00)

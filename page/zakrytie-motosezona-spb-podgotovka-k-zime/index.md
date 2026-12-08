@@ -128,7 +128,7 @@ updated: 2026-10-12
 - [Почему важно подготовить мотоцикл к зимовке и как это сделать](/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/)
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
 - [Как подготовить мотоцикл к новому сезону](/page/kak-podgotovit-motocikl-k-novomu-sezonu/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
+- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zakrytie-motosezona-spb-podgotovka-k-zime/#zayavka (ответ ежедневно с 10:00 до 22:00)

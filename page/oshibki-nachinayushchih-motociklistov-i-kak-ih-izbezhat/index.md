@@ -102,9 +102,9 @@ updated: 2024-10-28
 
 - [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
 - [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
-- [Типичные ошибки новичков на площадке и как мы помогаем их исправить](/page/tipichnye-oshibki-novichkov-na-ploshchadke-i-kak-my-pomogaem-ih-ispravit/)
-- [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
-- [Полная классификация мотоциклов: подробное руководство для начинающих байкеров](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
+- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
+- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
+- [Колейная доска на экзамене категории А: размеры, ошибки и техника проезда](/page/kolejnaya-doska-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/#zayavka (ответ ежедневно с 10:00 до 22:00)

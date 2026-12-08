@@ -30,11 +30,11 @@ updated: 2016-07-16
 
 ## Читайте также
 
+- [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 - [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
 - [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
 - [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
 - [Первый мотоцикл после мотошколы: что купить в 2026 году](/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/)
-- [Как подготовить мотоцикл к весне 2026: чек-лист от мотошколы МотоДрайв](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/67/#zayavka (ответ ежедневно с 10:00 до 22:00)

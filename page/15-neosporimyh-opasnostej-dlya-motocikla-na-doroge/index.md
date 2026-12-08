@@ -80,11 +80,11 @@ updated: 2024-05-11
 
 ## Читайте также
 
+- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
 - [Обучение вождению мотоцикла в СПб 2026: Сезон открыт!](/page/obuchenie-na-motocikl-v-spb-2026/)
 - [Эволюция двухколесного брата: от самоката до мотоцикла](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
 - [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
-- [Топ-10 опасностей для мотоциклиста весной](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/15-neosporimyh-opasnostej-dlya-motocikla-na-doroge/#zayavka (ответ ежедневно с 10:00 до 22:00)

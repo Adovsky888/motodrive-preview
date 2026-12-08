@@ -83,9 +83,9 @@ updated: 2025-10-10
 
 - [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 - [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/#zayavka (ответ ежедневно с 10:00 до 22:00)

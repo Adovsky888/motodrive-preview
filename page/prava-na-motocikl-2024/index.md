@@ -49,11 +49,11 @@ updated: 2024-03-03
 
 ## Читайте также
 
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
+- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
-- [Как получить права на мотоцикл](/page/kak-poluchit-prava-na-motocikl/)
-- [Сдать на права на мотоцикл: Полное руководство](/page/sdat-na-prava-na-motocikl-polnoe-rukovodstvo/)
-- [Как сдать экзамен на права на мотоцикл: теория 2025 год](/page/kak-sdat-ekzamen-na-prava-na-motocikl-teoriya-2025/)
-- [Права на мотоцикл к весне в Санкт-Петербурге: стань королем дорог вовремя!](/page/prava-na-motocikl-sankt-peterburg/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-2024/#zayavka (ответ ежедневно с 10:00 до 22:00)

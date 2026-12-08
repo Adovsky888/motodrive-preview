@@ -172,10 +172,10 @@ updated: 2025-08-23
 ## Читайте также
 
 - [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
-- [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
-- [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
-- [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
+- [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
+- [Можно ли ездить на мотоцикле с правами категории B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/otvety-na-glavnye-voprosy-o-poluchenii-prav-kategorii-i-obuchenii-v-motoshkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

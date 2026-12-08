@@ -107,8 +107,8 @@ updated: 2024-11-02
 - [Обучение на Права Категории А в Санкт-Петербурге](/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/)
 - [Права на мотоцикл к весне в Санкт-Петербурге: стань королем дорог вовремя!](/page/prava-na-motocikl-sankt-peterburg/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-sankt-peterburge/#zayavka (ответ ежедневно с 10:00 до 22:00)

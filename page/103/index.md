@@ -40,11 +40,11 @@ updated: 2020-01-19
 
 ## Читайте также
 
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Пересдача экзамена на мотоцикл: сроки 7 и 30 дней и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
 - [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
 - [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
 - [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
-- [Порядок сдачи экзамена на категорию А в ГИБДД Санкт-Петербурга](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
-- [Зимние тренировки для будущих мотоциклистов в крытом ангаре: старт уверенности на весну](/page/zimnie-trenirovki-motociklistov-v-krytom-angare-start-uverennosti-na-vesnu/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/103/#zayavka (ответ ежедневно с 10:00 до 22:00)

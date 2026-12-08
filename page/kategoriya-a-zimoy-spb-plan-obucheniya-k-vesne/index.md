@@ -118,10 +118,10 @@ updated: 2026-10-20
 ## Читайте также
 
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
+- [Права на мопед и скутер в 2026: категория М, возраст и когда права не нужны](/page/prava-na-moped-i-skuter-kategoriya-m-2026/)
 - [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 - [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
-- [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
+- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -60,11 +60,11 @@ updated: 2024-12-31
 
 ## Читайте также
 
+- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 - [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
 - [Мотошкола с крытыми площадками СПб: где учиться зимой на категорию А в 2026](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
 - [Вырастут ли цены на обучение категории А в 2025 году и почему лучше записаться до нового года](/page/vyrostut-li-ceny-na-obuchenie-kategorii-v-2025-godu-i-pochemu-luchshe-zapisatsya-do-novogo-goda/)
 - [На каком мотоцикле лучше учиться ездить](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-luchshe-uchitsya-srazu-na-kategoriyu/#zayavka (ответ ежедневно с 10:00 до 22:00)

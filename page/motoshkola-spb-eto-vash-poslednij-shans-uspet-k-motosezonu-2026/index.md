@@ -89,11 +89,11 @@ updated: 2026-04-21
 
 ## Читайте также
 
+- [Мотошкола рядом с метро в Петербурге: как выбрать площадку по району](/page/motoshkola-ryadom-s-metro-spb/)
+- [Мотошкола СПб: как выбрать в 2026 году, 9 критериев и вопросы перед договором](/page/kak-vybrat-motoshkolu-v-spb-2026/)
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 - [Как мотошкола помогает справиться со страхом падения и скорости](/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
-- [5 сценариев, которые убьют вашу мечту о мотоцикле (и как мотошкола их предотвращает)](/page/5-scenariev-kotorye-ubyut-vashu-mechtu-o-motocikle-i-kak-motoshkola-ih-predotvrashchaet/)
-- [Мотошкола - обучение категории А весной в СПб](/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -6,199 +6,197 @@ updated: 2026-12-08
 
 # Полезные статьи, страница 8
 
-[![](/media/production-stat-20261114/242b53eaac618823-kak_sdaval_na_prava_moto.jpg)](/page/kak-ya-sdaval-na-moto-prava/)
+[![](/media/production-stat-20261114/a6bcaab847022be2-kak-pravilno-zakryt-motosezon.jpg)](/page/kak-pravilno-zakryt-motosezon/)
 
-27 января 2024
+28 сентября 2024
 
-### [Как я сдавал на мото права, моя история эмоции, страхи, переживания](/page/kak-ya-sdaval-na-moto-prava/)
+### [Как правильно закрыть мотосезон](/page/kak-pravilno-zakryt-motosezon/)
 
-Начну с того, что с раннего детства меня окружала мото техника. У дедушки в гараже стоят 2 замечательных советских мотоцикла Иж Планета и Юпитер.
+Осень и снижение температуры воздуха неизбежно означают, что пора задуматься о закрытии мотосезона. Для многих мотоциклистов это грустное, но необходимое...
 
-[![](/media/production-stat-20261114/725f4cd862fe9a9a-moto-opasnie-sityasii.jpg)](/page/moya-istoriya-kakie-oshibki-na-motocikle-mogut-stoit-zhizni/)
+[![](/media/production-stat-20261114/545103e5444a05d1-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya.png)](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
 
-17 января 2024
+23 сентября 2024
 
-### [Моя история - какие ошибки на мотоцикле могут стоить жизни](/page/moya-istoriya-kakie-oshibki-na-motocikle-mogut-stoit-zhizni/)
+### [На каких мотоциклах запрещено кататься по дорогам общего пользования](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
 
-Пролететь по трассе точно ветер, мечтает каждый, кто по-настоящему жаждет скорости. Именно этого я и желал для себя, потому с малых лет грезил приобретением...
+К сожалению, соблюдают ПДД и требования правовых актов не все водители, передвигаясь на мотоциклах по автодорогам. Это касается тех, кто ездит без...
 
-[![](/media/production-stat-20261114/b60919d867789d68-motorcyclists.jpg)](/page/opasnye-situacii-dlya-motociklistov/)
+[![](/media/production-stat-20261114/1f4aff87e70991a7-co-skolki-let-mozhno-poluchit-prava-na-motocikl.jpg)](/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/)
 
-13 января 2024
+17 сентября 2024
 
-### [Опасные ситуации для мотоциклистов](/page/opasnye-situacii-dlya-motociklistov/)
+### [Со скольки лет можно получить права на мотоцикл](/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/)
 
-При возникновении опасной ситуации, в серьезном ДТП не поможет экипировка, мотоциклист может вылететь из седла, останется на дороге абсолютно беззащитным....
+Инструкторов мотошколы часто спрашивают, со скольки лет можно сдать на права на мотоцикл. Этот вопрос волнует как самих несовершеннолетних, так и их родителей.
 
-[![](/media/production-stat-20261114/06380e5c4bd6c4b3-Motorcycle-repair.jpg)](/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/)
+[![](/media/production-stat-20261114/c9b971e35d09d506-10-poleznyh-veshchej-dlya-motociklistov.jpg)](/page/10-poleznyh-veshchej-dlya-motociklistov-gadzhety-primochki-i-td/)
 
-6 января 2024
+13 сентября 2024
 
-### [Как начать разбираться в мотоциклах с нуля самостоятельно](/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/)
+### [10 полезных вещей для мотоциклистов (гаджеты, примочки и т. д.)](/page/10-poleznyh-veshchej-dlya-motociklistov-gadzhety-primochki-i-td/)
 
-Вы очарованы мотоциклами, но не разбираетесь в них? Не беда, приложив немного усилий, вы сможете самостоятельно начать свой путь изучения мотоциклов с нуля.
+Покупка мотоцикла - первый этап на пути к становлению настоящего байкера. Но, чтобы передвижение по дорогам было безопасным и максимально комфортным,...
 
-[![](/media/production-stat-20261114/75b5fcaf314e57c8-Shtraf_moto.jpg)](/page/kak-chasto-i-za-chto-shtrafuyut-motociklistov/)
+[![](/media/production-stat-20261114/516a14c6022bfa6a-kak-motociklistu-razgovarivat-s-sotrudnikom-dps.jpg)](/page/kak-motociklistu-razgovarivat-s-sotrudnikom-dps/)
 
-19 декабря 2023
+8 сентября 2024
 
-### [Как часто и за что штрафуют мотоциклистов](/page/kak-chasto-i-za-chto-shtrafuyut-motociklistov/)
+### [Как мотоциклисту разговаривать с сотрудником ДПС](/page/kak-motociklistu-razgovarivat-s-sotrudnikom-dps/)
 
-Человек, который далек от мотоциклов, может подумать, что водителей этих транспортных средств штрафуют практически за все. Но для начала следует...
+Сотрудник ДПС - это должностное лицо. В его задачи входит обеспечение безопасного, комфортного, бесперебойного движения транспорта, а также предупреждение,...
 
-[![](/media/production-stat-20261114/862815b4e7292a8a-7-oshibok-moto.jpg)](/page/7-populyarnyh-oshibok-neopytnyh-motociklistov/)
+[![](/media/production-stat-20261114/36bf180ef589d29d-ezda-bez-prav-na-motocikle.png)](/page/ezda-bez-prav-na-motocikle-pravovye-posledstviya/)
 
-10 декабря 2023
+4 сентября 2024
 
-### [7 ПОПУЛЯРНЫХ ОШИБОК НЕОПЫТНЫХ МОТОЦИКЛИСТОВ](/page/7-populyarnyh-oshibok-neopytnyh-motociklistov/)
+### [Езда без прав на мотоцикле: правовые последствия и ответственность в Санкт-Петербурге](/page/ezda-bez-prav-na-motocikle-pravovye-posledstviya/)
 
-Избегая этих распространённых ошибок новичков, вы можете значительно повысить свой комфорт, безопасность и общее впечатление от езды.
+Управление мотоциклом без соответствующих прав является серьезным нарушением законодательства РФ. Данная статья предоставляет подробную информацию о...
 
-[![](/media/production-stat-20261114/f197e80424fffa4c-Slepaya-zona-motocikl.jpg)](/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/)
+[![](/media/production-stat-20261114/9ca1b1f00ca73659-vremya-goda-obucheniya-v-motoshkole.jpg)](/page/kakoe-vremya-goda-schitat-luchshim-dlya-obucheniya-v-motoshkole/)
 
-2 декабря 2023
+30 августа 2024
 
-### [Слепая зона: правила поведения для мотоциклиста](/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/)
+### [Какое время года считать лучшим для обучения в автошколе?](/page/kakoe-vremya-goda-schitat-luchshim-dlya-obucheniya-v-motoshkole/)
 
-Мотоциклы теряются в транспортном потоке из-за своего небольшого размера. Из-за этого есть высокий риск аварии, так как автомобилист может не сразу обратить...
+Каждый, кто задумывается о том, чтобы стать владельцем мотоцикла, сталкивается с вопросом выбора времени года для начала обучения в мотошколе. В...
 
-[![](/media/production-stat-20261114/2ca506a768798f1b-Moto_school_spb78.jpg)](/page/motocikl-v-bolshom-gorode-zolotye-pravila-bezopasnoj-ezdy/)
+[![](/media/production-stat-20261114/4ab76b608c0ff588-top-10-samyh-deshevyh-novyh-motociklov-2024.jpg)](/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/)
 
-14 ноября 2023
+24 августа 2024
 
-### [Мотоцикл в большом городе. Золотые правила безопасной езды](/page/motocikl-v-bolshom-gorode-zolotye-pravila-bezopasnoj-ezdy/)
+### [Топ 10 Самых Дешевых Новых Мотоциклов 2024: Идеальный выбор для ценителей экономичности](/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/)
 
-Острые ощущения могут быстро превратиться в опасный опыт без абсолютного понимания тактики безопасного вождения. В этой статье уделим внимание важнейшим...
+В данной статье мы рассмотрим Топ 10 самых дешевых новых мотоциклов 2024 года, которые предлагают отличное сочетание качества, цены и производительности.
 
-[![](/media/production-stat-20261114/b25ada5a236cf1ea-postroenie-motocikla.jpg)](/page/postroenie-motocikla-osnovy-tehniki-i-ustrojstva/)
+[![](/media/production-stat-20261114/41f28ac570e54b61-podvodnye-kamni-pri-vybore-pervogo-motocikla.jpg)](/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/)
 
-4 ноября 2023
+19 августа 2024
 
-### [Построение мотоцикла: основы техники и устройства](/page/postroenie-motocikla-osnovy-tehniki-i-ustrojstva/)
+### [Подводные камни при выборе первого мотоцикла](/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/)
 
-Понимание техники и устройства мотоцикла поможет лучше разбираться в управлении, а также собрать свою уникальную модель, отвечающую потребностям.
+Для многих людей покупка первого мотоцикла становится знаковым событием, открывающим новые горизонты и множество возможностей. Однако, перед тем как...
 
-[![](/media/production-stat-20261114/6bf1244ce26adf96-izmenenie-polosy-dvizheniya-bike.jpg)](/page/izmenenie-polosy-dvizheniya-moto/)
+[![](/media/production-stat-20261114/63b561bed591305a-bistro-sdat-na-moto-prava.jpg)](/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/)
 
-7 октября 2023
+15 августа 2024
 
-### [Изменение полосы движения на мотоцикле: советы и правила для водителей и обучающихся](/page/izmenenie-polosy-dvizheniya-moto/)
+### [Как быстро можно сдать на права категории А: путь к свободе на двух колесах](/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/)
 
-При многократных сменах полосы движения значительно увеличивается риск бокового столкновения.
+Мотоцикл - это не просто транспортное средство, это воплощение свободы, будоражащего адреналина и незабываемых приключений. Он дарит ощущение ветра в...
 
-[![](/media/production-stat-20261114/8ba3f9b5ce4dc91f-Naviki_upravleniya_moto.jpg)](/page/navyki-upravleniya-motociklom-gaz-tormoza-i-sceplenie/)
+[![](/media/production-stat-20261114/9f6650f7373a7736-53365335.jpg)](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
 
-25 сентября 2023
+7 августа 2024
 
-### [Навыки управления мотоциклом: газ, тормоза и сцепление](/page/navyki-upravleniya-motociklom-gaz-tormoza-i-sceplenie/)
+### [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
 
-Основные особенности строения системы торможения, газа на мотоциклах. Мотоцикл является транспортным средством, которое становится часто первым средством...
+Мечтаете о свободе и ветре в волосах? Хотите покорить асфальт на мощном байке? Тогда вам просто необходимо получить права на управление мотоциклом! Но с...
 
-[![](/media/production-stat-20261114/8eccc1d1f638e9dd-tehnika-ruleniya-motocikla.jpg)](/page/tehnika-ruleniya-motociklista/)
+[![](/media/production-stat-20261114/9879a4f10d08121a-skolko-soderzat-moto.jpg)](/page/dorogo-li-soderzhat-motocikl/)
 
-15 сентября 2023
+27 июля 2024
 
-### [Техника руления мотоциклиста](/page/tehnika-ruleniya-motociklista/)
+### [Дорого ли содержать мотоцикл](/page/dorogo-li-soderzhat-motocikl/)
 
-Техника руления мотоциклиста и автомобилиста отличается. Теория поворотов на двух- или трёхколёсном транспортном средстве сложна в восприятии, так как в...
+Задумывались ли вы, что покупка мотоцикла - это не разовая трата. Он может стать для своего владельца не только источником положительных эмоций, но также и...
 
-[![](/media/production-stat-20261114/2a4c0dda67ff635f-tipy-motocikletnyh-shlemov.jpg)](/page/tipy-motocikletnyh-shlemov-vybor-i-pravilnaya-posadka/)
+[![](/media/production-stat-20261114/e5cf6aa3d7d77047-na-kakom-motocikle-uchitsya-ezdit.jpg)](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
 
-2 сентября 2023
+20 июля 2024
 
-### [Типы мотоциклетных шлемов: выбор и правильная посадка](/page/tipy-motocikletnyh-shlemov-vybor-i-pravilnaya-posadka/)
+### [На каком мотоцикле лучше учиться ездить](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
 
-Надежный шлем является залогом безопасной езды для любого мотоциклиста. Экипировка должна соответствовать всем предполагаемым нагрузкам и обеспечивать...
+При выборе подходящей техники следует обращать внимание на водительское кресло. При вертикальной посадке мотоциклиста процесс управления мотоциклом будет...
 
-[![](/media/production-stat-20261114/83003ae0a3e71468-motoekipirovka.jpg)](/page/kak-podobrat-motoekipirovku/)
+[![](/media/production-stat-20261114/b5332fa4120ec959-kak-vibrat-motoshkoly.jpg)](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 
-14 августа 2023
+13 июля 2024
 
-### [Как подобрать мотоэкипировку](/page/kak-podobrat-motoekipirovku/)
+### [От мечты к реальности: как выбрать мотошколу и почему выбор падает на «МотоДрайв»](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 
-Правильно подобранная мотоэкипировка поможет избежать многих травм. Одна из важнейших частей экипировки - куртка. С чего следует начинать выбор?
+Выбор мотошколы - важное решение для любого, кто хочет овладеть техническими навыками управления мотоциклом.
 
-[![](/media/production-stat-20261114/fbc62b6752f8d438-E04I0985.jpg)](/page/pervii_motocikl/)
+[![](/media/production-stat-20261114/088833ca3781e19e-zabolevaniyami-ne-primut-v-avtoshkolu.jpg)](/page/s-kakimi-zabolevaniyami-ne-primut-v-avtoshkolu/)
 
-30 июля 2023
+6 июля 2024
 
-### [Выбираем первый байк для новичка](/page/pervii_motocikl/)
+### [С какими заболеваниями не примут в мотошколу](/page/s-kakimi-zabolevaniyami-ne-primut-v-avtoshkolu/)
 
-Полезные рекомендации для покупки двухколесной техники может дать специалист с опытом управления. Начинающему мотогонщику сложно разобраться, чем спортивный...
+Полный перечень диагнозов, которые могут помешать оформлению водительского удостоверения, содержится в Постановлении Правительства N1604. С ним следует...
 
-[![](/media/production-stat-20261114/ac31677642746db3-pravila_moto_2023.jpg)](/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/)
+[![](/media/production-stat-20261114/7e73af8a1f83613a-pamyatka-dlya-skuterov-mopedov.png)](/page/pamyatka-dlya-voditelej-skuterov-i-mopedov/)
 
-17 июля 2023
+30 июня 2024
 
-### [Безопасность на дороге: основные правила для мотоциклистов](/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/)
+### [Памятка для водителей скутеров и мопедов](/page/pamyatka-dlya-voditelej-skuterov-i-mopedov/)
 
-Для нарушителей добавлены новые штрафы. Так, за превышение скорости по городской дороге на 20 км/ч штраф для владельцев мотоциклов составит 5 000 р.
+Водитель, помни, что, сев за руль любого транспортного средства, к которым относятся также мопеды и скутеры, ты автоматически - участник движения. Поэтому,...
 
-[![](/media/production-stat-20261114/9f7401ac6194a10d-Screen-Shot-2022-02-24-at-17.20.18.png)](/page/about/)
+[![](/media/production-stat-20261114/b0ecb325b4ddafc0-kak-otkryt-kategoriyu-a.png)](/page/kak-otkryt-kategoriyu-v-pravah/)
 
-23 февраля 2022
+19 июня 2024
 
-### [О нас](/page/about/)
+### [Как открыть категорию А в правах](/page/kak-otkryt-kategoriyu-v-pravah/)
 
-МотоДрайв - это мотошкола в Петербурге, где Вы будете иметь возможность подготовиться к тому, чтобы успешно сдать экзамен и получить права на вождение...
+В этой статье мы подробно рассмотрим весь процесс получения категории А в Санкт-Петербурге.
 
-[![](/media/production-stat-20261114/3d0bbef07fdac19f-14887858079_bd3cf13845_b.jpeg)](/page/pdd/)
+[![](/media/production-stat-20261114/6a01e0c662c4ef70-osmotret-pered-vyezdom-motocika.png)](/page/chto-nuzhno-osmotret-pered-kazhdym-vyezdom-na-motocikle/)
 
-11 октября 2021
+17 июня 2024
 
-### [ПДД категории "А"](/page/pdd/)
+### [Что нужно осмотреть перед каждым выездом на мотоцикле?](/page/chto-nuzhno-osmotret-pered-kazhdym-vyezdom-na-motocikle/)
 
-Все задачи начального обучения вождению мотоцикла отрабатываются исключительно на закрытой площадке мотошколы - автодроме. Причём допускаются к данному...
+Мотоцикл - это опасное транспортное средство, поэтому перед каждым выездом необходимо соблюдать правила безопасности.
 
-[![](/media/production-stat-20261114/98797a997a01b512-Biker-Buddy-93886f.jpeg)](/page/117/)
+[![](/media/production-stat-20261114/7ca31d3ab48369f7-otvetstvennost-za-upravlenie-motociklom.png)](/page/otvetstvennost-za-upravlenie-motociklom/)
 
-6 сентября 2021
+8 июня 2024
 
-### [Езда на мотоцикле. Как? Куда? Зачем?](/page/117/)
+### [Ответственность за управление мотоциклом](/page/otvetstvennost-za-upravlenie-motociklom/)
 
-Езда на мотоцикле - занятие непростое. Безопасное передвижение в условиях оживленного городского трафика требует специальной теоретической и практической...
+С приближением лета на дорогах становится все больше юных водителей двухколесной техники. Подростки отдают свое предпочтение мотоциклам, скутерам, мопедам.
 
-[![](/media/production-stat-20261114/8db98c067cb2742d-vehicles-motorcycles-65810.jpeg)](/page/116/)
+[![](/media/production-stat-20261114/fbf8cd4d691af275-chto-s-soboj-dolzhen-imet-motociklist.png)](/page/chto-s-soboj-dolzhen-imet-kazhdyj-motociklist/)
 
-1 июля 2021
+3 июня 2024
 
-### [Права категории «А» в 2017 году](/page/116/)
+### [Что с собой должен иметь каждый мотоциклист](/page/chto-s-soboj-dolzhen-imet-kazhdyj-motociklist/)
 
-Право на мотоцикл появляется у водителя только после обучения и успешной сдачи экзамена. При этом к сдаче экзамена допускаются лица без медицинских...
+Для безопасной дороги и комфортного путешествия на мотоцикле недостаточно попутного ветра, хорошей погоды, смартфона и банковской карты. Конечно, это важные...
 
-[![](/media/production-stat-20261114/49ef7619cf8deff8-honda-cb1000r.jpeg)](/page/109/)
+[![](/media/production-stat-20261114/00295b5ef737c7dc-nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-2024.png)](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
 
-16 июня 2021
+31 мая 2024
 
-### [Вокруг света! Особенности езды на мотоцикле по разным видам местности - пустыня!](/page/109/)
+### [Нужны ли права на питбайк, мопед, скутер, квадроцикл в 2024 году?](/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/)
 
-Пустыня… Те, кто отправились в кругосветку на мотоцикле, представ перед морем песка, или даже не доезжая до него, будут вынуждены отвечать себе на вопрос:...
+[![](/media/production-stat-20261114/ba61cf7811fb9f81-IMG_2780.jpeg)](/page/medkomissiya-na-prava-kategorii-2024/)
 
-[![](/media/production-stat-20261114/de610625a48b98ad-Yamaha_2016-17_MT-125_Motorcyclist_Helmet_Night_516230_4000x2676.jpeg)](/page/112/)
+26 мая 2024
 
-7 февраля 2021
+### [Медкомиссия на права категории А 2024](/page/medkomissiya-na-prava-kategorii-2024/)
 
-### [Особенности езды на мотоцикле в Индии](/page/112/)
+Для получения водительских прав категории А в 2024 году необходимо пройти медицинский осмотр и предоставить пакет документов.
 
-Продолжаем цикл о кругосветном путешествии на мотоцикле. В этой статье речь пойдёт об особенностях езды в Индии и её крупных и мелких городах, пригородах и сёлах.
+[![](/media/production-stat-20261114/90701b38591e6579-motocikletnaya-strahovka-vidy-osobennosti-oformlenie.png)](/page/motocikletnaya-strahovka-vidy-osobennosti-oformlenie/)
 
-[![](/media/production-stat-20261114/da77b01cc3259955-kawasaki-ninja-zx-6r-3840x2160-20645.jpeg)](/page/108/)
+21 мая 2024
 
-14 августа 2020
+### [Мотоциклетная страховка: виды, особенности, оформление](/page/motocikletnaya-strahovka-vidy-osobennosti-oformlenie/)
 
-### [Вокруг света! Особенности езды на мотоцикле по разным видам местности - джунгли!](/page/108/)
+Владельцам мотоциклов, так же как автовладельцам, необходимо оформлять страховку на свой транспорт. Но процедура эта имеет ряд особенностей и отличий, в...
 
-Те, кто решил отправиться в кругосветное путешествие на мотоцикле, рано или поздно столкнутся с особенностями езды во влажных тропических лесах. Что нужно...
+[![](/media/production-stat-20261114/7fda9ba7c91e765a-kak-ezdit-na-motocikle-v-dozhd.png)](/page/kak-ezdit-na-motocikle-v-dozhd/)
 
-[![](/media/production-stat-20261114/fe55a91f7b0507c4-49576caa9b627e14f5aa125b45c50893.jpeg)](/page/107/)
+18 мая 2024
 
-15 июля 2020
+### [Как ездить на мотоцикле в дождь](/page/kak-ezdit-na-motocikle-v-dozhd/)
 
-### [Вокруг света на мотоцикле. Особенности езды на мотоцикле по разным видам местности: горы](/page/107/)
+Проливной дождь - не слишком благоприятные погодные условия для поездки на мотоцикле, поэтому многие владельцы “железных коней” оставляют их в гараже до...
 
-Эта статья будет полезна для тех, кто готовится к кругосветному путешествию на мотоцикле. Данный раздел посвящён езде в горах и по пересечённой горной...
-
-[1](/stat/)[2](/stat/2/)[3](/stat/3/)[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)8[9](/stat/9/)
+[1](/stat/)[2](/stat/2/)[3](/stat/3/)[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)8[9](/stat/9/)[10](/stat/10/)[11](/stat/11/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/8/#zayavka (ответ ежедневно с 10:00 до 22:00)

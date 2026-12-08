@@ -39,8 +39,8 @@ updated: 2026-12-01
 - [Права на мотоцикл к весне в Санкт-Петербурге: стань королем дорог вовремя!](/page/prava-na-motocikl-sankt-peterburg/)
 - [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
-- [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gde-hranit-mototsikl-zimoy-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -143,7 +143,7 @@ updated: 2025-07-25
 - [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
 - [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
 - [Почему обучение в мотошколе безопаснее, чем самостоятельная практика на чужом мотоцикле](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
-- [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
+- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/ekspress-obuchenie-na-motocikle-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

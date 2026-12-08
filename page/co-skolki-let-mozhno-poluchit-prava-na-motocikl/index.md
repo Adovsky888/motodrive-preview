@@ -61,10 +61,10 @@ updated: 2024-09-17
 ## Читайте также
 
 - [Со скольки лет можно обучаться и получить права на мотоцикл в РФ?](/page/so-skolki-let-mozhno-obuchatsya-i-poluchit-prava-na-motocikl-v-rf/)
+- [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
 - [Как получить права на мотоцикл](/page/kak-poluchit-prava-na-motocikl/)
-- [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
-- [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

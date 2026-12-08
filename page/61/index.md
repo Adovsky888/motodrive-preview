@@ -41,10 +41,10 @@ updated: 2014-06-09
 ## Читайте также
 
 - [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
-- [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
-- [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
-- [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
-- [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
+- [Права категории А за месяц: реально ли и что для этого нужно](/page/prava-kategorii-a-za-mesyac/)
+- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
+- [Медсправка на права категории А: форма 003-В/у, врачи и сроки](/page/medspravka-dlya-prav-na-motocikl/)
+- [Госпошлина за права категории А в 2026: 4 000 ₽ и как оплатить через Госуслуги](/page/gosposhlina-za-prava-kategorii-a-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/61/#zayavka (ответ ежедневно с 10:00 до 22:00)
