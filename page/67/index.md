@@ -37,4 +37,4 @@ updated: 2016-07-16
 - [Как подготовить мотоцикл к весне 2026: чек-лист от мотошколы МотоДрайв](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/67/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/67/#zayavka (ответ ежедневно с 10:00 до 22:00)

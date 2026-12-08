@@ -46,4 +46,4 @@ updated: 2024-10-02
 - [Порядок сдачи экзамена на категорию А в ГИБДД Санкт-Петербурга](/page/poryadok-sdachi-ekzamena-na-kategoriyu-v-gibdd-sankt-peterburga/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

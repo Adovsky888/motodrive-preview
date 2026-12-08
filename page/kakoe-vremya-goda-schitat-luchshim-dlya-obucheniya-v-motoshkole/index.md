@@ -83,4 +83,4 @@ updated: 2024-08-30
 - [Преимущества обучения в профессиональной крытой мотошколе](/page/preimushchestva-obucheniya-v-professionalnoj-krytoj-motoshkole/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kakoe-vremya-goda-schitat-luchshim-dlya-obucheniya-v-motoshkole/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kakoe-vremya-goda-schitat-luchshim-dlya-obucheniya-v-motoshkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -117,4 +117,4 @@ updated: 2026-09-27
 - [Что входит в стоимость обучения на категорию А: как сравнить курсы мотошколы](/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -111,4 +111,4 @@ updated: 2026-12-08
 Добро пожаловать в Мотошколу МотоДрайв
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/video/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/video/#zayavka (ответ ежедневно с 10:00 до 22:00)

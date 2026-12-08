@@ -137,4 +137,4 @@ updated: 2026-10-30
 - [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-ploshchadku-motoshkoly-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-ploshchadku-motoshkoly-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

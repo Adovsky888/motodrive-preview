@@ -73,4 +73,4 @@ updated: 2024-12-07
 - [Пробуждение железного коня: 7 шагов по подготовке мотоцикла к весеннему сезону после зимней спячки](/page/7-shagov-po-podgotovke-motocikla-k-vesennemu-sezonu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/uchimsya-pravilno-padat-s-motocikla/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/uchimsya-pravilno-padat-s-motocikla/#zayavka (ответ ежедневно с 10:00 до 22:00)

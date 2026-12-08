@@ -37,4 +37,4 @@ updated: 2026-12-07
 - [Зачем нужны дополнительные занятия перед экзаменом на категорию А](/page/zachem-nuzhny-dopolnitelnye-zanyatiya-pered-ekzamenom-na-kategoriyu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -68,4 +68,4 @@ Benelli TNT135 - это маленький мотоцикл с неожидан�
 - [От мечты к реальности: как выбрать мотошколу и почему выбор падает на «МотоДрайв»](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/#zayavka (ответ ежедневно с 10:00 до 22:00)

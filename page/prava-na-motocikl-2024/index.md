@@ -56,4 +56,4 @@ updated: 2024-03-03
 - [Права на мотоцикл к весне в Санкт-Петербурге: стань королем дорог вовремя!](/page/prava-na-motocikl-sankt-peterburg/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-2024/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-2024/#zayavka (ответ ежедневно с 10:00 до 22:00)

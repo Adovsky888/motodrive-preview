@@ -57,4 +57,4 @@ updated: 2024-01-13
 - [Ошибки начинающих мотоциклистов и как их избежать](/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/opasnye-situacii-dlya-motociklistov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/opasnye-situacii-dlya-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -43,4 +43,4 @@ updated: 2017-07-03
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/75/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/75/#zayavka (ответ ежедневно с 10:00 до 22:00)

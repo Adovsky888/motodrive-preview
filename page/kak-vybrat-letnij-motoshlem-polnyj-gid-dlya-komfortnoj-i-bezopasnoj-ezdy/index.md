@@ -96,4 +96,4 @@ updated: 2025-06-13
 - [Как выбрать мотошколу?](/page/kak-vybrat-motoshkolu-i-ne-pozhalet/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-letnij-motoshlem-polnyj-gid-dlya-komfortnoj-i-bezopasnoj-ezdy/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-letnij-motoshlem-polnyj-gid-dlya-komfortnoj-i-bezopasnoj-ezdy/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -49,4 +49,4 @@ updated: 2024-02-10
 - [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/signaly-i-zhesty-motociklistov-kakie-est-i-chto-znachat/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/signaly-i-zhesty-motociklistov-kakie-est-i-chto-znachat/#zayavka (ответ ежедневно с 10:00 до 22:00)

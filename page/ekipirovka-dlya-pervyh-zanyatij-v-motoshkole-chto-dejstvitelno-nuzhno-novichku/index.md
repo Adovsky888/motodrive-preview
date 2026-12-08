@@ -133,4 +133,4 @@ updated: 2026-07-21
 - [Первое занятие в мотошколе: как понять, что вам подходит инструктор](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/#zayavka (ответ ежедневно с 10:00 до 22:00)

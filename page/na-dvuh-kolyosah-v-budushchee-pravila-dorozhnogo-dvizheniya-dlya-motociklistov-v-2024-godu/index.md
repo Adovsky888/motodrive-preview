@@ -143,4 +143,4 @@ o Важно отметить, что водители, опыт вождени�
 - [Частые ошибки новичков-мотоциклистов и как их избежать: Руководство для смелых и амбициозных мотоциклистов СПб](/page/chastye-oshibki-novichkov-motociklistov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

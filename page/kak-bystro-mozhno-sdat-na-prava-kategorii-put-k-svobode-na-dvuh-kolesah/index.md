@@ -65,4 +65,4 @@ updated: 2024-08-15
 - [Как получить права категории А в СПб: пошаговая инструкция](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/#zayavka (ответ ежедневно с 10:00 до 22:00)

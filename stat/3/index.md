@@ -28,8 +28,6 @@ updated: 2026-12-08
 
 ### [Мотошкола СПб. Это ваш последний шанс успеть к мотосезону 2026](/page/motoshkola-spb-eto-vash-poslednij-shans-uspet-k-motosezonu-2026/)
 
-9 крытых мотодромов. Онлайн-теория. 15 филиалов. Своя техника на экзамене. Подарочный сертификат. Пробный час - 3 000 ₽ с вычетом из стоимости курса.
-
 [![](/media/production-stat-20261114/da60d4a4226b80d5-167-1000.webp)](/page/obuchenie-na-motocikl-v-spb-2026/)
 
 28 марта 2026
@@ -201,4 +199,4 @@ updated: 2026-12-08
 [1](/stat/)[2](/stat/2/)3[4](/stat/4/)[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/stat/3/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/3/#zayavka (ответ ежедневно с 10:00 до 22:00)

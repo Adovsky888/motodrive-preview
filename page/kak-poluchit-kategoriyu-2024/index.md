@@ -57,4 +57,4 @@ updated: 2024-04-07
 - [Сдача на категорию А для опытного мотоциклиста: подготовка к экзамену](/page/podgotovka-k-ekzamenu-na-kategoriyu-a-dlya-opytnykh-mototsiklistov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-kategoriyu-2024/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-kategoriyu-2024/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -75,4 +75,4 @@ updated: 2025-01-11
 - [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/#zayavka (ответ ежедневно с 10:00 до 22:00)

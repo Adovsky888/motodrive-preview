@@ -123,4 +123,4 @@ updated: 2026-10-15
 - [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-vhodit-v-stoimost-obucheniya-na-kategoriyu-a/#zayavka (ответ ежедневно с 10:00 до 22:00)

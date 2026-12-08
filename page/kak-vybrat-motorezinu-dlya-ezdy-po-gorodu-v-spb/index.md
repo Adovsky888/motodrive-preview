@@ -87,4 +87,4 @@ updated: 2025-03-01
 - [Как выбрать и подготовить экипировку для осенних поездок на мотоцикле](/page/kak-vybrat-i-podgotovit-ekipirovku-dlya-osennih-poezdok-na-motocikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motorezinu-dlya-ezdy-po-gorodu-v-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motorezinu-dlya-ezdy-po-gorodu-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

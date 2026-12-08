@@ -59,4 +59,4 @@ updated: 2026-11-03
 - [От мечты к реальности: как выбрать мотошколу и почему выбор падает на «МотоДрайв»](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motoshkola-vdvoem-kak-zapisatsya-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-vdvoem-kak-zapisatsya-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

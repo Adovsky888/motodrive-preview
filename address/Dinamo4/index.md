@@ -24,8 +24,8 @@ updated: 2026-12-08
 Режим работы
 :   вт 20:00-22:00, чт 20:00-22:00
 
-Телефон
-:   [+7 (921) 918-40-90](tel:+79219184090)
+Запись
+:   [Оставить заявку онлайн](#zayavka)
 
 [Открыть в Яндекс Картах](https://yandex.ru/maps/?pt=30.265455,59.9682&z=16&l=map)
 
@@ -40,4 +40,4 @@ updated: 2026-12-08
 - [Учебный класс у м. Ладожская](/address/Zanevskii/), Заневский 65к1 (10,3 км)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/address/Dinamo4/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/address/Dinamo4/#zayavka (ответ ежедневно с 10:00 до 22:00)

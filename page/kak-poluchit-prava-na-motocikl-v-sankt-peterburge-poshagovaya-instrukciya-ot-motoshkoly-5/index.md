@@ -107,4 +107,4 @@ updated: 2024-08-07
 - [Права на мотоцикл: что нужно знать для получения категории «А» в Санкт-Петербурге](/page/prava-na-motocikl-sankt-peterburge/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/#zayavka (ответ ежедневно с 10:00 до 22:00)

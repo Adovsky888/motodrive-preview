@@ -66,4 +66,4 @@ updated: 2024-01-06
 - [На каких мотоциклах запрещено кататься по дорогам общего пользования](/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-nachat-razbiratsya-v-motociklah-s-nulya-samostoyatelno/#zayavka (ответ ежедневно с 10:00 до 22:00)

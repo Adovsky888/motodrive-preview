@@ -52,4 +52,4 @@ updated: 2019-03-27
 - [Как подготовиться к экзамену в ГИБДД на категорию А и сдать с первого раза](/page/kak-podgotovitsya-k-ekzamenu-v-gibdd-na-kategoriyu-i-sdat-s-pervogo-raza/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/90/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/90/#zayavka (ответ ежедневно с 10:00 до 22:00)

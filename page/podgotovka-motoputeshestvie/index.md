@@ -49,4 +49,4 @@ updated: 2024-03-31
 - [4 Мифа и реальность мотошколы: почему учиться нужно именно здесь](/page/4-mifa-i-realnost-motoshkoly-pochemu-uchitsya-nuzhno-imenno-zdes/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/podgotovka-motoputeshestvie/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/podgotovka-motoputeshestvie/#zayavka (ответ ежедневно с 10:00 до 22:00)

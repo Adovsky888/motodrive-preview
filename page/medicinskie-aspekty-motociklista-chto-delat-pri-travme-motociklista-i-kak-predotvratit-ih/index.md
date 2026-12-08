@@ -46,4 +46,4 @@ updated: 2024-03-24
 - [Топ-10 опасностей для мотоциклиста весной](/page/top-10-opasnostej-dlya-motociklista-vesnoj/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/medicinskie-aspekty-motociklista-chto-delat-pri-travme-motociklista-i-kak-predotvratit-ih/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/medicinskie-aspekty-motociklista-chto-delat-pri-travme-motociklista-i-kak-predotvratit-ih/#zayavka (ответ ежедневно с 10:00 до 22:00)

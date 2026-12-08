@@ -78,4 +78,4 @@ updated: 2024-12-14
 - [Как проверить и подготовить мотоцикл перед началом сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-vazhno-podgotovit-motocikl-k-zimovke-i-kak-eto-sdelat/#zayavka (ответ ежедневно с 10:00 до 22:00)

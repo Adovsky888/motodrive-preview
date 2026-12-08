@@ -39,4 +39,4 @@ updated: 2024-01-27
 - [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-ya-sdaval-na-moto-prava/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ya-sdaval-na-moto-prava/#zayavka (ответ ежедневно с 10:00 до 22:00)

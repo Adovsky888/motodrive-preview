@@ -59,4 +59,4 @@ updated: 2023-09-02
 - [Что сказать при первом звонке в мотошколу: пять вопросов перед записью](/page/kak-podgotovitsya-k-zvonku-v-motoshkolu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/tipy-motocikletnyh-shlemov-vybor-i-pravilnaya-posadka/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tipy-motocikletnyh-shlemov-vybor-i-pravilnaya-posadka/#zayavka (ответ ежедневно с 10:00 до 22:00)

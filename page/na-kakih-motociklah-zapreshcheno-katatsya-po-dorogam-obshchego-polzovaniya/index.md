@@ -69,4 +69,4 @@ updated: 2024-09-23
 - [Необычная свадьба на мотоциклах](/page/66/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/na-kakih-motociklah-zapreshcheno-katatsya-po-dorogam-obshchego-polzovaniya/#zayavka (ответ ежедневно с 10:00 до 22:00)

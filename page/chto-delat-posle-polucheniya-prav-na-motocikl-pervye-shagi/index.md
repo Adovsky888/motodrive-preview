@@ -240,4 +240,4 @@ updated: 2026-09-15
 - [Как примерить первые мотоботы: что проверить до покупки](/page/kak-primerit-pervye-motoboty/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/#zayavka (ответ ежедневно с 10:00 до 22:00)

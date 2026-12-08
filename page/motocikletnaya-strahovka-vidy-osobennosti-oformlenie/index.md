@@ -80,4 +80,4 @@ updated: 2024-05-21
 - [Особенности подготовки мотоцикла к путешествию вокруг света](/page/105/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motocikletnaya-strahovka-vidy-osobennosti-oformlenie/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motocikletnaya-strahovka-vidy-osobennosti-oformlenie/#zayavka (ответ ежедневно с 10:00 до 22:00)

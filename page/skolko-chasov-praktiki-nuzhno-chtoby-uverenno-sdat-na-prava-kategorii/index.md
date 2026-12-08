@@ -275,4 +275,4 @@ updated: 2026-08-15
 - [Права категории А в СПб: актуальные требования, сроки и этапы](/page/prava-kategorii-v-spb-aktualnye-trebovaniya-sroki-i-etapy/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/#zayavka (ответ ежедневно с 10:00 до 22:00)

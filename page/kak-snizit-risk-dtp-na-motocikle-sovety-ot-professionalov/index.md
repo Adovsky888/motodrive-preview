@@ -79,4 +79,4 @@ updated: 2024-10-06
 - [Можно ли научиться ездить на мотоцикле, если не умеешь кататься на велосипеде](/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-snizit-risk-dtp-na-motocikle-sovety-ot-professionalov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-snizit-risk-dtp-na-motocikle-sovety-ot-professionalov/#zayavka (ответ ежедневно с 10:00 до 22:00)

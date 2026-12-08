@@ -85,4 +85,4 @@ updated: 2024-04-14
 - [Первая остановка: как обсудить торможение с мотоинструктором](/page/pervaya-ostanovka-na-mototsikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/luchshie-filmy-pro-bajkerov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/luchshie-filmy-pro-bajkerov/#zayavka (ответ ежедневно с 10:00 до 22:00)

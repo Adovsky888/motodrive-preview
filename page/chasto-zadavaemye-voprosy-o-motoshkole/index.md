@@ -75,4 +75,4 @@ updated: 2025-10-30
 - [Где хранить мотоцикл зимой в Санкт-Петербурге: гараж, паркинг или мотохранилище](/page/gde-hranit-mototsikl-zimoy-v-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/chasto-zadavaemye-voprosy-o-motoshkole/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chasto-zadavaemye-voprosy-o-motoshkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

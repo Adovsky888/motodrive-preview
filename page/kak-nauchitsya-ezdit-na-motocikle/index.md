@@ -102,4 +102,4 @@ updated: 2025-04-30
 - [Как научиться держать равновесие на мотоцикле на малой скорости](/page/kak-nauchitsya-derzhat-ravnovesie-na-motocikle-na-maloj-skorosti/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-nauchitsya-ezdit-na-motocikle/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-nauchitsya-ezdit-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -49,4 +49,4 @@ updated: 2024-07-20
 - [Как научиться ездить на мотоцикле](/page/kak-nauchitsya-ezdit-na-motocikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -130,4 +130,4 @@ updated: 2025-02-08
 - [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/samye-smeshnye-voprosy-k-motociklistam/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/samye-smeshnye-voprosy-k-motociklistam/#zayavka (ответ ежедневно с 10:00 до 22:00)

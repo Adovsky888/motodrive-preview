@@ -119,4 +119,4 @@ updated: 2025-02-22
 - [Изменения в правилах ПДД и сдачи экзаменов с 1 сентября 2025 года: что нужно знать будущим и опытным мотоциклистам](/page/Izmeneniya-PDD-ekzamenov-1-sentyabrya-2025-motociklistam/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/pervaya-pomoshch-pri-dtp-s-motociklistom-chto-dolzhen-znat-kazhdyj-motociklist/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervaya-pomoshch-pri-dtp-s-motociklistom-chto-dolzhen-znat-kazhdyj-motociklist/#zayavka (ответ ежедневно с 10:00 до 22:00)

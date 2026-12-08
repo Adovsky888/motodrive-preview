@@ -116,4 +116,4 @@ updated: 2025-03-25
 - [Ужесточение правил для мотоциклистов в 2025 году: что изменится?](/page/uzhestochenie-pravil-dlya-motociklistov-v-2025-godu-chto-izmenitsya/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/#zayavka (ответ ежедневно с 10:00 до 22:00)

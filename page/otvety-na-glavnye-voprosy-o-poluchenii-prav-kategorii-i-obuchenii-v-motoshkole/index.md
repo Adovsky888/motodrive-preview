@@ -178,4 +178,4 @@ updated: 2025-08-23
 - [Пропустили занятия в мотошколе: как продолжить обучение на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/otvety-na-glavnye-voprosy-o-poluchenii-prav-kategorii-i-obuchenii-v-motoshkole/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/otvety-na-glavnye-voprosy-o-poluchenii-prav-kategorii-i-obuchenii-v-motoshkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -232,4 +232,4 @@ updated: 2026-06-11
 - [Экипировка для первых занятий в мотошколе: что действительно нужно новичку](/page/ekipirovka-dlya-pervyh-zanyatij-v-motoshkole-chto-dejstvitelno-nuzhno-novichku/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/chto-nuzhno-znat-o-pravah-i-obuchenii-v-2026-godu-125-kub-sm-vash-pervyj-shag-v-mir-motociklov/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -107,4 +107,4 @@ updated: 2025-09-13
 - [Как заранее уточнить экипировку для зимнего занятия в мотошколе](/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/preimushchestva-obucheniya-v-professionalnoj-krytoj-motoshkole/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/preimushchestva-obucheniya-v-professionalnoj-krytoj-motoshkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

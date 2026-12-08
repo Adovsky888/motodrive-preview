@@ -51,4 +51,4 @@ Action camera на шлеме - не самый нужный гаджет. Бо�
 - [Мифы и Реальность: Самые Опасные Заблуждения Начинающих Мотоциклистов](/page/mify-i-realnost-samye-opasnye-zabluzhdeniya-nachinayushchih-motociklistov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/gadzhety-dlya-motociklistov-chto-dejstvitelno-polezno-chto-net/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gadzhety-dlya-motociklistov-chto-dejstvitelno-polezno-chto-net/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -73,4 +73,4 @@ updated: 2026-12-08
 Практика на одной из 16 площадок школы, 9 из них крытые и тёплые. Выберите ближайшую к дому: [все адреса площадок](/address/).
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/#zayavka (ответ ежедневно с 10:00 до 22:00)

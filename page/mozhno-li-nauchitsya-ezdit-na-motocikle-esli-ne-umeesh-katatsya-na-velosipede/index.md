@@ -189,4 +189,4 @@ updated: 2026-08-29
 - [Можно ли, как и где лучше ездить на мотоцикле зимой](/page/kak-ezdit-na-motocikle-zimoj/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-nauchitsya-ezdit-na-motocikle-esli-ne-umeesh-katatsya-na-velosipede/#zayavka (ответ ежедневно с 10:00 до 22:00)

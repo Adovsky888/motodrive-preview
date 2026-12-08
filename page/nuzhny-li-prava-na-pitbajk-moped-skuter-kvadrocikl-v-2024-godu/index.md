@@ -63,4 +63,4 @@ updated: 2024-05-31
 - [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-pitbajk-moped-skuter-kvadrocikl-v-2024-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

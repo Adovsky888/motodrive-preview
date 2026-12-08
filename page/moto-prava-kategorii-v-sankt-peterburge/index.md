@@ -90,4 +90,4 @@ updated: 2025-11-15
 - [Обучение на категорию А в Санкт-Петербурге: еще есть время успеть в этот сезон](/page/obuchenie-na-kategoriyu-v-sankt-peterburge-eshche-est-vremya-uspet-v-etot-sezon/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/moto-prava-kategorii-v-sankt-peterburge/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/moto-prava-kategorii-v-sankt-peterburge/#zayavka (ответ ежедневно с 10:00 до 22:00)

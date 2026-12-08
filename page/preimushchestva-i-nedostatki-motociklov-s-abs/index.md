@@ -59,4 +59,4 @@ ABS обеспечивает безопасность и комфорт вожд
 - [Топ 10 Самых Дешевых Новых Мотоциклов 2024: Идеальный выбор для ценителей экономичности](/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/preimushchestva-i-nedostatki-motociklov-s-abs/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/preimushchestva-i-nedostatki-motociklov-s-abs/#zayavka (ответ ежедневно с 10:00 до 22:00)

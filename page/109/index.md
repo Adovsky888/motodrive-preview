@@ -51,4 +51,4 @@ updated: 2021-06-16
 - [Обучение на мотоцикле после 40 лет: как начать с нуля и выбрать курс в СПб](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/109/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/109/#zayavka (ответ ежедневно с 10:00 до 22:00)

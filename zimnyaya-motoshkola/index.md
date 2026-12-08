@@ -35,4 +35,4 @@ updated: 2026-12-08
 В зимний период в день экзамена оплачивается аренда крытой площадки: 500 ₽. Остальные условия и цены такие же, как летом. Подробнее в статьях: [зимняя мотошкола в СПб](/page/zimnyaya-motoshkola-v-spb-so-svoimi-krytymi-ploshchadkami-sdavaj-na-prava-zimoj-ne-zhdi-vesny/), [как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/).
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/zimnyaya-motoshkola/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/zimnyaya-motoshkola/#zayavka (ответ ежедневно с 10:00 до 22:00)

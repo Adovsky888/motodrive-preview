@@ -78,7 +78,7 @@ updated: 2024-12-11
 
 Как записаться на обучение?
 
-Записаться на курсы можно по телефону или через сайт мотошколы. Для оформления потребуются:
+Записаться на курсы можно через сайт мотошколы. Для оформления потребуются:
 
 Паспорт.
 
@@ -103,4 +103,4 @@ updated: 2024-12-11
 - [Обучение на категорию А в Санкт-Петербурге: как получить права и стать уверенным мотоциклистом](/page/obuchenie-na-kategoriyu-a-sankt-peterburg/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motoshkola-sankt-peterburg-skolko-stoit-obuchenie/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-sankt-peterburg-skolko-stoit-obuchenie/#zayavka (ответ ежедневно с 10:00 до 22:00)

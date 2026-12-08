@@ -78,7 +78,7 @@
         })
         .catch(function () {
           btn.disabled = false; btn.classList.remove('is-loading');
-          msg.innerHTML = 'Не получилось отправить. Позвоните нам: <a href="tel:+79219184090">+7 (921) 918-40-90</a>';
+          msg.textContent = 'Не получилось отправить. Проверьте интернет и нажмите ещё раз.';
           msg.className = 'form__msg err';
         });
     });

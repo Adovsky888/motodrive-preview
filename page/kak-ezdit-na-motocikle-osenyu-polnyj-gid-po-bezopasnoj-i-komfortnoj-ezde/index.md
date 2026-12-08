@@ -77,4 +77,4 @@ updated: 2025-09-06
 - [Как научиться ездить на заднем колесе на мотоцикле](/page/kak-nauchitsya-ezdit-na-zadnem-kolese-na-motocikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/#zayavka (ответ ежедневно с 10:00 до 22:00)

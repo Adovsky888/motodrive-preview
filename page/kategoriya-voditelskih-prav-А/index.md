@@ -120,4 +120,4 @@ updated: 2026-12-08
 - [Как правильно подготовиться к экзамену в ГИБДД СПб](/page/kak-pravilno-podgotovitsya-k-ekzamenu-v-gibdd-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kategoriya-voditelskih-prav-А/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-voditelskih-prav-А/#zayavka (ответ ежедневно с 10:00 до 22:00)

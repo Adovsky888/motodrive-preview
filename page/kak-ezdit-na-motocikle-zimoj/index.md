@@ -81,4 +81,4 @@ updated: 2024-10-31
 - [Как ездить на мотоцикле осенью: полный гид по безопасной и комфортной езде](/page/kak-ezdit-na-motocikle-osenyu-polnyj-gid-po-bezopasnoj-i-komfortnoj-ezde/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-zimoj/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-ezdit-na-motocikle-zimoj/#zayavka (ответ ежедневно с 10:00 до 22:00)

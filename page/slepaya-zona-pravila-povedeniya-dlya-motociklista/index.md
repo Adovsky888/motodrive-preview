@@ -57,4 +57,4 @@ updated: 2023-12-02
 - [На двух колёсах в будущее: Правила дорожного движения для мотоциклистов в 2024 году](/page/na-dvuh-kolyosah-v-budushchee-pravila-dorozhnogo-dvizheniya-dlya-motociklistov-v-2024-godu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/#zayavka (ответ ежедневно с 10:00 до 22:00)

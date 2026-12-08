@@ -53,4 +53,4 @@ updated: 2025-05-12
 - [Первое ТО мотоцикла: что спросить у сервиса до записи](/page/pervoe-to-mototsikla-chto-sprosit-u-servisa/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motofestival-moto-drajv-2025-rasshiryaet-programmu-8-iyunya-na-scene-vystupit-feduk/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motofestival-moto-drajv-2025-rasshiryaet-programmu-8-iyunya-na-scene-vystupit-feduk/#zayavka (ответ ежедневно с 10:00 до 22:00)

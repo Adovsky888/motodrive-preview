@@ -60,4 +60,4 @@ updated: 2026-12-08
 Для дополнительной практики также доступны LIFAN CITY-R 200, HONDA FTR 225 и FUEGO RAMBOLOR 250.
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/motocikly/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/motocikly/#zayavka (ответ ежедневно с 10:00 до 22:00)

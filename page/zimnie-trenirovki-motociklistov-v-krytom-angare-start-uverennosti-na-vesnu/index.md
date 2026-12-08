@@ -102,4 +102,4 @@ updated: 2024-11-17
 - [Правила хорошего тона для мотоциклистов](/page/pravila-horoshego-tona-dlya-motociklistov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/zimnie-trenirovki-motociklistov-v-krytom-angare-start-uverennosti-na-vesnu/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/zimnie-trenirovki-motociklistov-v-krytom-angare-start-uverennosti-na-vesnu/#zayavka (ответ ежедневно с 10:00 до 22:00)

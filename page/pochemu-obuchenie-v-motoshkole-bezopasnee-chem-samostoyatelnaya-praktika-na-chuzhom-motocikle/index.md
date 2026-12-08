@@ -173,4 +173,4 @@ updated: 2026-08-02
 - [Почему стоит записаться на обучение в мотошколу именно под конец лета](/page/pochemu-stoit-zapisatsya-na-obuchenie-v-motoshkolu-imenno-pod-konec-leta/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

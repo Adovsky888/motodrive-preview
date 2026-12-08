@@ -159,7 +159,7 @@ updated: 2026-02-03
 ## **Сегодня:**
 
 ? Позвонить:
-[+7 (921) 918-40-90](tel:+79219184090)
+[оставьте заявку на сайте](#zayavka)
 ? Оставить заявку: motoshkola5.ru
 ? Запланировать медкомиссию (2 500 ₽)
 
@@ -178,7 +178,7 @@ updated: 2026-02-03
 **Запишитесь СЕЙЧАС** - и к мотосезону 2026 будете первыми на трассе ????
 
 ? motoshkola5.ru
-? [+7 (921) 918-40-90](tel:+79219184090)
+? [оставьте заявку на сайте](#zayavka)
 #МотошколаСПб #КрытаяПлощадка #ЗимаНаМото #ПраваА2026
 
 **Хотите получить права категории А?** Обучение за 25 000 ₽, 20 часов практики, можно с нуля. 9 крытых площадок, занятия круглый год.
@@ -194,4 +194,4 @@ updated: 2026-02-03
 - [Как связать теорию и практику при обучении на категорию А](/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

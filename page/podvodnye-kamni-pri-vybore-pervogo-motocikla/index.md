@@ -81,4 +81,4 @@ updated: 2024-08-19
 - [Эволюция двухколесного брата: от самоката до мотоцикла](/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/#zayavka (ответ ежедневно с 10:00 до 22:00)

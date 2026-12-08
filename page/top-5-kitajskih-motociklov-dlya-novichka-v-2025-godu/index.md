@@ -93,4 +93,4 @@ updated: 2025-01-27
 - [За сколько можно купить недорогой мотоцикл в 2024 году для новичка?](/page/za-skolko-mozhno-kupit-ne-dorogoj-motocikl-v-2024-godu-dlya-novichka/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/top-5-kitajskih-motociklov-dlya-novichka-v-2025-godu/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/top-5-kitajskih-motociklov-dlya-novichka-v-2025-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

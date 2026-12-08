@@ -65,4 +65,4 @@ updated: 2024-02-17
 - [Как выбрать площадку мотошколы в СПб: рядом с домом, работой или метро](/page/kak-vybrat-ploshchadku-motoshkoly-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motoshkolu-ili-motoinstruktora-rukovodstvo-dlya-uspeshnogo-obucheniya/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-vybrat-motoshkolu-ili-motoinstruktora-rukovodstvo-dlya-uspeshnogo-obucheniya/#zayavka (ответ ежедневно с 10:00 до 22:00)

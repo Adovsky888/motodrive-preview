@@ -97,4 +97,4 @@ updated: 2024-05-26
 - [Курсы вождения мотоцикла: как быстро и эффективно получить права категории А](/page/kursy-vozhdeniya-motocikla-kak-bystro-i-effektivno-poluchit-prava-kategorii/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/medkomissiya-na-prava-kategorii-2024/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/medkomissiya-na-prava-kategorii-2024/#zayavka (ответ ежедневно с 10:00 до 22:00)

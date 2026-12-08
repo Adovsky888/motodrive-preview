@@ -111,4 +111,4 @@ updated: 2024-11-02
 - [Сколько часов практики нужно, чтобы уверенно сдать на права категории А](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-sankt-peterburge/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-sankt-peterburge/#zayavka (ответ ежедневно с 10:00 до 22:00)

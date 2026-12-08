@@ -201,4 +201,4 @@ updated: 2026-12-08
 [1](/stat/)[2](/stat/2/)[3](/stat/3/)4[5](/stat/5/)[6](/stat/6/)[7](/stat/7/)[8](/stat/8/)[9](/stat/9/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/stat/4/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/stat/4/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -37,4 +37,4 @@ updated: 2026-12-08
 ИП Максимов Александр Владимирович, ИНН 781701116027.
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/o-shkole/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/o-shkole/#zayavka (ответ ежедневно с 10:00 до 22:00)

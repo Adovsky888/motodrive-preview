@@ -85,4 +85,4 @@ Ducati Multistrada V4
 - [Самые смешные вопросы к мотоциклистам: от “где багажник?” до “а зимой как?”](/page/samye-smeshnye-voprosy-k-motociklistam/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/luchshie-motocikly-dlya-ezdy-zimoj/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/luchshie-motocikly-dlya-ezdy-zimoj/#zayavka (ответ ежедневно с 10:00 до 22:00)

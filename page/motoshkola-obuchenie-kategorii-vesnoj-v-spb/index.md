@@ -43,7 +43,7 @@ updated: 2026-02-28
 
 ## **День 1-3: Запись**
 
-? +7 (921) 918-40-90
+? заявку на сайте
 
 ## **Неделя 1: Старт**
 
@@ -76,7 +76,7 @@ updated: 2026-02-28
 
 **Запишитесь СЕЙЧАС** - и первым выезжайте на мотопарад 1 мая! ???
 
-? +7 (921) 918-40-90
+? заявку на сайте
 
 **Весна - время байкеров! Не ждите лета - действуйте сейчас!**
 
@@ -95,4 +95,4 @@ updated: 2026-02-28
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

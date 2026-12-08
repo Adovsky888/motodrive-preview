@@ -104,4 +104,4 @@ textВнутренняя сдача (мотошкола) ? Государств�
 - [Обучение на Права Категории А в Санкт-Петербурге](/page/obuchenie-na-prava-kategorii-v-sankt-peterburge/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-v-spb-2026/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-v-spb-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

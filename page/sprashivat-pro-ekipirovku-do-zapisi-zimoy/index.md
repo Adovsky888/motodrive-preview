@@ -37,4 +37,4 @@ updated: 2026-12-02
 - [Свой или учебный мотоцикл: на чём лучше начинать занятия](/page/uchitsya-na-svoyom-ili-uchebnom-mototsikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/sprashivat-pro-ekipirovku-do-zapisi-zimoy/#zayavka (ответ ежедневно с 10:00 до 22:00)

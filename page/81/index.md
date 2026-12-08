@@ -48,4 +48,4 @@ updated: 2018-10-31
 - [Как выбрать учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/81/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/81/#zayavka (ответ ежедневно с 10:00 до 22:00)

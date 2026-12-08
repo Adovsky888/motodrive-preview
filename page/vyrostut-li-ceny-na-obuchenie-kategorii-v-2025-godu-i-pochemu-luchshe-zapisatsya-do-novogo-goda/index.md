@@ -59,4 +59,4 @@ updated: 2024-12-21
 - [Почему лучше учиться сразу на категорию А](/page/pochemu-luchshe-uchitsya-srazu-na-kategoriyu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/vyrostut-li-ceny-na-obuchenie-kategorii-v-2025-godu-i-pochemu-luchshe-zapisatsya-do-novogo-goda/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/vyrostut-li-ceny-na-obuchenie-kategorii-v-2025-godu-i-pochemu-luchshe-zapisatsya-do-novogo-goda/#zayavka (ответ ежедневно с 10:00 до 22:00)

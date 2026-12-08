@@ -220,4 +220,4 @@ updated: 2026-08-16
 - [Экспресс-обучение на мотоцикле СПб](/page/ekspress-obuchenie-na-motocikle-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/#zayavka (ответ ежедневно с 10:00 до 22:00)

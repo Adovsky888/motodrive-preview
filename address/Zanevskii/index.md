@@ -24,8 +24,8 @@ updated: 2026-12-08
 Режим работы
 :   пн 20:00-22:00, ср 20:00-22:00
 
-Телефон
-:   [+7 (921) 918-40-90](tel:+79219184090)
+Запись
+:   [Оставить заявку онлайн](#zayavka)
 
 [Открыть в Яндекс Картах](https://yandex.ru/maps/?pt=30.433296,59.929957&z=16&l=map)
 
@@ -40,4 +40,4 @@ updated: 2026-12-08
 - [Учебный класс у м. Московские ворота](/address/Ligovskii/), Лиговский просп., 289 (7,0 км)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/address/Zanevskii/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/address/Zanevskii/#zayavka (ответ ежедневно с 10:00 до 22:00)

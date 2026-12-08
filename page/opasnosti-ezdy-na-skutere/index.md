@@ -59,4 +59,4 @@ updated: 2024-10-19
 - [Категория А для автомобилистов: чем обучение на мотоцикле отличается от автомобиля](/page/kategoriya-dlya-avtomobilistov-chem-obuchenie-na-motocikle-otlichaetsya-ot-avtomobilya/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/opasnosti-ezdy-na-skutere/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/opasnosti-ezdy-na-skutere/#zayavka (ответ ежедневно с 10:00 до 22:00)

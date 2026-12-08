@@ -107,4 +107,4 @@ updated: 2024-10-28
 - [Полная классификация мотоциклов: подробное руководство для начинающих байкеров](/page/polnaya-klassifikaciya-motociklov-podrobnoe-rukovodstvo-dlya-nachinayushchih-bajkerov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/oshibki-nachinayushchih-motociklistov-i-kak-ih-izbezhat/#zayavka (ответ ежедневно с 10:00 до 22:00)

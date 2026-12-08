@@ -82,4 +82,4 @@ updated: 2025-09-20
 - [Учимся правильно падать с мотоцикла](/page/uchimsya-pravilno-padat-s-motocikla/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/evolyuciya-dvuhkolesnogo-brata-ot-samokata-do-motocikla/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -53,4 +53,4 @@ updated: 2024-10-26
 - [Категория А зимой в СПб: когда начать обучение, чтобы подготовиться к весне](/page/kategoriya-a-zimoy-spb-plan-obucheniya-k-vesne/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/5-prichin-chtoby-kupit-motocikl/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/5-prichin-chtoby-kupit-motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -111,4 +111,4 @@ updated: 2025-06-23
 - [Мотоправа категории А в Санкт-Петербурге](/page/moto-prava-kategorii-v-sankt-peterburge/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kakoj-shtraf-za-ezdu-bez-prav-na-motocikle-v-sankt-peterburge-v-2025-godu/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kakoj-shtraf-za-ezdu-bez-prav-na-motocikle-v-sankt-peterburge-v-2025-godu/#zayavka (ответ ежедневно с 10:00 до 22:00)

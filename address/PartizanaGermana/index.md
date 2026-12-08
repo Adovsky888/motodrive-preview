@@ -24,8 +24,8 @@ updated: 2026-12-08
 Режим работы
 :   ежедневно 10:00-22:00
 
-Телефон
-:   [+7 (921) 918-40-90](tel:+79219184090)
+Запись
+:   [Оставить заявку онлайн](#zayavka)
 
 Летняя открытая площадка
 
@@ -42,4 +42,4 @@ updated: 2026-12-08
 - [Площадка у м. Московская](/address/moskovskaya/), ул. Шереметьевская д.15, вход в ТРК Пулково III. в картинг (7,7 км)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/address/PartizanaGermana/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/address/PartizanaGermana/#zayavka (ответ ежедневно с 10:00 до 22:00)

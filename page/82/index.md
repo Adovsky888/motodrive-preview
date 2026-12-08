@@ -43,4 +43,4 @@ updated: 2019-01-09
 - [Как вести дневник занятий в мотошколе и замечать прогресс](/page/dnevnik-zanyatiy-motoshkola-kategoriya-a/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/82/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/82/#zayavka (ответ ежедневно с 10:00 до 22:00)

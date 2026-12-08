@@ -188,4 +188,4 @@ updated: 2026-07-27
 - [Мотошкола с крытыми площадками СПб: где учиться зимой на категорию А в 2026](/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-motoshkola-pomogaet-spravitsya-so-strahom-padeniya-i-skorosti/#zayavka (ответ ежедневно с 10:00 до 22:00)

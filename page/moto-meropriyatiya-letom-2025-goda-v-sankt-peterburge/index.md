@@ -143,4 +143,4 @@ Original Meet - праздник для ценителей истории мот
 - [Часто задаваемые вопросы о мотошколе и обучении категории А в Санкт-Петербурге](/page/chasto-zadavaemye-voprosy-o-motoshkole/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/moto-meropriyatiya-letom-2025-goda-v-sankt-peterburge/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/moto-meropriyatiya-letom-2025-goda-v-sankt-peterburge/#zayavka (ответ ежедневно с 10:00 до 22:00)

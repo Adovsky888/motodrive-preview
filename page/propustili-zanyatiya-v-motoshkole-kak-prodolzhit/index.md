@@ -81,4 +81,4 @@ updated: 2026-11-18
 - [Почему обучение в мотошколе безопаснее, чем самостоятельная практика на чужом мотоцикле](/page/pochemu-obuchenie-v-motoshkole-bezopasnee-chem-samostoyatelnaya-praktika-na-chuzhom-motocikle/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/#zayavka (ответ ежедневно с 10:00 до 22:00)

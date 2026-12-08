@@ -67,4 +67,4 @@ updated: 2024-09-17
 - [Как получить международные права: пошаговая инструкция из России](/page/kak-poluchit-mezhdunarodnye-prava-poshagovaya-instrukciya-iz-rossii/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/co-skolki-let-mozhno-poluchit-prava-na-motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

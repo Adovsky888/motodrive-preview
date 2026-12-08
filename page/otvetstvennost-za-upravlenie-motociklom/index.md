@@ -58,4 +58,4 @@ updated: 2024-06-08
 - [Как проверить маршрут до крытой мотоплощадки перед зимним занятием](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/otvetstvennost-za-upravlenie-motociklom/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/otvetstvennost-za-upravlenie-motociklom/#zayavka (ответ ежедневно с 10:00 до 22:00)

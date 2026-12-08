@@ -43,4 +43,4 @@ updated: 2026-12-01
 - [Как получить права на мотоцикл зимой](/page/kak-poluchit-prava-na-motocikl-zimoj/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/gde-hranit-mototsikl-zimoy-v-spb/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gde-hranit-mototsikl-zimoy-v-spb/#zayavka (ответ ежедневно с 10:00 до 22:00)

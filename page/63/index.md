@@ -31,4 +31,4 @@ updated: 2016-01-13
 - [Как заметить прогресс после первых трёх занятий в мотошколе](/page/kak-otsenit-progress-posle-tryoh-motourokov/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/63/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/63/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -189,4 +189,4 @@ updated: 2025-07-18
 - [Как построить график обучения в мотошколе, если вы работаете или учитесь](/page/kak-postroit-grafik-obucheniya-v-motoshkole-esli-vy-rabotaete-ili-uchites/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pochemu-ne-stoit-vybirat-motoshkoly-tolko-po-cene-obucheniya/#zayavka (ответ ежедневно с 10:00 до 22:00)

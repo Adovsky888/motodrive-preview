@@ -45,4 +45,4 @@ updated: 2021-02-07
 - [Индивидуальное обучение на мотоцикле в СПб: как проходят занятия и кому подходит такой формат](/page/individualnoe-obuchenie-na-motocikle-spb/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/112/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/112/#zayavka (ответ ежедневно с 10:00 до 22:00)

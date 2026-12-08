@@ -108,4 +108,4 @@ updated: 2025-06-29
 - [Права категории А в СПб 2026](/page/prava-kategorii-v-spb-2026/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/nuzhny-li-prava-na-elektromotocikl-v-2025-godu-podrobnyj-razbor-zakonodatelstva-i-praktiki/#zayavka (ответ ежедневно с 10:00 до 22:00)

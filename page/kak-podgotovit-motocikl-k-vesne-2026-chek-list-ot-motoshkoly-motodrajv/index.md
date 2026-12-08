@@ -162,7 +162,7 @@ updated: 2026-02-08
 **МотоДрайв СПб** - **18 лет на рынке**, **9 крытых площадок**, **права категории А зимой и летом**.
 
 ? motoshkola5.ru
-? +7 (921) 918-40-90
+? заявку на сайте
 **Готовь байк сейчас - катайся первым!** ???
 
 Весенний чек-лист техники полезно дополнить планом восстановления собственных навыков. Подробнее - в статье «[что делать после получения прав на мотоцикл](/page/chto-delat-posle-polucheniya-prav-na-motocikl-pervye-shagi/)». Затем можно [сравнить программы для дальнейшей практики](/vozhdenie-motocikla-kursi/).
@@ -180,4 +180,4 @@ updated: 2026-02-08
 - [Как получить права на мотоцикл в Санкт-Петербурге: пошаговая инструкция от мотошколы №5](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/#zayavka (ответ ежедневно с 10:00 до 22:00)

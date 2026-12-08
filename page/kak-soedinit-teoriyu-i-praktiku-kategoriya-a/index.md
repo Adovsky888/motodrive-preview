@@ -52,4 +52,4 @@ updated: 2026-11-13
 - [Можно ли начать обучение на категорию А осенью и успеть подготовиться к экзамену](/page/mozhno-li-nachat-obuchenie-na-kategoriyu-osenyu-i-uspet-podgotovitsya-k-ekzamenu/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-soedinit-teoriyu-i-praktiku-kategoriya-a/#zayavka (ответ ежедневно с 10:00 до 22:00)

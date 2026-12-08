@@ -24,8 +24,8 @@ updated: 2026-12-08
 Режим работы
 :   вт 20:00-22:00, чт 20:00-22:00
 
-Телефон
-:   [+7 (921) 918-40-90](tel:+79219184090)
+Запись
+:   [Оставить заявку онлайн](#zayavka)
 
 [Открыть в Яндекс Картах](https://yandex.ru/maps/?pt=30.328732,59.894667&z=16&l=map)
 
@@ -40,4 +40,4 @@ updated: 2026-12-08
 - [Учебный класс у м. Ладожская](/address/Zanevskii/), Заневский 65к1 (7,0 км)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/address/Ligovskii/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/address/Ligovskii/#zayavka (ответ ежедневно с 10:00 до 22:00)

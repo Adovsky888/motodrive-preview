@@ -75,4 +75,4 @@ updated: 2025-01-18
 - [Слепая зона: правила поведения для мотоциклиста](/page/slepaya-zona-pravila-povedeniya-dlya-motociklista/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/10-voprosov-nachinayuschego-motociklista/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/10-voprosov-nachinayuschego-motociklista/#zayavka (ответ ежедневно с 10:00 до 22:00)

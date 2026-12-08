@@ -51,4 +51,4 @@ updated: 2023-09-15
 - [Медицинские аспекты мотоциклиста: что делать при травме мотоциклиста и как предотвратить их](/page/medicinskie-aspekty-motociklista-chto-delat-pri-travme-motociklista-i-kak-predotvratit-ih/)
 
 ---
-Запись: +7 (921) 918-40-90 (ежедневно с 10:00 до 22:00) или форма на https://adovsky888.github.io/motodrive-preview/page/tehnika-ruleniya-motociklista/#zayavka
+Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/tehnika-ruleniya-motociklista/#zayavka (ответ ежедневно с 10:00 до 22:00)
