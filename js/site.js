@@ -158,6 +158,7 @@
   // сегменты с бегунком для площадок
   document.querySelectorAll('.seg').forEach(function (seg) {
     var chips = seg.parentNode.querySelectorAll('[data-chips] .chip');
+    var isMap = seg.classList.contains('seg--map');
     var thumb = seg.querySelector('.seg__thumb');
     seg.hidden = false;
     function move(b) { thumb.style.width = b.offsetWidth + 'px'; thumb.style.transform = 'translateX(' + (b.offsetLeft - 4) + 'px)'; }
@@ -165,7 +166,7 @@
       b.addEventListener('click', function () {
         seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
         move(b);
-        chips.forEach(function (c) { c.hidden = b.dataset.f === 'in' && !c.classList.contains('chip--in'); });
+        if (!isMap) chips.forEach(function (c) { c.hidden = b.dataset.f === 'in' && !c.classList.contains('chip--in'); });
       });
     });
     move(seg.querySelector('[aria-pressed=true]'));
@@ -204,8 +205,10 @@
       if (key !== last) {
         last = key;
         set('--p', sp.toFixed(4));
-        set('--bx', ((1 - d) * (mob ? 85 : 72)).toFixed(2));
-        set('--bs', (0.9 + 0.1 * d - f * (mob ? 0.14 : 0.3)).toFixed(4));
+        var wide = innerWidth >= 1100;
+        var bx0 = mob ? 85 : wide ? 23 : 46, bs0 = mob ? 0.9 : wide ? 0.74 : 0.8;
+        set('--bx', ((1 - d) * bx0).toFixed(2));
+        set('--bs', (bs0 + (1 - bs0) * d - f * (mob ? 0.14 : 0.3)).toFixed(4));
         set('--by', (bounce - f * innerHeight * (mob ? 0.1 : 0.24)).toFixed(1));
         set('--v', vel.toFixed(3));
         set('--tilt', (-vel * 2.2 * (d < 1 ? 1 : 0.3)).toFixed(3));
@@ -220,5 +223,51 @@
       }
       requestAnimationFrame(frame);
     })();
+  }
+
+  // ===== карта площадок (Leaflet + OpenStreetMap, затемнение фильтром) =====
+  function initMaps() {
+    if (!window.L) return;
+    var base = (document.querySelector('.logo') || {}).getAttribute ? document.querySelector('.logo').getAttribute('href').replace(/\/$/, '') : '';
+    var NAME = { krytaya: 'Крытая площадка', ploshchadka: 'Открытая площадка', ofis: 'Офис', klass: 'Учебный класс' };
+    document.querySelectorAll('[data-map]').forEach(function (el) {
+      var pts = JSON.parse(el.dataset.map), focus = el.dataset.focus;
+      var map = L.map(el, { scrollWheelZoom: false, zoomControl: true, attributionControl: true });
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19, className: 'tiles-dark',
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+      }).addTo(map);
+      var layers = [];
+      pts.forEach(function (p) {
+        var icon = L.divIcon({ className: 'pin pin--' + p.k + (p.s === focus ? ' pin--focus' : ''), html: '<span></span>', iconSize: [26, 26], iconAnchor: [13, 13] });
+        var mk = L.marker([p.lat, p.lng], { icon: icon, title: p.m }).addTo(map);
+        mk.bindPopup('<b>' + NAME[p.k] + '</b><br>м. ' + p.m + '<br>' + p.a + (p.h ? '<br><small>' + p.h + '</small>' : '') +
+          (p.s === focus ? '' : '<br><a href="' + base + '/address/' + p.s + '/">Подробнее →</a>'));
+        layers.push({ k: p.k, mk: mk });
+      });
+      var fit = function () {
+        var vis = layers.filter(function (x) { return map.hasLayer(x.mk); }).map(function (x) { return x.mk.getLatLng(); });
+        if (focus) { var f = pts.filter(function (p) { return p.s === focus; })[0]; map.setView([f.lat, f.lng], 13); }
+        else if (vis.length) map.fitBounds(L.latLngBounds(vis), { padding: [30, 30], maxZoom: 14 });
+      };
+      fit();
+      el.addEventListener('click', function () { map.scrollWheelZoom.enable(); });
+      var seg = el.parentNode.querySelector('.seg--map');
+      if (seg) {
+        seg.querySelectorAll('button').forEach(function (b) {
+          b.addEventListener('click', function () {
+            layers.forEach(function (x) {
+              var on = b.dataset.f === 'all' || x.k === b.dataset.f;
+              if (on && !map.hasLayer(x.mk)) x.mk.addTo(map);
+              if (!on && map.hasLayer(x.mk)) map.removeLayer(x.mk);
+            });
+            fit();
+          });
+        });
+      }
+    });
+  }
+  if (document.querySelector('[data-map]')) {
+    if (window.L) initMaps(); else window.addEventListener('load', initMaps);
   }
 })();

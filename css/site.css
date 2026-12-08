@@ -6,7 +6,7 @@
   color-scheme:dark;
   --bg:#0d0d0f; --card:#161618; --card2:#1d1d20; --ink:#f2f2f0; --muted:#9b9ba3; --line:rgba(255,255,255,.08);
   --acc:#ff5a26; --acc-d:#ff7a4d; --dark:#0d0d0f; --dark2:#1d1d20; --ok:#3ccf7a;
-  --r:20px; --wrap:1180px; --ease:cubic-bezier(.2,.8,.2,1);
+  --r:20px; --wrap:1360px; --ease:cubic-bezier(.2,.8,.2,1);
   --f:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --fd:"Unbounded","Manrope",system-ui,sans-serif;
 }
@@ -394,3 +394,31 @@ s,.old{text-decoration-thickness:2px;text-decoration-color:#ff5a26}
 @media (max-width:760px){.moto--live .moto__oldbg{top:calc(64px + 3vh)}}
 .tile .tile__old{margin:0 0 4px;font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,28px);color:#8d8d95}
 .tbl s.old{color:#8d8d95;margin-right:6px}
+
+/* карта площадок */
+.mapbox{margin:18px 0 8px}
+.map{height:min(70vh,560px);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#111;margin-top:12px;z-index:0}
+.map--small{height:340px;margin:18px 0}
+.leaflet-container{font:14px/1.4 var(--f);background:#111}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#1b1b1e;color:var(--ink);border:1px solid rgba(255,255,255,.1);box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.leaflet-popup-content a{color:#ff7a4d;font-weight:700}
+.leaflet-bar a{background:#1b1b1e;color:#fff;border-color:#2a2a2e}
+.leaflet-bar a:hover{background:#26262a}
+.leaflet-control-attribution{background:rgba(13,13,15,.7)!important;color:#888}
+.leaflet-control-attribution a{color:#aaa}
+.pin span{display:block;width:16px;height:16px;margin:5px;border-radius:50%;background:#ff5a26;border:3px solid #0d0d0f;box-shadow:0 0 0 2px #ff5a26,0 0 18px rgba(255,90,38,.7)}
+.pin--ploshchadka span{background:#ffb199;box-shadow:0 0 0 2px #ffb199}
+.pin--ofis span{background:#f2f2f0;box-shadow:0 0 0 2px #f2f2f0;border-radius:4px}
+.pin--klass span{background:#7aa7ff;box-shadow:0 0 0 2px #7aa7ff;border-radius:4px}
+.pin--focus span{transform:scale(1.5);animation:pinpulse 1.6s infinite}
+@keyframes pinpulse{0%{box-shadow:0 0 0 2px #ff5a26,0 0 0 0 rgba(255,90,38,.6)}100%{box-shadow:0 0 0 2px #ff5a26,0 0 0 18px rgba(255,90,38,0)}}
+.seg--map{flex-wrap:wrap}
+.tiles-dark{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4)}
+
+/* первый экран на широком десктопе: текст слева, байк целиком справа */
+@media (min-width:1100px){
+  .moto--live .moto__intro{width:min(48vw,820px);top:50%;transform:translate3d(calc(var(--out,0)*-18vw),-50%,0)}
+  .moto--live .moto h1,.moto--live h1{font-size:clamp(44px,4.6vw,92px);max-width:none}
+  .moto--live .moto__lead{max-width:560px}
+  .moto--live .moto__rig{bottom:12vh}
+}
