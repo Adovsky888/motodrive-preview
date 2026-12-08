@@ -103,9 +103,9 @@ ABS сильно облегчает жизнь, но законы физики �
 
 - [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
 - [Скоростное маневрирование на экзамене категории А: 35 секунд и экстренное торможение](/page/skorostnoe-manevrirovanie-na-motocikle/)
+- [Как ездить на мотоцикле в дождь: техника, экипировка и ошибки](/page/kak-ezdit-na-motocikle-v-dozhd/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 - [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
-- [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/ekstrennoe-tormozhenie-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

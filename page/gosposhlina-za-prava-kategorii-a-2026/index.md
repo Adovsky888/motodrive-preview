@@ -111,7 +111,7 @@ updated: 2026-11-15
 - [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 - [Медсправка на права категории А: форма 003-В/у, врачи и сроки](/page/medspravka-dlya-prav-na-motocikl/)
 - [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [Права категории А в СПб в 2026 году: что действует сейчас](/page/prava-kategorii-v-spb-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/gosposhlina-za-prava-kategorii-a-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

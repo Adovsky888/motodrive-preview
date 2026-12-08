@@ -111,7 +111,7 @@ updated: 2026-12-02
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
 - [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
+- [Интенсивное обучение на мотоцикл в СПб: как собрать плотный график](/page/ekspress-obuchenie-na-motocikle-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-posle-50-let/#zayavka (ответ ежедневно с 10:00 до 22:00)

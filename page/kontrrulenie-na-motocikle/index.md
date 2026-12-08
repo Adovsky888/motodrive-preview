@@ -104,11 +104,11 @@ updated: 2026-11-24
 
 ## Читайте также
 
+- [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
+- [Как научиться ездить на мотоцикле: порядок навыков от первой посадки до города](/page/kak-nauchitsya-ezdit-na-motocikle/)
+- [Как быстро научиться ездить на мотоцикле: что ускоряет навык](/page/kak-bystro-nauchitsya-ezdit-na-motocikle/)
 - [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
-- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
-- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kontrrulenie-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

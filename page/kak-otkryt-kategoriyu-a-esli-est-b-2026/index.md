@@ -94,11 +94,11 @@ updated: 2026-12-02
 
 ## Читайте также
 
+- [Как открыть категорию А в СПб: маршрут по неделям от заявки до прав](/page/kak-otkryt-kategoriyu-a-spb/)
 - [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 - [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 - [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [Пропустил занятия в мотошколе: как вернуться к обучению на категорию А](/page/propustili-zanyatiya-v-motoshkole-kak-prodolzhit/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

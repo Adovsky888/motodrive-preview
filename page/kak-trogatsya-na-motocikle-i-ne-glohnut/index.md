@@ -101,11 +101,11 @@ updated: 2026-11-18
 
 ## Читайте также
 
+- [На каком мотоцикле учиться ездить: объём, вес и посадка для новичка](/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/)
+- [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
 - [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 - [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
-- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
-- [Как переключать передачи на мотоцикле: схема и ошибки новичков](/page/kak-pereklyuchat-peredachi-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-trogatsya-na-motocikle-i-ne-glohnut/#zayavka (ответ ежедневно с 10:00 до 22:00)

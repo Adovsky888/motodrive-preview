@@ -95,9 +95,9 @@ updated: 2026-12-04
 
 - [Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 - [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Штраф за езду на мотоцикле без прав в 2026: суммы по КоАП и что грозит](/page/shtraf-za-ezdu-na-motocikle-bez-prav-2026/)
-- [Езда на мотоцикле с пассажиром: что говорят ПДД и как ехать безопасно](/page/ezda-na-motocikle-s-passazhirom/)
+- [Учиться ездить на мотоцикле после 40: с чего начать взрослому новичку](/page/obuchenie-na-motocikle-posle-40-let-spb/)
+- [Сколько времени нужно, чтобы научиться ездить на мотоцикле: этапы навыка](/page/skolko-vremeni-nuzhno-chtoby-nauchitsya-ezdit-na-motocikle/)
+- [Как научиться ездить на мотоцикле: порядок навыков от первой посадки до города](/page/kak-nauchitsya-ezdit-na-motocikle/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mezhryadie-na-motocikle-pdd/#zayavka (ответ ежедневно с 10:00 до 22:00)

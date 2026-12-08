@@ -104,8 +104,8 @@ updated: 2026-12-04
 - [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Документы для получения прав категории А: полный список на 2026 год](/page/dokumenty-dlya-prav-kategorii-a-2026/)
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [Маршрут до крытой мотоплощадки зимой: как проверить заранее](/page/kak-proverit-marshrut-do-motoploshchadki-zimoy/)
+- [Учиться ездить на мотоцикле после 40: с чего начать взрослому новичку](/page/obuchenie-na-motocikle-posle-40-let-spb/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/pervye-poezdki-po-spb-posle-prav/#zayavka (ответ ежедневно с 10:00 до 22:00)

@@ -95,10 +95,10 @@ updated: 2026-11-30
 ## Читайте также
 
 - [Экзамен на категорию А в 2026 году: 5 упражнений на площадке и как их сдать](/page/ekzamen-na-kategoriyu-a-2026-uprazhneniya/)
+- [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
 - [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
-- [Как открыть категорию А, если есть B: порядок в 2026 году](/page/kak-otkryt-kategoriyu-a-esli-est-b-2026/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/#zayavka (ответ ежедневно с 10:00 до 22:00)

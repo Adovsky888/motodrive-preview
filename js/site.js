@@ -173,6 +173,63 @@
     thumb.style.left = '4px';
   });
 
+  // ===== «Пять шагов»: карточки улетают по скроллу =====
+  var story = document.querySelector('[data-story]');
+  if (story && !still && window.requestAnimationFrame) {
+    var cards = [].slice.call(story.querySelectorAll('.story__card'));
+    var navs = [].slice.call(story.querySelectorAll('.story__nav li'));
+    var numEl = story.querySelector('[data-story-n]');
+    var N = cards.length;
+    story.style.setProperty('--n', N);
+    story.classList.add('story--live');
+    var spos = 0, slast = -1;
+    var starget = function () {
+      var r = story.getBoundingClientRect();
+      var t = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight)));
+      var raw = Math.max(0, Math.min(N - 1, t * (N - 0.4) - 0.15));
+      var base = Math.floor(raw), fr = raw - base;
+      var g = Math.max(0, Math.min(1, (fr - 0.3) / 0.45));
+      return Math.min(N - 1, base + g * g * (3 - 2 * g));
+    };
+    spos = starget();
+    (function sframe() {
+      var t = starget();
+      spos += (t - spos) * 0.12;
+      if (Math.abs(t - spos) < 0.0005) spos = t;
+      if (Math.abs(spos - slast) > 0.0002) {
+        slast = spos;
+        var cur = Math.round(spos), mob = innerWidth < 901;
+        cards.forEach(function (c, i) {
+          var d = i - spos, tr, op;
+          var cont = 1;
+          if (d < 0) {
+            var k = Math.min(1, -d);
+            tr = 'translate3d(' + (-k * (mob ? 120 : 135)) + '%,' + (-k * 70) + 'px,0) rotate(' + (-k * 16) + 'deg) scale(' + (1 - k * 0.08) + ')';
+            op = k < 0.55 ? 1 : 1 - (k - 0.55) / 0.45;
+          } else {
+            var e = Math.min(d, 3);
+            tr = 'translate3d(0,' + (e * (mob ? 14 : 24)) + 'px,0) scale(' + (1 - e * 0.05) + ')';
+            op = d > 2.6 ? Math.max(0, 1 - (d - 2.6) / 0.4) : 1;
+            cont = Math.max(0, 1 - d * 1.6);
+          }
+          c.style.transform = tr;
+          c.style.opacity = Math.max(0, op).toFixed(3);
+          c.style.zIndex = 100 - i;
+          c.style.setProperty('--c', cont.toFixed(3));
+          c.style.setProperty('--dim', (d > 0 ? Math.min(d, 3) * 0.12 : 0).toFixed(3));
+          c.classList.toggle('on', i === cur);
+          c.setAttribute('aria-hidden', i === cur ? 'false' : 'true');
+        });
+        navs.forEach(function (n, i) {
+          n.style.setProperty('--f', Math.max(0, Math.min(1, spos - i + 1)).toFixed(3));
+          n.classList.toggle('on', i === cur);
+        });
+        if (numEl) numEl.textContent = '0' + (cur + 1);
+      }
+      requestAnimationFrame(sframe);
+    })();
+  }
+
   // ===== сцена: мотоцикл выезжает по скроллу =====
   var moto = document.querySelector('[data-moto]');
   if (moto && !still && window.requestAnimationFrame) {

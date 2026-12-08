@@ -105,11 +105,11 @@ updated: 2026-11-12
 
 ## Читайте также
 
+- [Категория А для водителя с правами B: какие навыки пригодятся, а какие мешают](/page/kak-poluchit-kategoriyu-2024/)
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Межрядье на мотоцикле: можно ли ездить между рядами по ПДД](/page/mezhryadie-na-motocikle-pdd/)
 - [Можно ли сдать на категорию А экстерном, без мотошколы](/page/mozhno-li-sdat-na-kategoriyu-a-eksternom/)
 - [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Можно ли ездить на мотоцикле с правами B: ответ и штрафы 2026](/page/mozhno-li-ezdit-na-motocikle-s-pravami-b/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kategoriya-a1-chto-eto/#zayavka (ответ ежедневно с 10:00 до 22:00)

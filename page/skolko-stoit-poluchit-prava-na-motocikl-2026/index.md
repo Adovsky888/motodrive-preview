@@ -102,10 +102,10 @@ updated: 2026-11-12
 ## Читайте также
 
 - [Права на мотоцикл с 16 лет: категории А1 и М, что можно и как получить](/page/prava-na-motocikl-s-16-let/)
+- [Как получить права на мотоцикл с нуля, если у вас нет никаких прав](/page/kak-poluchit-prava-na-motocikl/)
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Сколько учиться на права категории А: реальные сроки от записи до прав](/page/skolko-uchitsya-na-prava-kategorii-a/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/skolko-stoit-poluchit-prava-na-motocikl-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

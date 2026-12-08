@@ -120,9 +120,9 @@ updated: 2026-11-15
 
 - [Змейка на экзамене категории А в 2026: схема, ошибки и как тренировать](/page/zmejka-na-ekzamene-kategorii-a-2026/)
 - [Скоростное маневрирование на экзамене категории А: 35 секунд и экстренное торможение](/page/skorostnoe-manevrirovanie-na-motocikle/)
+- [Как ездить на мотоцикле в дождь: техника, экипировка и ошибки](/page/kak-ezdit-na-motocikle-v-dozhd/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 - [Билеты ПДД категории А в 2026: как устроен теоретический экзамен](/page/bilety-pdd-kategorii-a-2026-teoriya/)
-- [Разворот на мотоцикле на узкой дороге: техника на малой скорости](/page/razvorot-na-motocikle-na-uzkoj-doroge/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kolejnaya-doska-na-motocikle/#zayavka (ответ ежедневно с 10:00 до 22:00)

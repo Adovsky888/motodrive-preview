@@ -108,11 +108,11 @@ updated: 2026-11-24
 
 ## Читайте также
 
+- [Страховка для мотоциклиста кроме ОСАГО: КАСКО, жизнь и экипировка](/page/motocikletnaya-strahovka-vidy-osobennosti-oformlenie/)
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
 - [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
 - [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
-- [Пересдача экзамена на мотоцикл: сроки в 2026 году и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/osago-na-motocikl-2026/#zayavka (ответ ежедневно с 10:00 до 22:00)

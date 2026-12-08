@@ -101,9 +101,9 @@ updated: 2026-11-15
 
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Сколько стоит получить права на мотоцикл в 2026: полный расчёт расходов](/page/skolko-stoit-poluchit-prava-na-motocikl-2026/)
+- [Как получить права категории А в СПб: чек-лист с документами на каждом шаге](/page/kak-poluchit-prava-kategorii-v-spb-poshagovaya-instrukciya/)
+- [Как получить права на мотоцикл с нуля, если у вас нет никаких прав](/page/kak-poluchit-prava-na-motocikl/)
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
-- [Нужны ли права на питбайк в 2026 году и где на нём можно ездить](/page/nuzhny-li-prava-na-pitbajk-2026/)
-- [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/prava-na-motocikl-s-16-let/#zayavka (ответ ежедневно с 10:00 до 22:00)

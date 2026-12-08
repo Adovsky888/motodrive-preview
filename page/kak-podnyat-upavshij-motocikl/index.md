@@ -112,11 +112,11 @@ updated: 2026-12-06
 
 ## Читайте также
 
+- [Мотоцикл в дождь и туман: техника безопасной езды для новичка](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
 - [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
 - [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
 - [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
 - [Пересдача экзамена на мотоцикл: сроки в 2026 году и что делать, если не сдал](/page/peresdacha-ekzamena-na-motocikl/)
-- [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/kak-podnyat-upavshij-motocikl/#zayavka (ответ ежедневно с 10:00 до 22:00)

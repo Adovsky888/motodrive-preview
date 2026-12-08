@@ -100,11 +100,11 @@ updated: 2026-11-12
 
 ## Читайте также
 
+- [Китайский мотоцикл для новичка: как выбрать первый и не пожалеть](/page/top-5-kitajskih-motociklov-dlya-novichka-v-2025-godu/)
 - [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
-- [Как поднять упавший мотоцикл: техника для новичков и девушек](/page/kak-podnyat-upavshij-motocikl/)
-- [Когда лучше учиться на мотоцикл в Петербурге: календарь по месяцам](/page/kogda-luchshe-uchitsya-na-motocikl-v-spb/)
-- [Как проходит экзамен на мотоцикл в ГИБДД Санкт-Петербурга: день экзамена по шагам](/page/kak-prohodit-ekzamen-na-motocikl-v-gibdd-spb/)
+- [Учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/page/uchebnyy-mototsikl-po-rostu-i-posadke/)
+- [Почему мотоцикл глохнет у новичка: разбор по ситуациям на площадке](/page/pochemu-motocikl-glohnet-na-pervyh-zanyatiyah-i-chto-s-etim-delat/)
+- [Мотоцикл в дождь и туман: техника безопасной езды для новичка](/page/tehnika-bezopasnogo-vozhdeniya-pri-dozhdlivoj-i-tumannoj-pogode/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/motocikl-dlya-devushki-novichka/#zayavka (ответ ежедневно с 10:00 до 22:00)

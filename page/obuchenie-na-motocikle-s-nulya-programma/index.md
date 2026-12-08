@@ -98,9 +98,9 @@ updated: 2026-12-04
 
 - [Права на мотоцикл после 50 лет: медкомиссия, обучение и первый мотоцикл](/page/prava-na-motocikl-posle-50-let/)
 - [Права на мотоцикл для девушки: как проходит обучение и экзамен](/page/prava-na-motocikl-devushke/)
-- [Почему заваливают экзамен на категорию А: 10 частых ошибок на площадке](/page/pochemu-zavalivayut-ekzamen-na-kategoriyu-a/)
-- [Мототренинг после прав: что это, зачем и когда идти](/page/mototrening-posle-prav/)
-- [Права на мотоцикл подростку: что можно в 16-17 лет, памятка родителям](/page/prava-na-motocikl-podrostku/)
+- [Зимнее хранение мотоцикла в Петербурге: гараж, паркинг или мотосклад](/page/gde-hranit-mototsikl-zimoy-v-spb/)
+- [Сколько часов практики нужно, чтобы сдать на категорию А уверенно](/page/skolko-chasov-praktiki-nuzhno-chtoby-uverenno-sdat-na-prava-kategorii/)
+- [Подготовка мотоцикла к весне 2026: чек-лист расконсервации после зимы](/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/)
 
 ---
 Запись онлайн: https://adovsky888.github.io/motodrive-preview/page/obuchenie-na-motocikle-s-nulya-programma/#zayavka (ответ ежедневно с 10:00 до 22:00)
