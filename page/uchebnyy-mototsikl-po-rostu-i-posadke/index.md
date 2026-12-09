@@ -1,19 +1,19 @@
 ---
-title: Учебный мотоцикл по росту: как проверить посадку | МотоДрайв
+title: Учебный мотоцикл по росту: как проверить посадку | «Апекс»
 url: https://adovsky888.github.io/motodrive-preview/page/uchebnyy-mototsikl-po-rostu-i-posadke/
 updated: 2026-11-12
 ---
 
 # Учебный мотоцикл по росту и посадке: что проверить перед первым занятием
 
-12 ноября 2026 · 6 мин чтения · Мотошкола МотоДрайв
+12 ноября 2026 · 6 мин чтения · Мотошкола «Апекс»
 
 ![Учебный мотоцикл по росту и посадке: что проверить перед первым занятием](/media/production-stat-20261114/e071596d6c9e57a3-uchebnyy-mototsikl-po-rostu-1000.jpg)
 Содержание
 
 1. [Почему посадка на учебном мотоцикле так важна](#pochemu-posadka-na-uchebnom-motocikle-tak-vazhna)
 2. [Чек-лист: что проверить на учебном мотоцикле](#chek-list-chto-proverit-na-uchebnom-motocikle)
-3. [На каких мотоциклах учатся в МотоДрайв](#na-kakih-motociklah-uchatsya-v-motodrayv)
+3. [На каких мотоциклах учатся в «Апексе»](#na-kakih-motociklah-uchatsya-v-apekse)
 4. [Если вы невысокого роста](#esli-vy-nevysokogo-rosta)
 5. [Если вы высокого роста](#esli-vy-vysokogo-rosta)
 6. [Как посадка влияет на экзаменационные упражнения](#kak-posadka-vliyaet-na-ekzamenacionnye-uprazhneniya)
@@ -52,7 +52,7 @@ updated: 2026-11-12
 
 [Записаться](#zayavka)
 
-## На каких мотоциклах учатся в МотоДрайв
+## На каких мотоциклах учатся в «Апексе»
 
 Учебный парк школы подобран для новичков. Основной мотоцикл Yamaha YBR 125: лёгкий, с невысоким сиденьем и мягким сцеплением. Экзамен сдают на Honda FTR. Ещё в парке есть LIFAN LF175-2E и Минск D4 125.
 
@@ -131,7 +131,7 @@ updated: 2026-11-12
 
 Да, рычаги сцепления и тормоза, а также зеркала настраивают под вас на первом занятии. Это занимает пару минут.
 
-МотоДрайв, Санкт-Петербург
+«Апекс», Санкт-Петербург
 
 Права категории А за 24 900 ₽
 
@@ -144,14 +144,14 @@ updated: 2026-11-12
 - [Осмотр мотоцикла перед выездом: проверка за 10 минут в начале сезона](/page/kak-proverit-i-podgotovit-motocikl-pered-nachalom-sezona/)
 - [Как выбрать мотоинструктора и понять после первых занятий, что он ваш](/page/kak-vybrat-motoshkolu-ili-motoinstruktora-rukovodstvo-dlya-uspeshnogo-obucheniya/)
 - [Моторезина для города: как выбрать шины для езды по Петербургу](/page/kak-vybrat-motorezinu-dlya-ezdy-po-gorodu-v-spb/)
-- [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
+- [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu/)
 - [Первое занятие в мотошколе: как понять, что инструктор вам подходит](/page/pervoe-zanyatie-v-motoshkole-obratnaya-svyaz-instruktora/)
 
 Содержание
 
 1. [Почему посадка на учебном мотоцикле так важна](#pochemu-posadka-na-uchebnom-motocikle-tak-vazhna)
 2. [Чек-лист: что проверить на учебном мотоцикле](#chek-list-chto-proverit-na-uchebnom-motocikle)
-3. [На каких мотоциклах учатся в МотоДрайв](#na-kakih-motociklah-uchatsya-v-motodrayv)
+3. [На каких мотоциклах учатся в «Апексе»](#na-kakih-motociklah-uchatsya-v-apekse)
 4. [Если вы невысокого роста](#esli-vy-nevysokogo-rosta)
 5. [Если вы высокого роста](#esli-vy-vysokogo-rosta)
 6. [Как посадка влияет на экзаменационные упражнения](#kak-posadka-vliyaet-na-ekzamenacionnye-uprazhneniya)

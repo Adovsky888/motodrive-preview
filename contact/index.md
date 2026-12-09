@@ -1,5 +1,5 @@
 ---
-title: Контакты мотошколы МотоДрайв: онлайн-запись и офисы | СПб
+title: Контакты мотошколы «Апекс»: онлайн-запись и офисы | СПб
 url: https://adovsky888.github.io/motodrive-preview/contact/
 updated: 2026-12-08
 ---

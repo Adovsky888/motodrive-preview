@@ -1,5 +1,5 @@
 ---
-title: Полезные статьи о мотоциклах и правах категории А, страница 8 | МотоДрайв
+title: Полезные статьи о мотоциклах и правах категории А, страница 8 | «Апекс»
 url: https://adovsky888.github.io/motodrive-preview/stat/8/
 updated: 2026-12-08
 ---
@@ -140,13 +140,13 @@ updated: 2026-12-08
 
 ### [Как быстро можно сдать на права категории А: что ускоряет путь и что тормозит](/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/)
 
-В МотоДрайв права категории «А» в среднем получают через 1,5 месяца от начала обучения. Быстрее всего выходит у тех, кто параллельно делает медсправку и...
+В «Апексе» права категории «А» в среднем получают через 1,5 месяца от начала обучения. Быстрее всего выходит у тех, кто параллельно делает медсправку и учит...
 
-[![](/media/production-stat-20261114/9f6650f7373a7736-53365335.jpg)](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+[![](/media/production-stat-20261114/9f6650f7373a7736-53365335.jpg)](/page/kak-poluchit-prava-na-motocikl-v-spb-poshagovo/)
 
 13 ноября 2026
 
-### [Права на мотоцикл в Санкт-Петербурге: пошаговый план от МотоДрайв](/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/)
+### [Права на мотоцикл в Санкт-Петербурге: пошаговый план от «Апекса»](/page/kak-poluchit-prava-na-motocikl-v-spb-poshagovo/)
 
 Чтобы получить права на мотоцикл в Санкт-Петербурге, нужно пройти медкомиссию, выбрать мотошколу с площадкой у удобного метро, пройти 20 часов практики и...
 
@@ -166,11 +166,11 @@ updated: 2026-12-08
 
 Учиться ездить на мотоцикле удобнее всего на лёгкой модели с двигателем около 125 см³: она прощает ошибки сцеплением, её легко удержать и поднять. В...
 
-[![](/media/production-stat-20261114/b5332fa4120ec959-kak-vibrat-motoshkoly.jpg)](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
+[![](/media/production-stat-20261114/b5332fa4120ec959-kak-vibrat-motoshkoly.jpg)](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu/)
 
 3 декабря 2026
 
-### [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/)
+### [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu/)
 
 Путь от мечты до прав категории А состоит из пяти шагов: честно ответить себе на вопрос «зачем», посчитать бюджет (около 32 900 ₽ с курсом, медкомиссией и...
 

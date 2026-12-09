@@ -1,5 +1,5 @@
 ---
-title: Учебные мотоциклы мотошколы МотоДрайв: Yamaha YBR 125, Honda FTR | СПб
+title: Учебные мотоциклы мотошколы «Апекс»: Yamaha YBR 125, Honda FTR | СПб
 url: https://adovsky888.github.io/motodrive-preview/motocikly/
 updated: 2026-12-08
 ---

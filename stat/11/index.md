@@ -1,5 +1,5 @@
 ---
-title: Полезные статьи о мотоциклах и правах категории А, страница 11 | МотоДрайв
+title: Полезные статьи о мотоциклах и правах категории А, страница 11 | «Апекс»
 url: https://adovsky888.github.io/motodrive-preview/stat/11/
 updated: 2026-12-08
 ---
@@ -150,13 +150,13 @@ updated: 2026-12-08
 
 В непогоду на мотоцикле нужно снижать скорость, увеличивать дистанцию, тормозить и поворачивать плавнее, избегать разметки, люков и рельсов. При боковом...
 
-[![](/media/production-stat-20261114/7fc9db9186eb9d8c-2013-Ducati-Hyperstrada-big.jpeg)](/page/kak-prohodit-obuchenie-v-motoshkole-motodrajv/)
+[![](/media/production-stat-20261114/7fc9db9186eb9d8c-2013-Ducati-Hyperstrada-big.jpeg)](/page/kak-prohodit-obuchenie-v-motoshkole/)
 
 4 декабря 2026
 
-### [Как проходит обучение в мотошколе МотоДрайв: от заявки до прав](/page/kak-prohodit-obuchenie-v-motoshkole-motodrajv/)
+### [Как проходит обучение в мотошколе «Апекс»: от заявки до прав](/page/kak-prohodit-obuchenie-v-motoshkole/)
 
-Обучение в МотоДрайв идёт в шесть шагов: заявка на сайте, договор в офисе, медсправка, онлайн-теория, 20 часов практики с личным инструктором и экзамен в...
+Обучение в «Апексе» идёт в шесть шагов: заявка на сайте, договор в офисе, медсправка, онлайн-теория, 20 часов практики с личным инструктором и экзамен в...
 
 [![](/media/production-stat-20261114/82277ae94b057583-fccaf2f53db82de938b81451795c5fd8.jpeg)](/page/svadba-na-motociklah-motokortezh/)
 

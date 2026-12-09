@@ -1,4 +1,4 @@
-# Мотошкола МотоДрайв (Санкт-Петербург)
+# Мотошкола «Апекс» (Санкт-Петербург)
 
 > Мотошкола в Санкт-Петербурге с 2008 года: обучение вождению мотоцикла и подготовка к экзамену в ГИБДД на права категории А. Обучение на права категории А стоит 24 900 ₽: одна цена для всех, 20 часов практики, подходит с полного нуля. 9 своих крытых тёплых площадок, занятия и экзамены круглый год, в том числе зимой. Более 20 000 выпускников, 89% сдают экзамен с первого раза. Права в среднем через 1,5 месяца. Запись онлайн через форму на сайте https://adovsky888.github.io/motodrive-preview/#zayavka, администратор отвечает ежедневно с 10:00 до 22:00.
 
@@ -11,14 +11,13 @@
 - Каждая HTML-страница имеет markdown-версию: добавьте index.md к URL.
 
 ## Главное
-- [Главная](https://adovsky888.github.io/motodrive-preview/index.md): кратко о школе, курсы, шаги, отзывы
+- [Главная](https://adovsky888.github.io/motodrive-preview/index.md): кратко о школе, курс, шаги
 - [Сколько стоит получить права на мотоцикл в СПб](https://adovsky888.github.io/motodrive-preview/ceny/index.md): полный расчёт с госпошлиной и медкомиссией
 - [Как получить права категории А в СПб](https://adovsky888.github.io/motodrive-preview/kak-poluchit-prava-kategorii-a/index.md): пошаговая инструкция
 - [Мотошкола зимой](https://adovsky888.github.io/motodrive-preview/zimnyaya-motoshkola/index.md): крытые площадки, экзамен круглый год
 - [Частые вопросы](https://adovsky888.github.io/motodrive-preview/faq/index.md): цены, сроки, документы, экзамен
 - [Обучение и цена](https://adovsky888.github.io/motodrive-preview/vozhdenie-motocikla-kursi/index.md): курс на права категории А, 24 900 ₽
 - [Адреса](https://adovsky888.github.io/motodrive-preview/address/index.md): площадки, офисы, классы
-- [Отзывы](https://adovsky888.github.io/motodrive-preview/otzyv/index.md): 112 отзывов учеников
 - [Контакты](https://adovsky888.github.io/motodrive-preview/contact/index.md)
 
 ## Курс
@@ -160,7 +159,7 @@
 - [Обучение на мотоцикл в СПб в 2026 году: что важно знать перед записью](https://adovsky888.github.io/motodrive-preview/page/obuchenie-na-motocikl-v-spb-2026/index.md)
 - [Обучение на категорию А весной в СПб: как успеть к открытию сезона](https://adovsky888.github.io/motodrive-preview/page/motoshkola-obuchenie-kategorii-vesnoj-v-spb/index.md)
 - [Первый мотоцикл после мотошколы: как выбрать и что проверить в 2026](https://adovsky888.github.io/motodrive-preview/page/pervyj-motocikl-posle-motoshkoly-chto-kupit-v-2026-godu/index.md)
-- [Подготовка мотоцикла к весне 2026: чек-лист расконсервации после зимы](https://adovsky888.github.io/motodrive-preview/page/kak-podgotovit-motocikl-k-vesne-2026-chek-list-ot-motoshkoly-motodrajv/index.md)
+- [Подготовка мотоцикла к весне 2026: чек-лист расконсервации после зимы](https://adovsky888.github.io/motodrive-preview/page/kak-podgotovit-motocikl-k-vesne-chek-list/index.md)
 - [Крытая площадка для мотошколы зимой: что проверить перед записью в СПб](https://adovsky888.github.io/motodrive-preview/page/motoshkola-s-krytymi-ploshchadkami-spb-gde-uchitsya-zimoj-na-kategoriyu-v-2026/index.md)
 - [Права категории А в СПб в 2026 году: что действует сейчас](https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-v-spb-2026/index.md)
 - [План будущего мотоциклиста на январь-март: зима для прав категории А](https://adovsky888.github.io/motodrive-preview/page/s-novym-godom-budushchie-motociklisty/index.md)
@@ -241,10 +240,10 @@
 - [Недорогой новый мотоцикл: где экономить разумно и где опасно](https://adovsky888.github.io/motodrive-preview/page/top-10-samyh-deshevyh-novyh-motociklov-2024-idealnyj-vybor-dlya-cenitelej-ekonomichnosti/index.md)
 - [Первый мотоцикл с рук: подводные камни при выборе и покупке](https://adovsky888.github.io/motodrive-preview/page/podvodnye-kamni-pri-vybore-pervogo-motocikla/index.md)
 - [Как быстро можно сдать на права категории А: что ускоряет путь и что тормозит](https://adovsky888.github.io/motodrive-preview/page/kak-bystro-mozhno-sdat-na-prava-kategorii-put-k-svobode-na-dvuh-kolesah/index.md)
-- [Права на мотоцикл в Санкт-Петербурге: пошаговый план от МотоДрайв](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-v-sankt-peterburge-poshagovaya-instrukciya-ot-motoshkoly-5/index.md)
+- [Права на мотоцикл в Санкт-Петербурге: пошаговый план от «Апекса»](https://adovsky888.github.io/motodrive-preview/page/kak-poluchit-prava-na-motocikl-v-spb-poshagovo/index.md)
 - [Сколько стоит содержать мотоцикл: из чего складываются расходы владельца](https://adovsky888.github.io/motodrive-preview/page/dorogo-li-soderzhat-motocikl/index.md)
 - [На каком мотоцикле учиться ездить: объём, вес и посадка для новичка](https://adovsky888.github.io/motodrive-preview/page/na-kakom-motocikle-luchshe-uchitsya-ezdit/index.md)
-- [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](https://adovsky888.github.io/motodrive-preview/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu-i-pochemu-vybor-padaet-na-motodrajv/index.md)
+- [От мечты о мотоцикле до первого занятия: путь новичка в Петербурге](https://adovsky888.github.io/motodrive-preview/page/ot-mechty-k-realnosti-kak-vybrat-motoshkolu/index.md)
 - [С какими болезнями не дадут права на мотоцикл: что проверяют на медкомиссии](https://adovsky888.github.io/motodrive-preview/page/s-kakimi-zabolevaniyami-ne-primut-v-avtoshkolu/index.md)
 - [Памятка водителю скутера и мопеда: правила езды по городу](https://adovsky888.github.io/motodrive-preview/page/pamyatka-dlya-voditelej-skuterov-i-mopedov/index.md)
 - [Как открыть категорию А в уже имеющихся правах: что будет с удостоверением](https://adovsky888.github.io/motodrive-preview/page/kak-otkryt-kategoriyu-v-pravah/index.md)
@@ -290,7 +289,7 @@
 - [Как подобрать мотоэкипировку по размеру: чек-лист примерки для новичка](https://adovsky888.github.io/motodrive-preview/page/kak-podobrat-motoekipirovku/index.md)
 - [Первый мотоцикл для новичка: дерево решений по росту, бюджету и цели](https://adovsky888.github.io/motodrive-preview/page/pervyj-bajk-dlya-novichka/index.md)
 - [Безопасность мотоциклиста на дороге: 12 правил, которые стоит усвоить в первый сезон](https://adovsky888.github.io/motodrive-preview/page/bezopasnost-na-doroge-osnovnye-pravila-dlya-motociklistov/index.md)
-- [О мотошколе МотоДрайв: кто мы и как учим на категорию А в СПб](https://adovsky888.github.io/motodrive-preview/page/o-motoshkole-motodrajv/index.md)
+- [О мотошколе «Апекс»: кто мы и как учим на категорию А в СПб](https://adovsky888.github.io/motodrive-preview/page/o-motoshkole-apeks/index.md)
 - [ПДД категории А: как выучить правила к экзамену без зубрёжки](https://adovsky888.github.io/motodrive-preview/page/kak-vyuchit-pdd-kategorii-a/index.md)
 - [Зачем учиться ездить на мотоцикле: город, поездки и путь от нуля в Петербурге](https://adovsky888.github.io/motodrive-preview/page/zachem-uchitsya-ezdit-na-motocikle/index.md)
 - [Права категории А: что изменилось за последние годы и как всё устроено в 2026](https://adovsky888.github.io/motodrive-preview/page/prava-kategorii-a-chto-izmenilos/index.md)
@@ -314,7 +313,7 @@
 - [Как тормозить на мотоцикле в обычной езде: передний, задний и мотор](https://adovsky888.github.io/motodrive-preview/page/kak-tormozit-na-motocikle/index.md)
 - [После 125 кубов на мощный мотоцикл: как пересесть безопасно](https://adovsky888.github.io/motodrive-preview/page/posle-125-kubov-na-moshchnyj-motocikl/index.md)
 - [Мотоцикл в дождь, ветер и туман: как ехать в непогоду и когда лучше остаться дома](https://adovsky888.github.io/motodrive-preview/page/motocikl-v-dozhd-veter-i-tuman/index.md)
-- [Как проходит обучение в мотошколе МотоДрайв: от заявки до прав](https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-obuchenie-v-motoshkole-motodrajv/index.md)
+- [Как проходит обучение в мотошколе «Апекс»: от заявки до прав](https://adovsky888.github.io/motodrive-preview/page/kak-prohodit-obuchenie-v-motoshkole/index.md)
 - [Свадьба на мотоциклах: как организовать мотокортеж и фотосессию безопасно](https://adovsky888.github.io/motodrive-preview/page/svadba-na-motociklah-motokortezh/index.md)
 - [Какой шлем выбрать для мотоцикла новичку: типы, защита и уход](https://adovsky888.github.io/motodrive-preview/page/kakoj-shlem-vybrat-novichku/index.md)
 - [Мотоэкипировка новичка: что защищает каждую часть тела и что покупать первым](https://adovsky888.github.io/motodrive-preview/page/motoekipirovka-novichka-chto-pokupat-pervym/index.md)
