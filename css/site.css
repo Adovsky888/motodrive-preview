@@ -548,3 +548,19 @@ s,.old{text-decoration-thickness:2px;text-decoration-color:#ff5a26}
 .hub li::marker{color:var(--acc);font-weight:700}
 .hub a{color:#e3e3e7;text-decoration:none;font-size:15px;line-height:1.35}.hub a:hover{color:var(--acc)}
 .hub-all{margin-top:56px}
+
+/* финал hero: преимущества остаются на экране */
+.moto__perks{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:left}
+.moto__perks li{position:relative;font-family:var(--fd);font-weight:600;font-size:14px;line-height:1.25;padding:14px 14px 14px 34px;border-radius:16px;background:rgba(22,22,25,.72);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center}
+.moto__perks li::before{content:"";position:absolute;left:14px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#ff5a26;box-shadow:0 0 0 4px rgba(255,90,38,.25)}
+.moto--live .moto__perks li{opacity:0;transform:translateY(16px) scale(.96);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.moto--live .moto__final.on .moto__perks li{opacity:1;transform:none}
+.moto--live .moto__final.on .moto__perks li:nth-child(2){transition-delay:.06s}
+.moto--live .moto__final.on .moto__perks li:nth-child(3){transition-delay:.12s}
+.moto--live .moto__final.on .moto__perks li:nth-child(4){transition-delay:.18s}
+@media (min-width:761px){
+  .moto__perks{display:flex;flex-wrap:wrap;justify-content:center;max-width:none;margin:0 auto 16px}
+  .moto--live .moto__final .moto__perks{margin:0 auto 14px}
+  .moto__perks li{font-size:clamp(12.5px,.95vw,15px);border-radius:999px;padding:11px 18px 11px 32px;white-space:nowrap}
+}
+@media (max-width:760px) and (max-height:720px){.moto__perks{gap:8px;margin-bottom:12px}.moto__perks li{font-size:12.5px;padding:10px 10px 10px 30px}.moto__perks li::before{left:12px}.moto--live .moto__sub{margin-bottom:10px}}
