@@ -660,3 +660,24 @@ html[data-theme="light"] .form input,html[data-theme="light"] .form select{backg
 html[data-theme="light"] .about__card{box-shadow:0 40px 80px -30px rgba(20,20,22,.25)}
 html[data-theme="light"] .story__card ul li{color:#2a2a2f}
 @media (max-width:900px){.about{grid-template-columns:1fr;gap:28px}.about__stat{margin-top:20px}.about h2{font-size:clamp(30px,8vw,44px)}}
+/* без горизонтального скролла на телефоне */
+html{overflow-x:hidden}
+@supports (overflow:clip){html{overflow-x:clip}}
+@media (max-width:640px){
+  .fan{margin-inline:12px}
+  .fan .review:nth-child(2){transform:translate(10px,8px) rotate(2.5deg)}
+  .fan .review:nth-child(3){transform:translate(-10px,12px) rotate(-3.5deg)}
+  .fan:hover .review:nth-child(2){transform:translate(10px,8px) rotate(2.5deg)}
+  .fan:hover .review:nth-child(3){transform:translate(-10px,12px) rotate(-3.5deg)}
+}
+/* длинные слова без пробелов (запятые без пробела в отзывах) не распирают сетку */
+.review,.review p,.answer,.article p,.qa p{overflow-wrap:anywhere}
+.rgrid>*,.agrid>*,.bento>*{min-width:0}
+/* колонки страниц не растут под широкие таблицы и длинные слова */
+.page-grid>*,.prose-page,.prose{min-width:0}
+.prose{overflow-wrap:anywhere}
+.prose .tbl{max-width:100%}
+.prose td,.prose th{overflow-wrap:normal;min-width:7em}
+/* длинные слова в заголовках (Unbounded широкий) */
+h1,h2,h3,.story__big,.tile__big{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+@media (max-width:640px){.prose-page h1{font-size:clamp(24px,7.4vw,32px)}.prose-page h2,.prose h2{font-size:clamp(21px,6vw,26px)}}
