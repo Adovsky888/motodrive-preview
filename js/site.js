@@ -377,3 +377,29 @@
     setTimeout(function () { d.classList.remove('theme-anim'); }, 450);
   });
 })();
+
+// ===== таблицы: на телефоне строки-карточки (3+ столбца с шапкой) =====
+(function () {
+  document.querySelectorAll('.tbl table').forEach(function (t) {
+    var th = t.querySelectorAll('thead th'); if (th.length < 3) return;
+    var lbl = [].map.call(th, function (x) { return x.textContent.trim(); });
+    t.querySelectorAll('tbody tr').forEach(function (tr) {
+      [].forEach.call(tr.children, function (td, i) { if (lbl[i]) td.setAttribute('data-label', lbl[i]); });
+    });
+    t.closest('.tbl').classList.add('tbl--stack');
+  });
+})();
+
+// ===== липкая кнопка записи: не дублирует форму и не лезет на футер =====
+(function () {
+  var cta = document.querySelector('.sticky-cta'); if (!cta) return;
+  if (/^\/spasibo\//.test(location.pathname)) { cta.remove(); document.body.style.paddingBottom = '0'; return; }
+  var targets = [document.getElementById('zayavka'), document.querySelector('.ftr')].filter(Boolean);
+  if (!targets.length || !window.IntersectionObserver) return;
+  var vis = new Set();
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { e.isIntersecting ? vis.add(e.target) : vis.delete(e.target); });
+    cta.classList.toggle('hide', vis.size > 0);
+  }, { rootMargin: '0px 0px -10% 0px' });
+  targets.forEach(function (t) { io.observe(t); });
+})();
