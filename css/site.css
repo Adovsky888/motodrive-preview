@@ -272,7 +272,7 @@ h3{font-size:20px;font-weight:750}
 .tile--photo{grid-column:span 3;grid-row:span 2;padding:0;margin:0}
 .tile--photo img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
 .tile--photo:hover img{transform:scale(1.04)}
-.tile--photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(13,13,15,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px}
+.tile--photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(13,13,15,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px;color:#fff;border-color:rgba(255,255,255,.14)}
 .tile--s{grid-column:span 2}
 .tile--m{grid-column:span 3}
 .tile--w{grid-column:span 6}
