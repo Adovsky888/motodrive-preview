@@ -364,3 +364,16 @@
     if (window.L) initMaps(); else window.addEventListener('load', initMaps);
   }
 })();
+
+// ===== переключатель темы =====
+(function () {
+  var b = document.querySelector('[data-theme-tgl]'); if (!b) return;
+  var d = document.documentElement, m = document.querySelector('meta[name=theme-color]');
+  b.addEventListener('click', function () {
+    var t = d.dataset.theme === 'light' ? 'dark' : 'light';
+    d.classList.add('theme-anim'); d.dataset.theme = t;
+    if (m) m.content = t === 'light' ? '#f6f5f2' : '#0d0d0f';
+    try { localStorage.setItem('theme', t); } catch (e) {}
+    setTimeout(function () { d.classList.remove('theme-anim'); }, 450);
+  });
+})();
